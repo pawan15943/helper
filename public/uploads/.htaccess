@@ -1,0 +1,15 @@
+# Uploaded files (logo) are only ever served as plain files — never run as code.
+Options -Indexes -ExecCGI
+<FilesMatch ".*">
+  SetHandler none
+  ForceType none
+</FilesMatch>
+RemoveHandler .php .phtml .phar
+RemoveType .php .phtml .phar
+<FilesMatch "\.(?i:php\d*|phtml|phar|html?|js|htaccess)$">
+  Require all denied
+</FilesMatch>
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set Content-Security-Policy "default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; sandbox"
+</IfModule>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /counter.php
+Sitemap: https://YOUR-DOMAIN.com/sitemap.xml

@@ -1,0 +1,53 @@
+# Runs the Laravel app at http://localhost/test/ on XAMPP.
+# PHP files are handed to php-fpm (Homebrew PHP 8.5) — XAMPP's own PHP 8.0 is too old for this app.
+# Start it with:  dev/start-php.sh
+
+DirectoryIndex index.php
+Options -Indexes -MultiViews
+
+<FilesMatch "\.php$">
+  SetHandler "proxy:fcgi://127.0.0.1:9000"
+</FilesMatch>
+
+# Smaller downloads: gzip text (pages, CSS, JS, SVG, JSON)
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css text/xml application/xml image/svg+xml application/json application/javascript application/x-javascript text/javascript
+</IfModule>
+
+# Browser cache for static files. CSS/JS links carry ?v=<file time>, so a changed file is fetched again at once.
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType application/x-javascript "access plus 1 year"
+  ExpiresByType text/javascript "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 month"
+  ExpiresByType image/png "access plus 1 month"
+  ExpiresByType image/jpeg "access plus 1 month"
+  ExpiresByType image/webp "access plus 1 month"
+  ExpiresByType image/x-icon "access plus 1 month"
+  ExpiresByType image/vnd.microsoft.icon "access plus 1 month"
+  ExpiresByType font/woff2 "access plus 1 year"
+</IfModule>
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /test/
+
+  RewriteCond %{HTTP:Authorization} .
+  RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+  # Never expose code, config, data or the old site
+  RewriteRule ^(app|bootstrap|config|database|dev|resources|routes|storage|tests|vendor|_legacy)(/|$) - [F,L]
+  RewriteRule ^(\.env.*|\.git.*|composer\..*|artisan|package.*|phpunit\.xml|vite\.config\.js|README.*|AGENTS\.md|CLAUDE\.md)$ - [F,L]
+
+  # The front controller itself: leave it alone (otherwise the next pass maps it to public/index.php)
+  RewriteRule ^index\.php$ - [L]
+
+  # Static files live in public/
+  RewriteCond %{DOCUMENT_ROOT}/test/public/$1 -f
+  RewriteRule ^(.+)$ public/$1 [L]
+
+  # Everything else is a Laravel route
+  RewriteRule ^ index.php [L]
+</IfModule>
