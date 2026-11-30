@@ -354,7 +354,7 @@
   function setBusy(b) { st.busy = b; $('icBusy').hidden = !b; gate(); }
   function gate() {
     var has = !!st.sides.front, ok = $('icAgree').checked && has && !st.busy;
-    $('icPrint').disabled = !ok; $('icPdf').disabled = !ok;
+    $('icPrint').disabled = !ok; $('icPdf').disabled = !ok; $('icJpg').disabled = !ok;
     var step = !(st.sides.front || st.sides.back) ? 1 : $('icAgree').checked ? 3 : 2;
     document.querySelectorAll('.nt-steps [data-step]').forEach(function (s) {
       var n = +s.dataset.step; s.classList.toggle('done', n < step);
@@ -502,7 +502,16 @@
     x.fillStyle = '#fff'; x.fillRect(0, 0, set.width, set.height);
     drawSet(x, set.width / sw, L, MARK, MARK, cv.front, cv.back);
     var blob = await H.encode(set, 'image/jpeg', 0.92);
-    return [{ w: PAGE[0], h: PAGE[1], items: L.sets.map(function (p) { return { blob: blob, px: [set.width, set.height], x: p.x - MARK, y: p.y - MARK, w: sw, h: sh }; }) }];
+    var out = [{ w: PAGE[0], h: PAGE[1], items: L.sets.map(function (p) { return { blob: blob, px: [set.width, set.height], x: p.x - MARK, y: p.y - MARK, w: sw, h: sh }; }) }];
+    out.set = set;
+    return out;
+  }
+  /* The whole A4 sheet as one JPG at 300 dpi (2480 × 3508), same layout as the PDF, so it prints at the right size from any photo app or shop. */
+  async function sheetJpg(pg) {
+    var k = 300 / 25.4, cv = H.canvas(PAGE[0] * k, PAGE[1] * k), x = cv.getContext('2d');
+    x.fillStyle = '#fff'; x.fillRect(0, 0, cv.width, cv.height); x.imageSmoothingQuality = 'high';
+    pg[0].items.forEach(function (it) { x.drawImage(pg.set, it.x * k, it.y * k, it.w * k, it.h * k); });
+    return H.encode(cv, 'image/jpeg', 0.92);
   }
   async function run(kind) {
     if (st.busy || !st.sides.front) return;
@@ -510,8 +519,10 @@
     try {
       var pg = await pages();
       if (kind === 'pdf') { msg(T('Making PDF…', 'PDF बन रही है…')); await tick(); H.save(await H.pdfPages(pg), (st.sides.front.name || 'card') + '-print.pdf'); }
+      else if (kind === 'jpg') { msg(T('Making JPG…', 'JPG बन रही है…')); await tick(); H.save(await sheetJpg(pg), (st.sides.front.name || 'card') + '-print-a4.jpg'); }
       else H.printPages(pg);
-      msg(T('Ready. Print at 100% scale on A4.', 'तैयार। A4 पर 100% स्केल पर प्रिंट करें।'));
+      msg(kind === 'jpg' ? T('Ready: A4 JPG at 300 dpi. Print it on A4 with “Fit” off / Actual size.', 'तैयार: 300 dpi की A4 JPG। इसे A4 पर “Fit” बंद / Actual size पर प्रिंट करें।')
+        : T('Ready. Print at 100% scale on A4.', 'तैयार। A4 पर 100% स्केल पर प्रिंट करें।'));
     } catch (e) {
       if (window.console) console.error('id card output failed', e);
       msg(T('Something went wrong. Please try again.', 'कुछ गड़बड़ हुई। कृपया फिर से करें।'));
@@ -588,6 +599,7 @@
   $('icAgree').addEventListener('change', gate);
   $('icPrint').addEventListener('click', function () { run('print'); });
   $('icPdf').addEventListener('click', function () { run('pdf'); });
+  $('icJpg').addEventListener('click', function () { run('jpg'); });
   gate();
 
   window.HelperIdCard = { st: st, detect: detect, layout: layout, adjust: adjust, warp: warp };   // used by the QA script

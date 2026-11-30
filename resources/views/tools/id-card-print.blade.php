@@ -206,6 +206,7 @@
         <div class="nt-actions" style="margin-top:14px">
           <button type="button" class="nt-btn" id="icPrint" disabled><i data-lucide="printer"></i>{{ bi('Print', 'प्रिंट') }}</button>
           <button type="button" class="nt-btn green" id="icPdf" disabled><i data-lucide="file-down"></i>{{ bi('Save PDF', 'PDF सेव करें') }}</button>
+          <button type="button" class="nt-btn soft" id="icJpg" disabled><i data-lucide="image"></i>{{ bi('Download JPG', 'JPG डाउनलोड') }}</button>
         </div>
         <p class="nt-help" id="icMsg" hidden style="margin:8px 0 0"></p>
         <div class="nt-note info" style="margin-top:14px"><i data-lucide="printer"></i><span>{{ bi('In the print window choose A4, keep Scale at 100% (or “Actual size”) and turn off headers and footers, so the card comes out at its real size.', 'प्रिंट विंडो में A4 चुनें, Scale 100% (या “Actual size”) रखें और हेडर-फ़ुटर बंद करें, ताकि कार्ड असली साइज़ में छपे।') }}</span></div>
