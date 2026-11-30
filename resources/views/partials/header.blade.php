@@ -14,18 +14,43 @@
         @if ($item->type === 'tools')
           <div class="dd">
             <button type="button" aria-expanded="false" aria-haspopup="true">{{ bi($item->label_en, $item->label_hi) }}<i data-lucide="chevron-down"></i></button>
+            @php $calcCat = $cats->firstWhere('slug', 'calc'); @endphp
             <div class="dd-panel mega">
-              @foreach ($cats as $c)
-                <div class="dd-group">
-                  <h4>{{ $c->emoji }} {{ bi($c->name_en, $c->name_hi) }}</h4>
-                  @foreach ($c->tools as $t)
-                    <a class="dd-item" href="{{ $t->url() }}">
-                      <span class="ico" style="--ic:{{ $t->color ?: $c->color }}"><i data-lucide="{{ $t->icon }}"></i></span>
-                      <span>{{ bi($t->name_en, $t->name_hi) }}@if ($t->menu_sub_en)<small>{{ bi($t->menu_sub_en, $t->menu_sub_hi) }}</small>@endif</span>
-                    </a>
-                  @endforeach
+              <div class="mega-top">
+                @foreach ($cats->where('slug', '!=', 'calc') as $c)
+                  <div class="dd-group">
+                    <h4>{{ $c->emoji }} {{ bi($c->name_en, $c->name_hi) }}</h4>
+                    @foreach ($c->tools as $t)
+                      <a class="dd-item" href="{{ $t->url() }}">
+                        <span class="ico" style="--ic:{{ $t->color ?: $c->color }}"><i data-lucide="{{ $t->icon }}"></i></span>
+                        <span>{{ bi($t->name_en, $t->name_hi) }}@if ($t->menu_sub_en)<small>{{ bi($t->menu_sub_en, $t->menu_sub_hi) }}</small>@endif</span>
+                      </a>
+                    @endforeach
+                  </div>
+                @endforeach
+              </div>
+              @if ($calcCat)
+                {{-- calculators: one band under the tools, split into short groups so the menu stays on screen --}}
+                <div class="mega-band">
+                  <div class="mega-band-head">
+                    <h4>{{ $calcCat->emoji }} {{ bi($calcCat->name_en, $calcCat->name_hi) }} <span class="count">{{ $calcCat->tools->count() }}</span></h4>
+                    <a class="mega-all" href="{{ url('/') }}#calc">{{ bi('All calculators', 'सभी कैलकुलेटर') }}<i data-lucide="arrow-right"></i></a>
+                  </div>
+                  <div class="mega-band-cols">
+                    @foreach (calc_groups($calcCat->tools) as [$key, $en, $hi, $list])
+                      <div class="dd-group">
+                        <h5>{{ bi($en, $hi) }}</h5>
+                        @foreach ($list as $t)
+                          <a class="dd-item sm" href="{{ $t->url() }}">
+                            <span class="ico" style="--ic:{{ $t->color ?: $calcCat->color }}"><i data-lucide="{{ $t->icon }}"></i></span>
+                            <span>{{ bi(str_replace(' Calculator', '', $t->name_en), str_replace(' कैलकुलेटर', '', $t->name_hi)) }}</span>
+                          </a>
+                        @endforeach
+                      </div>
+                    @endforeach
+                  </div>
                 </div>
-              @endforeach
+              @endif
             </div>
           </div>
         @elseif ($item->type === 'dropdown' || $item->children->isNotEmpty())

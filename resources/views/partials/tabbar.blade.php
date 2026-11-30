@@ -33,8 +33,10 @@
   @foreach (nav_categories() as $c)
     <section class="qn-group">
       <h3 class="group-title">{{ $c->emoji }} {{ bi($c->name_en, $c->name_hi) }}</h3>
+      @foreach ($c->slug === 'calc' ? calc_groups($c->tools) : [[null, null, null, $c->tools]] as [$gk, $gen, $ghi, $list])
+      @if ($gk)<section class="qn-group"><h4 class="qn-sub">{{ bi($gen, $ghi) }}</h4>@endif
       <ul class="list">
-        @foreach ($c->tools as $t)
+        @foreach ($list as $t)
           @php $u = uses_label((int) $t->views); @endphp
           <li class="row qn-row" data-k="{{ $t->search_keywords }} {{ $t->name_en }} {{ $t->name_hi }}">
             <a href="{{ $t->url() }}" @if (isset($tool) && $tool->id === $t->id) aria-current="page" @endif>
@@ -45,6 +47,8 @@
           </li>
         @endforeach
       </ul>
+      @if ($gk)</section>@endif
+      @endforeach
     </section>
   @endforeach
     <p class="empty" id="qnEmpty">{{ bi('No tool found.', 'कोई टूल नहीं मिला।') }}</p>

@@ -165,8 +165,17 @@
       filter();
     });
   });
-  var hash = location.hash.replace('#', '');
-  if (hash && document.querySelector('[data-filter="' + hash + '"]')) document.querySelector('[data-filter="' + hash + '"]').click();
+  /* #calc, #pdf … in the address picks that filter — on load, and when a link on this page changes it
+     (e.g. "All calculators" in the menu while already on the home page) */
+  function hashFilter() {
+    var hash = location.hash.replace('#', ''), chip = hash && document.querySelector('[data-filter="' + hash + '"]');
+    if (!chip) return;
+    chip.click();
+    var box = document.querySelector('.filters');
+    if (box && location.hash) setTimeout(function () { box.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 30);
+  }
+  hashFilter();
+  window.addEventListener('hashchange', hashFilter);
 
   /* ---------- Visitor count ---------- */
   function visitorId() {

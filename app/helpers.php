@@ -84,3 +84,39 @@ if (!function_exists('tool_tips')) {
         return array_map(fn ($t, $i) => ['en' => $t, 'hi' => $hi[$i] ?? null], $en, array_keys($en));
     }
 }
+
+if (!function_exists('calc_groups')) {
+    /**
+     * Calculators split into a few plain groups for menus, home page and footer (instead of one long list of 18+).
+     * A calculator added later from the admin and not listed here goes to "Daily use".
+     * Returns [['key', 'en', 'hi', Collection $tools], …] and leaves out empty groups.
+     */
+    function calc_groups($tools): array
+    {
+        $groups = [
+            'loan' => ['Loan & EMI', 'लोन और EMI', ['home-loan-emi-calculator', 'emi-calculator', 'car-loan-emi-calculator', 'personal-loan-emi-calculator', 'home-loan-eligibility-calculator']],
+            'save' => ['Savings & investment', 'बचत और निवेश', ['sip-calculator', 'lumpsum-calculator', 'fd-calculator', 'rd-calculator', 'ppf-calculator', 'compound-interest-calculator', 'simple-interest-calculator']],
+            'daily' => ['Daily use', 'रोज़ के काम', ['gst-calculator', 'percentage-calculator', 'discount-calculator', 'age-calculator', 'bmi-calculator', 'gratuity-calculator']],
+        ];
+        $tools = collect($tools);
+        $known = collect($groups)->flatMap(fn ($g) => $g[2])->all();
+        $out = [];
+        foreach ($groups as $key => [$en, $hi, $slugs]) {
+            $list = $tools->filter(fn ($t) => in_array($t->slug, $slugs, true))->sortBy(fn ($t) => array_search($t->slug, $slugs, true))->values();
+            if ($key === 'daily') $list = $list->concat($tools->reject(fn ($t) => in_array($t->slug, $known, true)));
+            if ($list->isNotEmpty()) $out[] = [$key, $en, $hi, $list];
+        }
+        return $out;
+    }
+}
+
+if (!function_exists('calc_popular')) {
+    /** The calculators people look for most, in this order (for the home page block and the footer). */
+    function calc_popular($tools, int $limit = 8)
+    {
+        $order = ['home-loan-emi-calculator', 'emi-calculator', 'sip-calculator', 'fd-calculator', 'gst-calculator', 'age-calculator', 'percentage-calculator', 'simple-interest-calculator', 'ppf-calculator', 'rd-calculator'];
+        $tools = collect($tools);
+        return $tools->filter(fn ($t) => in_array($t->slug, $order, true))->sortBy(fn ($t) => array_search($t->slug, $order, true))
+            ->concat($tools->reject(fn ($t) => in_array($t->slug, $order, true)))->take($limit)->values();
+    }
+}

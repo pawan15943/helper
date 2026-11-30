@@ -16,9 +16,12 @@
         <nav class="foot-col" aria-label="{{ $c->name_en }}">
           <h4><span class="dot" style="background:{{ $c->color }}"></span>{{ bi($c->name_en, $c->name_hi) }}</h4>
           <ul>
-            @foreach ($c->tools as $t)
+            @foreach ($c->slug === 'calc' ? calc_popular($c->tools) : $c->tools as $t)
               <li><a href="{{ $t->url() }}">{{ bi($t->name_en, $t->name_hi) }}</a></li>
             @endforeach
+            @if ($c->slug === 'calc' && $c->tools->count() > 8)
+              <li><a class="foot-all" href="{{ url('/') }}#calc">{{ bi('All '.$c->tools->count().' calculators', 'सभी '.$c->tools->count().' कैलकुलेटर') }} →</a></li>
+            @endif
           </ul>
         </nav>
       @endforeach
