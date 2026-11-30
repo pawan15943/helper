@@ -1,0 +1,182 @@
+{
+ "slug": "jati-praman-patra",
+ "category": "certificates",
+ "name_en": "Caste certificate (SC/ST/OBC/MBC)",
+ "name_hi": "जाति प्रमाण पत्र",
+ "aliases": "jati praman patra, jati praman, jaati praman patra, caste certificate rajasthan, cast certificate, sc certificate, st certificate, obc certificate, obc ncl certificate, mbc certificate, non creamy layer certificate, जाति प्रमाण पत्र, जाति प्रमाण, अनुसूचित जाति प्रमाण पत्र, अनुसूचित जनजाति प्रमाण पत्र, ओबीसी प्रमाण पत्र, अन्य पिछड़ा वर्ग प्रमाण पत्र, एमबीसी प्रमाण पत्र",
+ "summary_en": "A caste certificate shows that you belong to a caste in Rajasthan's official SC, ST or OBC list. The Revenue Department issues it as a digitally signed certificate through e-Mitra. You need it to claim reservation, scholarships and other benefits.",
+ "summary_hi": "जाति प्रमाण पत्र बताता है कि आप राजस्थान की अनुसूचित जाति, अनुसूचित जनजाति या अन्य पिछड़ा वर्ग की आधिकारिक सूची की किसी जाति से हैं। राजस्व विभाग इसे ई-मित्र के ज़रिए डिजिटल हस्ताक्षर के साथ जारी करता है। आरक्षण, छात्रवृत्ति और दूसरे लाभ लेने के लिए यह ज़रूरी है।",
+ "documents_en": "Jan Aadhaar number of your family head\nFilled application form (SC/ST form or OBC Central/State form)\nRecent photo pasted on the form (do not staple)\nProof of your or your father's caste: first a revenue record like land jamabandi; if needed, a certified copy of a plot patta from the municipality, development authority, UIT or gram panchayat that shows the caste (only if not online)\nIncome certificate or income tax return papers (only if not online)\nAffidavit given in the form, verified by a responsible person\nCertificates from two responsible persons (for example Sarpanch, Patwari, Gram Sevak, school headmaster, government officer, MLA)\nCopy of old caste certificate, if any (only if not online)\nHalka Patwari inquiry report, if land records are not available online\nOBC: Form M declaration if you live in another state for marriage, study or job\nOBC: transgender certificate, if it applies to you",
+ "documents_hi": "परिवार के मुखिया का जन आधार नंबर\nभरा हुआ आवेदन पत्र (SC/ST फॉर्म या OBC केंद्र/राज्य फॉर्म)\nफॉर्म पर चिपकी नई फोटो (स्टेपल न करें)\nखुद की या पिता की जाति का सबूत: पहले राजस्व रिकॉर्ड जैसे ज़मीन की जमाबंदी; ज़रूरत हो तो नगरपालिका, विकास प्राधिकरण, नगर विकास न्यास या ग्राम पंचायत के भूखंड पट्टे की प्रमाणित कॉपी जिसमें जाति लिखी हो (केवल तब जब ऑनलाइन न हो)\nआय प्रमाण पत्र या आयकर रिटर्न के कागज़ (केवल तब जब ऑनलाइन न हों)\nफॉर्म में दिया शपथ पत्र, किसी उत्तरदायी व्यक्ति से सत्यापित\nदो उत्तरदायी व्यक्तियों का प्रमाण पत्र (जैसे सरपंच, पटवारी, ग्राम सेवक, स्कूल हेडमास्टर, सरकारी अधिकारी, विधायक)\nपुराने जाति प्रमाण पत्र की कॉपी, अगर हो (केवल तब जब ऑनलाइन न हो)\nहल्का पटवारी की जाँच रिपोर्ट, अगर ज़मीन का रिकॉर्ड ऑनलाइन नहीं है\nOBC: दूसरे राज्य में शादी, पढ़ाई या नौकरी के कारण रह रहे हों तो घोषणा पत्र प्रारूप M\nOBC: ट्रांसजेंडर हों तो उसका प्रमाण पत्र",
+ "fees_en": "At an e-Mitra kiosk: Rs 50 per application as e-Mitra service charge, plus any department fee. Printing a digitally signed certificate costs Rs 20 per print. If you apply yourself on SSO, the payment page shows the department fee to pay online. If a kiosk asks for more, complain on toll free 1800-180-6127.",
+ "fees_hi": "ई-मित्र कियोस्क पर: हर आवेदन के लिए ₹50 ई-मित्र सेवा शुल्क, साथ में विभाग का शुल्क (अगर हो)। डिजिटल हस्ताक्षर वाला प्रमाण पत्र प्रिंट करवाने के ₹20 प्रति प्रिंट। अगर आप खुद SSO से आवेदन करते हैं तो भुगतान पेज पर विभाग का शुल्क दिखेगा, वही ऑनलाइन भरें। कियोस्क वाला ज़्यादा पैसे माँगे तो टोल फ्री 1800-180-6127 पर शिकायत करें।",
+ "time_en": "The official papers we checked do not give a fixed number of days. Track your application with the transaction ID or ask at the kiosk.",
+ "time_hi": "जो सरकारी कागज़ हमने देखे, उनमें तय दिन नहीं लिखे हैं। ट्रांज़ैक्शन ID से आवेदन की स्थिति देखें या ई-मित्र पर पूछें।",
+ "official_url": "https://emitra.rajasthan.gov.in/",
+ "source_name": "e-Mitra / SSO Rajasthan, Revenue Department, Govt of Rajasthan",
+ "meta_desc_en": "Rajasthan caste certificate (SC/ST/OBC): who can apply, documents, Rs 50 kiosk fee, SSO and e-Mitra steps, status check and download.",
+ "meta_desc_hi": "राजस्थान जाति प्रमाण पत्र (SC/ST/OBC): कौन आवेदन करे, ज़रूरी दस्तावेज़, शुल्क, SSO और ई-मित्र से आवेदन, स्टेटस और डाउनलोड की जानकारी।",
+ "sections": [
+  {
+   "type": "list",
+   "title_en": "Types of caste certificate on e-Mitra",
+   "title_hi": "ई-मित्र पर जाति प्रमाण पत्र के प्रकार",
+   "body_en": "Caste Certificate - SC/ST (Resident of Rajasthan)\nCaste Certificate - OBC for State (Rajasthan jobs and admissions)\nCaste Certificate - OBC Central (central government use)\nCaste Certificate - SC-ST migrated (Central), for people who came from another state\nCaste Certificate - Minority\nCaste Certificate - General",
+   "body_hi": "जाति प्रमाण पत्र - SC/ST (राजस्थान के निवासी)\nजाति प्रमाण पत्र - OBC राज्य हेतु (राजस्थान की नौकरी और प्रवेश)\nजाति प्रमाण पत्र - OBC केंद्र हेतु (केंद्र सरकार के काम के लिए)\nजाति प्रमाण पत्र - SC-ST माइग्रेटेड (केंद्र), दूसरे राज्य से आए लोगों के लिए\nजाति प्रमाण पत्र - अल्पसंख्यक\nजाति प्रमाण पत्र - सामान्य"
+  },
+  {
+   "type": "list",
+   "title_en": "Who can apply",
+   "title_hi": "कौन आवेदन कर सकता है",
+   "body_en": "A person whose caste is in Rajasthan's official SC, ST or OBC list\nThe family should not have migrated to Rajasthan from another state (migrated SC/ST people use the separate 'migrated' service)\nYou should not already have a caste certificate from another district or state\nOBC: you also declare that you are not in the creamy layer, and give your parents' job, income and land details\nRajasthan natives living in another state for marriage, study or job can apply with declaration form M\nChildren of single mothers (divorced, living apart, or father unknown) can get the certificate in the mother's name and caste, as per the 2021 circular\nMBC: no separate MBC service was found in the e-Mitra list; ask the kiosk which form to use",
+   "body_hi": "वह व्यक्ति जिसकी जाति राजस्थान की SC, ST या OBC की आधिकारिक सूची में है\nपरिवार दूसरे राज्य से राजस्थान में आकर न बसा हो (ऐसे SC/ST लोगों के लिए अलग 'माइग्रेटेड' सेवा है)\nआपने किसी दूसरे ज़िले या राज्य से पहले जाति प्रमाण पत्र न बनवाया हो\nOBC: आपको यह भी घोषणा करनी होती है कि आप क्रीमी लेयर में नहीं हैं, और माता-पिता की नौकरी, आय और ज़मीन की जानकारी देनी होती है\nराजस्थान के मूल निवासी जो शादी, पढ़ाई या नौकरी के लिए दूसरे राज्य में रहते हैं, घोषणा पत्र M के साथ आवेदन कर सकते हैं\nएकल महिला (तलाकशुदा, अलग रह रही, या पिता की जानकारी नहीं) के बच्चों का प्रमाण पत्र 2021 के परिपत्र के अनुसार माता के नाम और जाति से बन सकता है\nMBC: ई-मित्र की सूची में MBC की अलग सेवा नहीं मिली; कौन सा फॉर्म भरना है, ई-मित्र से पूछें"
+  },
+  {
+   "type": "steps",
+   "group_en": "How to apply",
+   "group_hi": "आवेदन कैसे करें",
+   "title_en": "Online (SSO)",
+   "title_hi": "ऑनलाइन (SSO)",
+   "body_en": "Log in at sso.rajasthan.gov.in with your SSO ID\nOpen the E-MITRA app from the dashboard\nUnder Services, click Certificate services (Application)\nSearch the right service, for example 'Application form for Caste Certificate -SC/ST (Resident of Rajasthan)' or 'Application form for Caste Certificate -OBC for State'\nEnter your family's Jan Aadhaar number, click Show Family Members and select the person\nClick Verify and Fetch Detail and enter the OTP sent to the Jan Aadhaar mobile number\nCheck the details that fill in, click Fetch Address and save current and permanent address\nFill the caste certificate form fields\nUpload each document and click ADD, then click Save\nGo to payment, check the department fee, enter your email and pay by UPI, QR code, net banking or other option\nDownload the receipt and note the transaction ID",
+   "body_hi": "sso.rajasthan.gov.in पर अपनी SSO ID से लॉगिन करें\nडैशबोर्ड में E-MITRA ऐप खोलें\nसर्विसेज में प्रमाण पत्र सेवायें (Application) पर क्लिक करें\nसही सेवा खोजें, जैसे 'Application form for Caste Certificate -SC/ST (Resident of Rajasthan)' या 'Application form for Caste Certificate -OBC for State'\nपरिवार का जन आधार नंबर डालें, Show Family Members पर क्लिक करके सदस्य चुनें\nVerify and Fetch Detail पर क्लिक करें और जन आधार वाले मोबाइल पर आया OTP डालें\nअपने आप भरी जानकारी जाँचें, Fetch Address दबाकर वर्तमान और स्थायी पता सेव करें\nजाति प्रमाण पत्र फॉर्म की जानकारी भरें\nहर दस्तावेज़ अपलोड करके ADD दबाएँ, फिर Save करें\nभुगतान पर जाएँ, विभाग का शुल्क देखें, ईमेल डालें और UPI, QR कोड, नेट बैंकिंग आदि से भुगतान करें\nरसीद डाउनलोड करें और ट्रांज़ैक्शन ID लिख लें"
+  },
+  {
+   "type": "steps",
+   "group_en": "How to apply",
+   "group_hi": "आवेदन कैसे करें",
+   "title_en": "At an e-Mitra centre",
+   "title_hi": "ई-मित्र केंद्र पर",
+   "body_en": "Get the right application form (SC/ST or OBC) from the kiosk or the e-Mitra 'Application forms / Guidelines' page\nFill it, sign the affidavit and get two responsible persons (witnesses) to sign\nIf land records are not online, get the Halka Patwari inquiry report on the form\nTake the form, photo, Jan Aadhaar and proof documents to the nearest e-Mitra kiosk\nThe operator applies under the right caste certificate service and uploads your papers\nTell the operator the OTP that comes on your Jan Aadhaar mobile number\nPay Rs 50 e-Mitra charge plus any department fee and take the receipt with the transaction ID",
+   "body_hi": "सही आवेदन फॉर्म (SC/ST या OBC) कियोस्क से या ई-मित्र के 'Application forms / Guidelines' पेज से लें\nफॉर्म भरें, शपथ पत्र पर हस्ताक्षर करें और दो उत्तरदायी व्यक्तियों (गवाह) से हस्ताक्षर करवाएँ\nज़मीन का रिकॉर्ड ऑनलाइन न हो तो फॉर्म पर हल्का पटवारी की जाँच रिपोर्ट लें\nफॉर्म, फोटो, जन आधार और सबूत के कागज़ लेकर नज़दीकी ई-मित्र कियोस्क पर जाएँ\nऑपरेटर सही जाति प्रमाण पत्र सेवा में आवेदन करके कागज़ अपलोड करेगा\nजन आधार वाले मोबाइल पर आया OTP ऑपरेटर को बताएँ\n₹50 ई-मित्र शुल्क और विभाग का शुल्क (अगर हो) देकर ट्रांज़ैक्शन ID वाली रसीद लें"
+  },
+  {
+   "type": "text",
+   "title_en": "Check your application status",
+   "title_hi": "आवेदन की स्थिति कैसे देखें",
+   "body_en": "Keep the receipt and the transaction ID (token number) you get after payment.\n\nOpen the e-Mitra 'Online verification / Transaction Status' page and enter the transaction ID. It shows the status, the life cycle (which level the file is at, with remarks) and lets you verify the certificate.\n\nWhen it is approved, download the digitally signed certificate from the e-Mitra 'Download Certificates' page (Bonafide/Caste Certificate) using the transaction ID. An e-Mitra kiosk can also print it for you.",
+   "body_hi": "भुगतान के बाद मिली रसीद और ट्रांज़ैक्शन ID (टोकन नंबर) संभाल कर रखें।\n\nई-मित्र के 'Online verification / Transaction Status' पेज पर ट्रांज़ैक्शन ID डालें। इसमें आवेदन की स्थिति, लाइफ साइकिल (फाइल किस स्तर पर है और क्या टिप्पणी है) दिखती है और प्रमाण पत्र की जाँच भी हो सकती है।\n\nमंज़ूरी के बाद डिजिटल हस्ताक्षर वाला प्रमाण पत्र ई-मित्र के 'Download Certificates' पेज (Bonafide/Caste Certificate) से ट्रांज़ैक्शन ID डालकर डाउनलोड करें। ई-मित्र कियोस्क से प्रिंट भी करवा सकते हैं।"
+  },
+  {
+   "type": "links",
+   "title_en": "Official links",
+   "title_hi": "आधिकारिक लिंक",
+   "body_en": "SSO Rajasthan login | https://sso.rajasthan.gov.in/signin\ne-Mitra portal | https://emitra.rajasthan.gov.in/\nApplication forms and guidelines | https://emitra.rajasthan.gov.in/emitra/report/guideline\nSC/ST caste certificate form (PDF) | https://emitraapp.rajasthan.gov.in//emitrashared/USER_MGMT_DOCS/GUIDELINE_AND_EFORM/2022/10/13/GAndE_1665675056372.pdf\nOBC caste certificate form (PDF) | https://emitraapp.rajasthan.gov.in//emitrashared_2026/USER_MGMT_DOCS/GUIDELINE_AND_EFORM/2026/6/3/GAndE_1780464107335.pdf\nStatus / verify certificate | https://emitra.rajasthan.gov.in/emitra/online-verification\nDownload certificate | https://emitra.rajasthan.gov.in/emitra/certificates\nCaste certificate guidelines (Social Justice Dept) | https://sje.rajasthan.gov.in/Default.aspx?PageID=317",
+   "body_hi": "SSO राजस्थान लॉगिन | https://sso.rajasthan.gov.in/signin\nई-मित्र पोर्टल | https://emitra.rajasthan.gov.in/\nआवेदन फॉर्म और दिशा-निर्देश | https://emitra.rajasthan.gov.in/emitra/report/guideline\nSC/ST जाति प्रमाण पत्र फॉर्म (PDF) | https://emitraapp.rajasthan.gov.in//emitrashared/USER_MGMT_DOCS/GUIDELINE_AND_EFORM/2022/10/13/GAndE_1665675056372.pdf\nOBC जाति प्रमाण पत्र फॉर्म (PDF) | https://emitraapp.rajasthan.gov.in//emitrashared_2026/USER_MGMT_DOCS/GUIDELINE_AND_EFORM/2026/6/3/GAndE_1780464107335.pdf\nस्टेटस / प्रमाण पत्र जाँच | https://emitra.rajasthan.gov.in/emitra/online-verification\nप्रमाण पत्र डाउनलोड | https://emitra.rajasthan.gov.in/emitra/certificates\nजाति प्रमाण पत्र दिशा-निर्देश (सामाजिक न्याय विभाग) | https://sje.rajasthan.gov.in/Default.aspx?PageID=317"
+  }
+ ],
+ "faqs": [
+  {
+   "q_en": "Do I need the Patwari's signature?",
+   "q_hi": "क्या पटवारी के हस्ताक्षर ज़रूरी हैं?",
+   "a_en": "The official form asks for a Halka Patwari inquiry report only when your caste cannot be confirmed from revenue records like jamabandi or other documents available online. You always need two responsible persons as witnesses.",
+   "a_hi": "सरकारी फॉर्म में हल्का पटवारी की जाँच रिपोर्ट तभी चाहिए जब जमाबंदी जैसे राजस्व रिकॉर्ड या दूसरे दस्तावेज़ ऑनलाइन न मिलें। दो उत्तरदायी व्यक्तियों की गवाही हमेशा चाहिए।",
+   "basis": "YouTube comments (XTZHlsn_ljc, rJ7uz1tLqbA: 'Patwari/VDO ke signature?') + official SC/ST and OBC forms"
+  },
+  {
+   "q_en": "Can I apply without Jan Aadhaar?",
+   "q_hi": "क्या जन आधार के बिना आवेदन हो सकता है?",
+   "a_en": "The official online process starts with your family's Jan Aadhaar number and an OTP on its mobile number. If you do not have Jan Aadhaar, get it made first.",
+   "a_hi": "सरकारी ऑनलाइन प्रक्रिया परिवार के जन आधार नंबर और उसके मोबाइल पर आए OTP से शुरू होती है। जन आधार नहीं है तो पहले वह बनवाएँ।",
+   "basis": "YouTube comments (XTZHlsn_ljc: 'Can we apply without janadhar?') + official e-Mitra guide"
+  },
+  {
+   "q_en": "My application was sent back asking for documents. What now?",
+   "q_hi": "आवेदन वापस भेजकर दस्तावेज़ माँगे गए हैं। अब क्या करें?",
+   "a_en": "The officer may ask for proof like jamabandi, an old caste certificate of a family member or income proof. Arrange the asked document and resubmit through your SSO ID or the same kiosk.",
+   "a_hi": "अधिकारी जमाबंदी, परिवार के किसी सदस्य का पुराना जाति प्रमाण पत्र या आय का सबूत माँग सकता है। माँगा गया दस्तावेज़ लगाकर अपनी SSO ID या उसी कियोस्क से दोबारा जमा करें।",
+   "basis": "YouTube comments (XTZHlsn_ljc, OB1J71Cp2Q4: 'send back aya, jamabandi/income proof maang raha')"
+  },
+  {
+   "q_en": "Can my child get a caste certificate in my name as a single mother?",
+   "q_hi": "क्या एकल माँ के नाम से बच्चे का जाति प्रमाण पत्र बन सकता है?",
+   "a_en": "Yes, as per the Social Justice Department circular of 18 October 2021. It covers divorced women, women living apart from the husband, and cases where the father is not known, when the child is raised by the mother.",
+   "a_hi": "हाँ, सामाजिक न्याय विभाग के 18 अक्टूबर 2021 के परिपत्र के अनुसार। यह तलाकशुदा, पति से अलग रह रही महिलाओं और पिता की जानकारी न होने के मामलों में लागू है, जब बच्चे का पालन माँ ने किया हो।",
+   "basis": "Official circular on e-Mitra guidelines page; People ask about single parents"
+  },
+  {
+   "q_en": "How many days does it take?",
+   "q_hi": "कितने दिन में बनता है?",
+   "a_en": "The official papers we checked do not give a fixed number of days. Track it on the e-Mitra 'Online verification / Transaction Status' page with your transaction ID.",
+   "a_hi": "जो सरकारी कागज़ हमने देखे, उनमें तय दिन नहीं लिखे हैं। ई-मित्र के 'Online verification / Transaction Status' पेज पर ट्रांज़ैक्शन ID से देखें।",
+   "basis": "YouTube comments (OB1J71Cp2Q4: 'kitna time lagta hai?')"
+  },
+  {
+   "q_en": "Do I need to renew my OBC certificate?",
+   "q_hi": "क्या OBC प्रमाण पत्र दोबारा बनवाना पड़ता है?",
+   "a_en": "The official papers we checked do not state a validity period. Check the rule in the exam, job or scheme notice you are applying for, because some ask for a recent non-creamy layer certificate.",
+   "a_hi": "जो सरकारी कागज़ हमने देखे, उनमें वैधता अवधि नहीं लिखी है। जिस परीक्षा, नौकरी या योजना में आवेदन कर रहे हैं उसकी सूचना में नियम देखें, क्योंकि कुछ में नया नॉन-क्रीमी लेयर प्रमाण पत्र माँगा जाता है।",
+   "basis": "YouTube comments (XTZHlsn_ljc: 'OBC 2019 ka hai, renew karvana padega?')"
+  },
+  {
+   "q_en": "How do I download the certificate?",
+   "q_hi": "प्रमाण पत्र कैसे डाउनलोड करें?",
+   "a_en": "Open the e-Mitra 'Download Certificates' page, choose Bonafide/Caste Certificate and enter your transaction ID. A kiosk can print it for Rs 20.",
+   "a_hi": "ई-मित्र का 'Download Certificates' पेज खोलें, Bonafide/Caste Certificate चुनें और ट्रांज़ैक्शन ID डालें। कियोस्क ₹20 में प्रिंट कर सकता है।",
+   "basis": "YouTube comments (XTZHlsn_ljc, OB1J71Cp2Q4: download/track questions) + e-Mitra portal"
+  }
+ ],
+ "video": {
+  "youtube_id": "rJ7uz1tLqbA",
+  "title": "Rajasthan Caste Certificate 2025 | Jati Praman Patra Online Kaise Banaye",
+  "channel": "Helping Sikar",
+  "published": "2025-06",
+  "views": "about 20,600 views, 199 likes, 85 comments (Oct 2026)",
+  "why": "Comments were readable through YouTube's comment feed. Several viewers say it helped; others ask what to upload under 'other documents' and affidavit, which the video does not cover in full. Picked for a live SSO ID walkthrough that matches the official SSO > e-Mitra > Jan Aadhaar OTP flow, Rajasthan-specific, Hindi, good likes for its size."
+ },
+ "videos_alt": [
+  {
+   "youtube_id": "OB1J71Cp2Q4",
+   "title": "जाति प्रमाण पत्र ऑनलाइन कैसे बनाएं 2026 | Rajasthan Caste Certificate Kaise Banaye Mobile Se free m",
+   "channel": "Form Guru Hindi",
+   "published": "2026-08",
+   "views": "about 9,800 views, 83 likes",
+   "why": "Newest (Aug 2026) Hindi guide for applying from SSO ID on mobile; comments are questions (tracking, income proof, timing), no complaints about wrong steps."
+  }
+ ],
+ "facts": [
+  {
+   "fact": "e-Mitra Revenue Department caste services: SC/ST (Resident of Rajasthan), OBC for State, OBC Central, SC-ST migrated (Central), Minority, General; OBC form updated 03-06-2026",
+   "url": "https://emitra.rajasthan.gov.in/emitra/report/guideline"
+  },
+  {
+   "fact": "Official SSO steps for SC/ST caste certificate: SSO login > E-MITRA > प्रमाण पत्र सेवायें (Application) > search service > Jan Aadhaar > Show Family Members > Verify and Fetch Detail > OTP > Fetch Address > form > upload with ADD > Save > pay > receipt",
+   "url": "https://emitraapp.rajasthan.gov.in//emitrashared_2024/USER_MGMT_DOCS/GUIDELINE_AND_EFORM/2024/7/25/GAndE_1721882646019.docx"
+  },
+  {
+   "fact": "SC/ST form (Annexure-A): Jan Aadhaar of family head, affidavit (member of listed caste, not migrated from other state, no certificate from other district/state), two witnesses, Halka Patwari report if revenue record not online, and list of documents (photo, jamabandi/patta, income certificate/ITR if not online, two responsible persons, old caste certificate if not online)",
+   "url": "https://emitraapp.rajasthan.gov.in//emitrashared/USER_MGMT_DOCS/GUIDELINE_AND_EFORM/2022/10/13/GAndE_1665675056372.pdf"
+  },
+  {
+   "fact": "OBC Central/State form (Annexure B-1): asks parents' posts, income, land, wealth; non-creamy layer declaration; Form M for Rajasthan natives living in other states for marriage/study/job; transgender certificate if applicable",
+   "url": "https://emitraapp.rajasthan.gov.in//emitrashared_2026/USER_MGMT_DOCS/GUIDELINE_AND_EFORM/2026/6/3/GAndE_1780464107335.pdf"
+  },
+  {
+   "fact": "Circular 18-10-2021 (SJE): caste certificates of children of single women (divorced, separated, father unknown) can be issued in mother's name and caste",
+   "url": "https://emitraapp.rajasthan.gov.in//emitrashared/USER_MGMT_DOCS/GUIDELINE_AND_EFORM/2021/10/20/GAndE_1634706457716.pdf"
+  },
+  {
+   "fact": "e-Mitra Circular 35: caste certificate application services Rs 50 per service; printout of digitally signed caste certificates Rs 20 per page",
+   "url": "https://emitraapp.rajasthan.gov.in//emitrashared_2024/USER_MGMT_DOCS/officeorderManagement/2024/4/30/GAndE_1714477500386.pdf"
+  },
+  {
+   "fact": "e-Mitra rate page: departmental charges additional; overcharging complaints on 1800-180-6127",
+   "url": "https://emitra.rajasthan.gov.in/emitra/rate"
+  },
+  {
+   "fact": "Status and certificate check at Online verification / Transaction Status; download at Download Certificates (Bonafide/Caste)",
+   "url": "https://emitra.rajasthan.gov.in/emitra/online-verification"
+  },
+  {
+   "fact": "Social Justice Department hosts caste certificate guideline circulars (1975-2018)",
+   "url": "https://sje.rajasthan.gov.in/Default.aspx?PageID=317"
+  }
+ ],
+ "uncertain": [
+  "No separate MBC caste certificate service found in the e-Mitra service list; how MBC certificates are applied for was not confirmed officially.",
+  "Official step-by-step guide was found only for SC/ST; OBC steps assumed to follow the same e-Mitra flow.",
+  "No official time limit (days) found.",
+  "Validity period of OBC non-creamy layer certificate not stated in documents checked.",
+  "Department fee when applying yourself via SSO not stated.",
+  "Exact issuing officer (Tehsildar or SDM) not stated; e-Mitra guidelines attach lists of SDM / sub-divisional offices."
+ ]
+}

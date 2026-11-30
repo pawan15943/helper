@@ -4,6 +4,7 @@ namespace App\Providers;
 
 use App\Console\Commands\BuildIcons;
 use App\Models\MenuItem;
+use App\Models\ServiceCategory;
 use App\Models\Setting;
 use App\Models\Tool;
 use Illuminate\Support\ServiceProvider;
@@ -30,7 +31,7 @@ class AppServiceProvider extends ServiceProvider
             $queued = true;
             $this->app->terminating(fn () => BuildIcons::build());
         };
-        foreach ([Tool::class, MenuItem::class, Setting::class] as $model) {
+        foreach ([Tool::class, MenuItem::class, ServiceCategory::class, Setting::class] as $model) {
             $model::saved($rebuild);
             $model::deleted($rebuild);
         }

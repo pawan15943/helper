@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" fill="none">
+  <!-- Helper banner art: certificates (drawn for this site) -->
+  <circle cx="300" cy="40" r="70" fill="#fff" fill-opacity=".08"/>
+  <circle cx="60" cy="210" r="44" fill="#fff" fill-opacity=".07"/>
+  <g transform="rotate(-9 190 130)"><rect x="96" y="34" width="168" height="196" rx="14" fill="#fff" fill-opacity=".28"/></g>
+  <g transform="rotate(5 200 128)">
+    <rect x="112" y="26" width="172" height="200" rx="14" fill="#fff"/>
+    <rect x="134" y="50" width="96" height="12" rx="6" fill="#1d1d1f" fill-opacity=".82"/>
+    <rect x="134" y="74" width="128" height="7" rx="3.5" fill="#d1d1d6"/>
+    <rect x="134" y="90" width="112" height="7" rx="3.5" fill="#d1d1d6"/>
+    <rect x="134" y="106" width="122" height="7" rx="3.5" fill="#d1d1d6"/>
+    <rect x="134" y="122" width="84" height="7" rx="3.5" fill="#d1d1d6"/>
+    <path d="M136 176c10-12 18 8 28-4s14 6 22-2" stroke="#0a84ff" stroke-width="3" stroke-linecap="round"/>
+    <rect x="134" y="186" width="58" height="3" rx="1.5" fill="#c7c7cc"/>
+    <path d="M238 196l-8 24 12-6 8 10 4-26z" fill="#ff9f0a"/>
+    <path d="M262 196l8 24-12-6-8 10-4-26z" fill="#ff9500"/>
+    <circle cx="250" cy="182" r="22" fill="#ffd60a"/>
+    <circle cx="250" cy="182" r="15" fill="none" stroke="#fff" stroke-width="2.5" stroke-dasharray="3 3"/>
+    <path d="M242 182l6 6 11-12" stroke="#b45f00" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <circle cx="74" cy="64" r="26" fill="#fff" fill-opacity=".9"/>
+  <circle cx="74" cy="64" r="19" fill="none" stroke="#ff3b30" stroke-width="2.5"/>
+  <path d="M64 64l7 7 13-14" stroke="#ff3b30" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M318 150l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#fff" fill-opacity=".9"/>
+  <path d="M40 130l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#fff" fill-opacity=".8"/>
+</svg>

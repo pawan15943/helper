@@ -1,0 +1,164 @@
+{
+  "slug": "sso-id",
+  "category": "identity-family",
+  "name_en": "Create SSO ID (Rajasthan Single Sign-On)",
+  "name_hi": "SSO आईडी बनाएँ (राजस्थान सिंगल साइन-ऑन)",
+  "aliases": "sso id, ssoid, sso id kaise banaye, rajasthan sso, raj sso, rajsso, sso.rajasthan.gov.in, sso registration, sso login, sso id bhul gaye, forgot sso id, sso password reset, sso id password bhool gaye, एसएसओ आईडी, SSO आईडी, एसएसओ आईडी कैसे बनाएं, SSO आईडी भूल गए",
+  "summary_en": "SSO ID is your single login for Rajasthan government websites. With one username and password you can use many state services, such as Jan Aadhaar, job applications and e-Mitra services. Citizens can make it for themselves on sso.rajasthan.gov.in.",
+  "summary_hi": "SSO आईडी राजस्थान सरकार की वेबसाइटों के लिए आपका एक ही लॉगिन है। एक यूज़रनेम और पासवर्ड से आप कई राज्य सेवाएं इस्तेमाल कर सकते हैं, जैसे जन आधार, भर्ती आवेदन और ई-मित्र सेवाएं। नागरिक sso.rajasthan.gov.in पर इसे खुद बना सकते हैं।",
+  "documents_en": "Jan Aadhaar number (for the Jan Aadhaar option), or a Google account (for the Google option)\nA mobile phone to receive the OTP\nIf your own mobile is not in Jan Aadhaar, the OTP can go to the head of family's mobile\nGovernment employees use the separate Govt. Employee option",
+  "documents_hi": "जन आधार नंबर (जन आधार विकल्प के लिए), या Google खाता (Google विकल्प के लिए)\nOTP पाने के लिए मोबाइल फोन\nअगर आपका मोबाइल जन आधार में दर्ज नहीं है, तो OTP परिवार के मुखिया के मोबाइल पर जा सकता है\nसरकारी कर्मचारी अलग Govt. Employee विकल्प से बनाते हैं",
+  "fees_en": "The SSO portal does not show any fee for making your own SSO ID. If you take help at an e-Mitra kiosk, the operator may charge a service fee; ask before you start.",
+  "fees_hi": "SSO पोर्टल पर अपनी SSO आईडी बनाने का कोई शुल्क नहीं दिखाया गया है। ई-मित्र कियोस्क पर मदद लेने पर ऑपरेटर सेवा शुल्क ले सकता है; शुरू करने से पहले पूछ लें।",
+  "time_en": "Usually done in one sitting once the OTP is verified. The portal does not state a fixed time.",
+  "time_hi": "OTP सत्यापन के बाद आमतौर पर एक ही बार में बन जाती है। पोर्टल पर कोई तय समय नहीं बताया गया है।",
+  "official_url": "https://sso.rajasthan.gov.in/register",
+  "source_name": "Rajasthan Single Sign-On (RajSSO), Department of IT & Communication, Govt of Rajasthan",
+  "meta_desc_en": "Make your Rajasthan SSO ID with Jan Aadhaar or Google, recover a forgotten SSO ID or password by SMS, and find district SSO helpdesk numbers.",
+  "meta_desc_hi": "जन आधार या Google से राजस्थान SSO आईडी बनाएं, भूली हुई SSO आईडी या पासवर्ड SMS से वापस पाएं, और ज़िला SSO हेल्पडेस्क नंबर देखें।",
+  "sections": [
+    {
+      "type": "list",
+      "title_en": "Benefits of an SSO ID",
+      "title_hi": "SSO आईडी के फायदे",
+      "body_en": "One login for many Rajasthan government websites and apps\nApply for Jan Aadhaar and update it yourself, free of cost\nApply for many services and jobs from home\nNo need to remember a separate password for each site",
+      "body_hi": "राजस्थान सरकार की कई वेबसाइटों और ऐप्स के लिए एक ही लॉगिन\nजन आधार के लिए खुद आवेदन और संशोधन, बिना शुल्क\nघर बैठे कई सेवाओं और नौकरियों के लिए आवेदन\nहर साइट का अलग पासवर्ड याद रखने की ज़रूरत नहीं"
+    },
+    {
+      "type": "list",
+      "title_en": "Who can register",
+      "title_hi": "कौन रजिस्टर कर सकता है",
+      "body_en": "Citizens and businesses: choose Citizen/Udhyog\nGovernment employees: choose Govt. Employee\nCitizens can register with Jan Aadhaar or with a Google account",
+      "body_hi": "नागरिक और उद्योग: Citizen/Udhyog चुनें\nसरकारी कर्मचारी: Govt. Employee चुनें\nनागरिक जन आधार या Google खाते से रजिस्टर कर सकते हैं"
+    },
+    {
+      "type": "steps",
+      "group_en": "How to apply",
+      "group_hi": "आवेदन कैसे करें",
+      "title_en": "Online (SSO)",
+      "title_hi": "ऑनलाइन (SSO)",
+      "body_en": "Open sso.rajasthan.gov.in and click Registration\nChoose Citizen/Udhyog\nPick Jan Aadhaar (or Google)\nEnter your Jan Aadhaar number and select your name from the family list\nVerify with the OTP sent to the mobile (or to the head of family's mobile if yours is not in Jan Aadhaar)\nChoose a username (your SSO ID) and a strong password as per the password policy\nSubmit, then log in with the new SSO ID, password and captcha",
+      "body_hi": "sso.rajasthan.gov.in खोलें और Registration पर क्लिक करें\nCitizen/Udhyog चुनें\nजन आधार (या Google) चुनें\nअपना जन आधार नंबर डालें और परिवार की सूची में से अपना नाम चुनें\nमोबाइल पर आए OTP से सत्यापन करें (आपका मोबाइल जन आधार में न हो तो मुखिया के मोबाइल पर OTP आएगा)\nयूज़रनेम (आपकी SSO आईडी) और पासवर्ड नीति के अनुसार मज़बूत पासवर्ड चुनें\nसबमिट करें, फिर नई SSO आईडी, पासवर्ड और कैप्चा से लॉगिन करें"
+    },
+    {
+      "type": "steps",
+      "group_en": "How to apply",
+      "group_hi": "आवेदन कैसे करें",
+      "title_en": "At an e-Mitra centre",
+      "title_hi": "ई-मित्र केंद्र पर",
+      "body_en": "Go to an e-Mitra kiosk with your Jan Aadhaar number and the mobile that gets the OTP\nThe operator opens the same registration page on sso.rajasthan.gov.in\nYou share the OTP yourself and choose your own password\nWrite down your SSO ID and keep the password secret\nPay any service fee the operator asks and keep the receipt",
+      "body_hi": "जन आधार नंबर और OTP वाला मोबाइल लेकर ई-मित्र कियोस्क पर जाएं\nऑपरेटर sso.rajasthan.gov.in पर वही रजिस्ट्रेशन पेज खोलेगा\nOTP खुद बताएं और पासवर्ड खुद चुनें\nअपनी SSO आईडी लिख लें और पासवर्ड गुप्त रखें\nऑपरेटर कोई सेवा शुल्क ले तो उसकी रसीद रखें"
+    },
+    {
+      "type": "steps",
+      "group_en": "Forgot SSO ID or password",
+      "group_hi": "SSO आईडी या पासवर्ड भूल गए",
+      "title_en": "Forgot SSO ID",
+      "title_hi": "SSO आईडी भूल गए",
+      "body_en": "From your registered mobile, type RJ SSO\nSend it as SMS to 9223166166\nYour SSO ID comes back by SMS\nThis works only if you logged in to SSO at least once on or after 07/09/2018",
+      "body_hi": "अपने रजिस्टर्ड मोबाइल से RJ SSO लिखें\nइसे 9223166166 पर SMS करें\nआपकी SSO आईडी SMS से मिल जाएगी\nयह तभी काम करता है जब आपने 07/09/2018 या उसके बाद कम से कम एक बार SSO में लॉगिन किया हो"
+    },
+    {
+      "type": "steps",
+      "group_en": "Forgot SSO ID or password",
+      "group_hi": "SSO आईडी या पासवर्ड भूल गए",
+      "title_en": "Forgot password",
+      "title_hi": "पासवर्ड भूल गए",
+      "body_en": "On the login page click I Forgot my Password\nEnter your registered mobile or personal email and the captcha, then follow the steps\nOr from your registered mobile, SMS RJ SSO PASSWORD to 9223166166\nThe SMS method also needs at least one login on or after 07/09/2018",
+      "body_hi": "लॉगिन पेज पर I Forgot my Password पर क्लिक करें\nअपना रजिस्टर्ड मोबाइल या निजी ईमेल और कैप्चा डालें, फिर आगे के चरण पूरे करें\nया रजिस्टर्ड मोबाइल से RJ SSO PASSWORD लिखकर 9223166166 पर SMS करें\nSMS तरीके के लिए भी 07/09/2018 या उसके बाद कम से कम एक बार लॉगिन ज़रूरी है"
+    },
+    {
+      "type": "text",
+      "title_en": "Need help?",
+      "title_hi": "मदद चाहिए?",
+      "body_en": "The SSO portal has a Helpdesk Details page with a RajSSO helpdesk number and email for every district (for example Jaipur 0141-2928239, sso.jaipur@rajasthan.gov.in).\n\nYou can also log in with Meri Pehchaan from the SSO login page.",
+      "body_hi": "SSO पोर्टल के Helpdesk Details पेज पर हर ज़िले का RajSSO हेल्पडेस्क नंबर और ईमेल दिया है (जैसे जयपुर 0141-2928239, sso.jaipur@rajasthan.gov.in)।\n\nSSO लॉगिन पेज से मेरी पहचान (Meri Pehchaan) के ज़रिए भी लॉगिन कर सकते हैं।"
+    },
+    {
+      "type": "links",
+      "title_en": "Official links",
+      "title_hi": "आधिकारिक लिंक",
+      "body_en": "SSO login | https://sso.rajasthan.gov.in/signin\nNew SSO registration | https://sso.rajasthan.gov.in/register\nForgot SSO ID | https://sso.rajasthan.gov.in/forgotsd\nForgot password | https://sso.rajasthan.gov.in/forgot\nSSO helpdesk details | https://sso.rajasthan.gov.in/helpdesk\nPassword policy | https://sso.rajasthan.gov.in/passwordpolicy",
+      "body_hi": "SSO लॉगिन | https://sso.rajasthan.gov.in/signin\nनया SSO रजिस्ट्रेशन | https://sso.rajasthan.gov.in/register\nSSO आईडी भूल गए | https://sso.rajasthan.gov.in/forgotsd\nपासवर्ड भूल गए | https://sso.rajasthan.gov.in/forgot\nSSO हेल्पडेस्क | https://sso.rajasthan.gov.in/helpdesk\nपासवर्ड नीति | https://sso.rajasthan.gov.in/passwordpolicy"
+    }
+  ],
+  "faqs": [
+    {
+      "q_en": "Can I make an SSO ID without Jan Aadhaar?",
+      "q_hi": "क्या जन आधार के बिना SSO आईडी बन सकती है?",
+      "a_en": "Yes. The registration page also has a Google option for citizens. Jan Aadhaar is better for Rajasthan residents because your family details come in directly.",
+      "a_hi": "हाँ। रजिस्ट्रेशन पेज पर नागरिकों के लिए Google का विकल्प भी है। राजस्थान निवासियों के लिए जन आधार बेहतर है क्योंकि परिवार की जानकारी सीधे आ जाती है।",
+      "basis": "Official SSO registration page; YouTube video titles ('without Gmail', 'Jan Aadhaar se')"
+    },
+    {
+      "q_en": "My mobile number is not in Jan Aadhaar. How will I get the OTP?",
+      "q_hi": "मेरा मोबाइल नंबर जन आधार में नहीं है, OTP कैसे आएगा?",
+      "a_en": "The portal offers to send the OTP to the head of family's mobile instead. You can later update your own mobile in Jan Aadhaar through SSO or e-Mitra.",
+      "a_hi": "पोर्टल OTP को परिवार के मुखिया के मोबाइल पर भेजने का विकल्प देता है। बाद में SSO या ई-मित्र से अपना मोबाइल जन आधार में अपडेट करवा सकते हैं।",
+      "basis": "Official SSO registration page prompt; YouTube video titles"
+    },
+    {
+      "q_en": "I forgot my SSO ID. How do I find it?",
+      "q_hi": "मैं अपनी SSO आईडी भूल गया, कैसे पता करें?",
+      "a_en": "From your registered mobile, SMS RJ SSO to 9223166166. You must have logged in at least once on or after 07/09/2018.",
+      "a_hi": "रजिस्टर्ड मोबाइल से RJ SSO लिखकर 9223166166 पर SMS करें। 07/09/2018 या उसके बाद कम से कम एक बार लॉगिन किया होना चाहिए।",
+      "basis": "Official SSO forgot SSO ID page; very common YouTube question"
+    },
+    {
+      "q_en": "How do I reset my SSO password?",
+      "q_hi": "SSO पासवर्ड कैसे रीसेट करें?",
+      "a_en": "Click I Forgot my Password on the login page and use your registered mobile or email. Or SMS RJ SSO PASSWORD to 9223166166 from your registered mobile.",
+      "a_hi": "लॉगिन पेज पर I Forgot my Password पर क्लिक करें और रजिस्टर्ड मोबाइल या ईमेल डालें। या रजिस्टर्ड मोबाइल से RJ SSO PASSWORD लिखकर 9223166166 पर SMS करें।",
+      "basis": "Official SSO forgot password page; YouTube video titles"
+    },
+    {
+      "q_en": "Is there a separate SSO ID for government employees?",
+      "q_hi": "क्या सरकारी कर्मचारियों की SSO आईडी अलग होती है?",
+      "a_en": "Yes. The registration page has a separate Govt. Employee option. Citizens choose Citizen/Udhyog.",
+      "a_hi": "हाँ। रजिस्ट्रेशन पेज पर Govt. Employee का अलग विकल्प है। आम नागरिक Citizen/Udhyog चुनें।",
+      "basis": "Official SSO registration page; YouTube videos on merging citizen and employee SSO IDs"
+    },
+    {
+      "q_en": "Whom do I contact if SSO is not working?",
+      "q_hi": "SSO काम न करे तो किससे संपर्क करें?",
+      "a_en": "Use the Helpdesk Details page on the SSO portal, which lists a phone number and email for each district. The portal also shows notices when SSO is down for maintenance.",
+      "a_hi": "SSO पोर्टल के Helpdesk Details पेज पर हर ज़िले का फोन नंबर और ईमेल दिया है। रखरखाव के समय SSO बंद होने की सूचना भी पोर्टल पर दिखती है।",
+      "basis": "Official SSO helpdesk and sign-in pages"
+    }
+  ],
+  "video": {
+    "youtube_id": "KzSgbhZ77NQ",
+    "title": "SSO ID Kaise Banaye | How to Make sso id | how to create sso id in mobile",
+    "channel": "My Tech Gyan",
+    "published": "2025-06",
+    "views": "111,968 (seen 22 Oct 2026); 1,366 likes",
+    "why": "Comments not readable (YouTube loads them with JavaScript). Picked as the most viewed and liked SSO registration video uploaded in 2025-2026 in the search results, done on mobile, Hindi, 8 minutes. Older videos with more views (2020-2022) were skipped as the registration screen now shows only Jan Aadhaar and Google options. ID verified with oEmbed."
+  },
+  "videos_alt": [
+    {
+      "youtube_id": "89ZIJh8Agho",
+      "title": "SSO ID Kaise Banaye 2026 | घर बैठे फ्री में SSO ID बनाए | Rajasthan SSO ID Registration",
+      "channel": "Kotputli Inspired",
+      "published": "2026-09",
+      "views": "4,417",
+      "why": "Comments not readable. Most recent (Sept 2026) Hindi step-by-step SSO registration on mobile, links the official sso.rajasthan.gov.in site; fewer views. ID verified with oEmbed."
+    }
+  ],
+  "facts": [
+    {"fact": "SSO sign-in page has Registration, 'I Forgot my Digital Identity (SSOID)', 'I Forgot my Password', Meri Pehchaan login, captcha, Helpdesk Details, Password Policy; maintenance notice", "url": "https://sso.rajasthan.gov.in/signin"},
+    {"fact": "Registration types Citizen/Udhyog and Govt. Employee; options Jan Aadhaar and Google; prompt to send OTP to head of family's mobile if user's mobile not updated in Jan Aadhaar", "url": "https://sso.rajasthan.gov.in/register"},
+    {"fact": "Forgot SSO ID: SMS 'RJ SSO' to 9223166166 from registered mobile; requires at least one login on or after 07/09/2018", "url": "https://sso.rajasthan.gov.in/forgotsd"},
+    {"fact": "Forgot password: form with Mobile / Email (Personal) and captcha; or SMS 'RJ SSO PASSWORD' to 9223166166; same 07/09/2018 condition", "url": "https://sso.rajasthan.gov.in/forgot"},
+    {"fact": "District RajSSO helpdesk numbers and emails, e.g. Jaipur 0141-2928239, sso.jaipur@rajasthan.gov.in", "url": "https://sso.rajasthan.gov.in/helpdesk"},
+    {"fact": "RajSSO provides one digital identity for multiple applications; run by Department of IT & Communication, Govt of Rajasthan", "url": "https://sso.rajasthan.gov.in/"},
+    {"fact": "Jan Aadhaar enrolment and updates through own SSO ID are free", "url": "https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/en/faqs1.html"}
+  ],
+  "uncertain": [
+    "Password policy rules (length, characters) are in a PDF that could not be read",
+    "No official statement that SSO registration is free (portal simply shows no fee); e-Mitra service fee for SSO help not found",
+    "Exact field labels after choosing Jan Aadhaar (member list, username screen) were not visible in fetched page text; steps follow the page prompts and common tutorials",
+    "Whether e-Mitra offers SSO creation as a formal paid service is not confirmed on an official page",
+    "A state-level SSO helpline number (third-party sites cite 0141-5123717 / 0141-5153222) was not confirmed on an official page; only district helpdesk numbers used",
+    "Aadhaar and Bhamashah registration options mentioned on older third-party sites were not shown on the current registration page"
+  ]
+}

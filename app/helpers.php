@@ -78,7 +78,7 @@ if (!function_exists('tool_tips')) {
     /** Tips as [['en'=>..., 'hi'=>...], ...] — lines are paired by position. */
     function tool_tips($tool): array
     {
-        $split = fn ($s) => array_values(array_filter(array_map('trim', preg_split('/\R/', (string) $s))));
+        $split = fn ($s) => array_values(array_filter(array_map('trim', preg_split('/\R/u', (string) $s))));
         $en = $split($tool->tips_en);
         $hi = $split($tool->tips_hi);
         return array_map(fn ($t, $i) => ['en' => $t, 'hi' => $hi[$i] ?? null], $en, array_keys($en));

@@ -1,13 +1,17 @@
-# Runs the Laravel app at http://localhost/test/ on XAMPP.
-# PHP files are handed to php-fpm (Homebrew PHP 8.5) — XAMPP's own PHP 8.0 is too old for this app.
+# Runs the Laravel app from any folder or domain (no hardcoded paths).
+# Local only (localhost): PHP files go to php-fpm (Homebrew PHP 8.5), because XAMPP's own PHP 8.0 is too old.
 # Start it with:  dev/start-php.sh
+# On a live server the server's own PHP (8.3+) runs the files.
 
 DirectoryIndex index.php
 Options -Indexes -MultiViews
 
-<FilesMatch "\.php$">
-  SetHandler "proxy:fcgi://127.0.0.1:9000"
-</FilesMatch>
+# This Mac: XAMPP PHP 8.2 (mod_php) runs the app directly, no php-fpm needed.
+# <FilesMatch "\.php$">
+#   <If "%{HTTP_HOST} =~ /^(localhost|127\.0\.0\.1)(:\d+)?$/">
+#     SetHandler "proxy:fcgi://127.0.0.1:9000"
+#   </If>
+# </FilesMatch>
 
 # Smaller downloads: gzip text (pages, CSS, JS, SVG, JSON)
 <IfModule mod_deflate.c>
@@ -32,7 +36,6 @@ Options -Indexes -MultiViews
 
 <IfModule mod_rewrite.c>
   RewriteEngine On
-  RewriteBase /test/
 
   RewriteCond %{HTTP:Authorization} .
   RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
@@ -44,8 +47,9 @@ Options -Indexes -MultiViews
   # The front controller itself: leave it alone (otherwise the next pass maps it to public/index.php)
   RewriteRule ^index\.php$ - [L]
 
-  # Static files live in public/
-  RewriteCond %{DOCUMENT_ROOT}/test/public/$1 -f
+  # Static files live in public/ (%1 = the app's base URL, e.g. /test/ or /, worked out from the request)
+  RewriteCond %{REQUEST_URI}::$1 ^(.*/)(.+)::\2$
+  RewriteCond %{DOCUMENT_ROOT}%1public/$1 -f
   RewriteRule ^(.+)$ public/$1 [L]
 
   # Everything else is a Laravel route

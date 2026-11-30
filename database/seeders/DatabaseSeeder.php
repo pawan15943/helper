@@ -27,6 +27,7 @@ class DatabaseSeeder extends Seeder
         $this->call(NewToolsSeeder::class);
         $this->pages();
         $this->menus();
+        $this->call(ServicesSeeder::class); // e-Mitra sample services (drafts) + header link
         $this->superAdmin();
     }
 

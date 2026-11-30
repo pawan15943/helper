@@ -1,0 +1,174 @@
+{
+  "slug": "jan-aadhaar",
+  "category": "identity-family",
+  "name_en": "Jan Aadhaar enrolment (family card)",
+  "name_hi": "जन आधार नामांकन (परिवार कार्ड)",
+  "aliases": "jan aadhaar, jan aadhar, janaadhaar, janadhar, jan aadhar card, jan aadhaar card kaise banaye, jan aadhaar enrollment, jan aadhaar enrolment, family id rajasthan, bhamashah card, jan aadhaar 2.0, जन आधार, जनआधार, जन आधार कार्ड, जन आधार नामांकन, जन आधार कार्ड कैसे बनाएं",
+  "summary_en": "Jan Aadhaar is the Rajasthan government's family card. Each family gets a 10-digit family ID and each member gets an 11-digit ID. It works as proof of identity and address, and state benefits are paid to the bank account linked with it.",
+  "summary_hi": "जन आधार राजस्थान सरकार का परिवार कार्ड है। हर परिवार को 10 अंकों की परिवार आईडी और हर सदस्य को 11 अंकों की आईडी मिलती है। यह पहचान और पते के प्रमाण का काम करता है, और राज्य की योजनाओं का पैसा इससे जुड़े बैंक खाते में आता है।",
+  "documents_en": "Aadhaar number of the head of family and of every member above 5 years\nBank passbook, bank statement or cancelled cheque of the head of family (a bank account is a must for the head)\nAge proof: birth certificate or Class 10 marksheet\nAddress proof: Aadhaar, domicile certificate, electricity bill, water bill or ration card\nFor children up to 5 years: a passport-size photo and a birth certificate (or Aadhaar)\nAny other paper if asked, such as an income certificate, pay slip, ITR or Form-16",
+  "documents_hi": "परिवार के मुखिया और 5 साल से बड़े हर सदस्य का आधार नंबर\nमुखिया की बैंक पासबुक, बैंक स्टेटमेंट या कैंसिल चेक (मुखिया का बैंक खाता ज़रूरी है)\nउम्र का प्रमाण: जन्म प्रमाण पत्र या 10वीं की मार्कशीट\nपते का प्रमाण: आधार, मूल निवास प्रमाण पत्र, बिजली बिल, पानी बिल या राशन कार्ड\n5 साल तक के बच्चों के लिए: पासपोर्ट साइज फोटो और जन्म प्रमाण पत्र (या आधार)\nमांगे जाने पर अन्य कागज़, जैसे आय प्रमाण पत्र, वेतन पर्ची, ITR या फॉर्म-16",
+  "fees_en": "Free if you apply, add a member or update details yourself through your own SSO ID. At an e-Mitra kiosk you pay the fee fixed by the government; ask the operator for the current amount. Downloading the e-card through your SSO ID is free.",
+  "fees_hi": "अपनी SSO आईडी से खुद नामांकन, सदस्य जोड़ना या जानकारी बदलना निःशुल्क है। ई-मित्र कियोस्क पर सरकार द्वारा तय शुल्क देना होता है; मौजूदा राशि ऑपरेटर से पूछें। SSO आईडी से ई-कार्ड डाउनलोड करना निःशुल्क है।",
+  "time_en": "No fixed number of days is given on the official site. Your form goes through two levels of checking. The ID is made only after e-KYC of members and the head's bank details are complete.",
+  "time_hi": "आधिकारिक साइट पर कोई तय दिन नहीं बताए गए हैं। आपका फॉर्म दो स्तर पर जांचा जाता है। सदस्यों का ई-केवाईसी और मुखिया के बैंक विवरण पूरे होने के बाद ही आईडी बनती है।",
+  "official_url": "https://janaadhaar.rajasthan.gov.in/",
+  "source_name": "Jan Aadhaar Authority, Government of Rajasthan",
+  "meta_desc_en": "Make a Jan Aadhaar family card in Rajasthan: documents, free SSO method, e-Mitra steps, head of family rules, status check and e-card download.",
+  "meta_desc_hi": "राजस्थान में जन आधार कैसे बनवाएं: दस्तावेज, SSO से निःशुल्क आवेदन, ई-मित्र प्रक्रिया, मुखिया के नियम, स्टेटस और ई-कार्ड डाउनलोड।",
+  "sections": [
+    {
+      "type": "list",
+      "title_en": "Benefits of Jan Aadhaar",
+      "title_hi": "जन आधार के फायदे",
+      "body_en": "One card for the whole family, with a 10-digit family ID\nEach member gets an 11-digit member ID\nWorks as proof of identity and address\nState scheme money goes straight to the linked bank account\nYour domicile and caste certificates made through e-Mitra get added to it automatically\nYou can also keep the card in DigiLocker",
+      "body_hi": "पूरे परिवार के लिए एक कार्ड, 10 अंकों की परिवार आईडी के साथ\nहर सदस्य को 11 अंकों की सदस्य आईडी मिलती है\nपहचान और पते के प्रमाण के रूप में काम आता है\nराज्य योजनाओं का पैसा सीधे जुड़े बैंक खाते में आता है\nई-मित्र से बने मूल निवास और जाति प्रमाण पत्र इसमें अपने आप जुड़ जाते हैं\nकार्ड डिजिलॉकर में भी रखा जा सकता है"
+    },
+    {
+      "type": "list",
+      "title_en": "Who can apply",
+      "title_hi": "कौन आवेदन कर सकता है",
+      "body_en": "Families living in Rajasthan for at least 6 months\nRajasthan government employees and pensioners who live or work outside the state\nAny adult member of the family can fill the form",
+      "body_hi": "कम से कम 6 महीने से राजस्थान में रह रहे परिवार\nराजस्थान सरकार के कर्मचारी और पेंशनर जो राज्य के बाहर रहते या काम करते हैं\nपरिवार का कोई भी वयस्क सदस्य फॉर्म भर सकता है"
+    },
+    {
+      "type": "list",
+      "title_en": "Who becomes head of family",
+      "title_hi": "परिवार का मुखिया कौन बनेगा",
+      "body_en": "First choice: a woman aged 18 or more\nIf there is no such woman: a man aged 21 or more\nIf neither is there: the eldest member\nThe head must have a working bank account",
+      "body_hi": "पहली पसंद: 18 साल या उससे बड़ी महिला\nऐसी महिला न हो तो: 21 साल या उससे बड़ा पुरुष\nदोनों न हों तो: सबसे बड़ा सदस्य\nमुखिया का चालू बैंक खाता होना ज़रूरी है"
+    },
+    {
+      "type": "steps",
+      "group_en": "How to apply",
+      "group_hi": "आवेदन कैसे करें",
+      "title_en": "Online (SSO)",
+      "title_hi": "ऑनलाइन (SSO)",
+      "body_en": "Log in at sso.rajasthan.gov.in with your SSO ID (make one first if you do not have it)\nOpen the Jan Aadhaar app from the list of citizen apps\nChoose enrolment and enter the Aadhaar number of the person who will be head of family\nVerify with the OTP sent to the Aadhaar-linked mobile\nFill family and member details in both Hindi and English\nAdd Aadhaar numbers of members above 5 years and the head's bank details\nUpload the documents and submit\nE-sign with Aadhaar OTP when asked, and save the acknowledgement",
+      "body_hi": "sso.rajasthan.gov.in पर अपनी SSO आईडी से लॉगिन करें (आईडी नहीं है तो पहले बनाएं)\nसिटिजन ऐप्स की सूची में जन आधार खोलें\nनामांकन चुनें और मुखिया बनने वाले व्यक्ति का आधार नंबर डालें\nआधार से जुड़े मोबाइल पर आए OTP से सत्यापन करें\nपरिवार और सदस्यों की जानकारी हिंदी और अंग्रेज़ी दोनों में भरें\n5 साल से बड़े सदस्यों के आधार नंबर और मुखिया का बैंक विवरण जोड़ें\nदस्तावेज अपलोड करके सबमिट करें\nमांगे जाने पर आधार OTP से ई-साइन करें और पावती सुरक्षित रखें"
+    },
+    {
+      "type": "steps",
+      "group_en": "How to apply",
+      "group_hi": "आवेदन कैसे करें",
+      "title_en": "At an e-Mitra centre",
+      "title_hi": "ई-मित्र केंद्र पर",
+      "body_en": "Go to the nearest e-Mitra kiosk with all documents\nTake the mobile linked to the head's Aadhaar, as an OTP will come\nThe operator fills the enrolment form on the e-Mitra portal\nCheck all names and details before final submit\nPay the e-Mitra fee and take the receipt with the enrolment number",
+      "body_hi": "सभी दस्तावेज लेकर नज़दीकी ई-मित्र कियोस्क पर जाएं\nमुखिया के आधार से जुड़ा मोबाइल साथ रखें, OTP आएगा\nऑपरेटर ई-मित्र पोर्टल पर नामांकन फॉर्म भरेगा\nअंतिम सबमिट से पहले सभी नाम और जानकारी जांच लें\nई-मित्र शुल्क दें और नामांकन नंबर वाली रसीद लें"
+    },
+    {
+      "type": "text",
+      "title_en": "Check your application status",
+      "title_hi": "आवेदन की स्थिति देखें",
+      "body_en": "You can check the status on the Jan Aadhaar status page, in your SSO ID, in the Jan Aadhaar mobile app, or at an e-Mitra kiosk.\n\nYour form is checked twice. In villages, the Village Development Officer checks first and the Block Statistical Officer checks second. In towns, the Executive Officer checks first and the Sub-Division Officer checks second.\n\nIf the status says \"pending at citizen\", log in again, complete Aadhaar OTP and e-sign. If it says \"Bank NPCI pending\", wait while the bank details are verified. Once the ID is made, you can download the e-card. Its password is the first four letters of the head's name in capitals plus the day and month of birth (example: SANT2001).",
+      "body_hi": "आप स्टेटस जन आधार स्टेटस पेज, अपनी SSO आईडी, जन आधार मोबाइल ऐप या ई-मित्र कियोस्क पर देख सकते हैं।\n\nआपके फॉर्म की दो बार जांच होती है। गांव में पहले ग्राम विकास अधिकारी और फिर ब्लॉक सांख्यिकी अधिकारी जांच करते हैं। शहर में पहले अधिशासी अधिकारी और फिर उपखंड अधिकारी जांच करते हैं।\n\nअगर स्टेटस में \"pending at citizen\" दिखे, तो फिर से लॉगिन करके आधार OTP और ई-साइन पूरा करें। \"Bank NPCI pending\" दिखे तो बैंक विवरण की जांच पूरी होने तक इंतज़ार करें। आईडी बनने के बाद ई-कार्ड डाउनलोड कर सकते हैं। इसका पासवर्ड मुखिया के नाम के पहले चार अक्षर (कैपिटल में) और जन्म का दिन व महीना है (उदाहरण: SANT2001)।"
+    },
+    {
+      "type": "note",
+      "title_en": "Changes after enrolment",
+      "title_hi": "नामांकन के बाद बदलाव",
+      "body_en": "You can add a new member, change the head, split or merge a family, correct annual income and update other details through your own SSO ID or at e-Mitra. Every change is checked again at two levels before it shows.",
+      "body_hi": "नया सदस्य जोड़ना, मुखिया बदलना, परिवार अलग करना या जोड़ना, वार्षिक आय सुधारना और अन्य जानकारी बदलना अपनी SSO आईडी या ई-मित्र से हो सकता है। हर बदलाव दिखने से पहले दोबारा दो स्तर पर जांचा जाता है।"
+    },
+    {
+      "type": "links",
+      "title_en": "Official links",
+      "title_hi": "आधिकारिक लिंक",
+      "body_en": "Jan Aadhaar portal | https://janaadhaar.rajasthan.gov.in/\nJan Aadhaar enrolment details | https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/en/home-page_detail/jan-aadhaar-enrollment-.html\nApply or log in through SSO | https://sso.rajasthan.gov.in/signin\nCheck Jan Aadhaar status | https://janaadhaarapp.rajasthan.gov.in/publicJanAadhaar/viewJanAadhaarStatus\nJan Aadhaar e-card | https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/en/home-page_detail/janaadhaar-e-card-.html\nEdit or update Jan Aadhaar | https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/en/home-page_detail/edit-update-in-jan-aadhaar.html\nOfficial FAQ | https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/en/faqs1.html",
+      "body_hi": "जन आधार पोर्टल | https://janaadhaar.rajasthan.gov.in/\nजन आधार नामांकन जानकारी | https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/en/home-page_detail/jan-aadhaar-enrollment-.html\nSSO से आवेदन या लॉगिन | https://sso.rajasthan.gov.in/signin\nजन आधार स्टेटस देखें | https://janaadhaarapp.rajasthan.gov.in/publicJanAadhaar/viewJanAadhaarStatus\nजन आधार ई-कार्ड | https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/en/home-page_detail/janaadhaar-e-card-.html\nजन आधार में संशोधन | https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/en/home-page_detail/edit-update-in-jan-aadhaar.html\nआधिकारिक FAQ | https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/en/faqs1.html"
+    }
+  ],
+  "faqs": [
+    {
+      "q_en": "Is Jan Aadhaar the same as Aadhaar?",
+      "q_hi": "क्या जन आधार और आधार एक ही हैं?",
+      "a_en": "No. Aadhaar is a national ID for one person. Jan Aadhaar is Rajasthan's family card with a 10-digit family ID, and you need Aadhaar of members above 5 years to make it.",
+      "a_hi": "नहीं। आधार एक व्यक्ति की राष्ट्रीय पहचान है। जन आधार राजस्थान का परिवार कार्ड है जिसमें 10 अंकों की परिवार आईडी होती है, और इसे बनाने के लिए 5 साल से बड़े सदस्यों का आधार चाहिए।",
+      "basis": "Official Jan Aadhaar FAQ page; common search confusion"
+    },
+    {
+      "q_en": "Is there any fee to make Jan Aadhaar?",
+      "q_hi": "क्या जन आधार बनवाने का कोई शुल्क है?",
+      "a_en": "It is free if you apply through your own SSO ID. At e-Mitra you pay the government-fixed fee.",
+      "a_hi": "अपनी SSO आईडी से आवेदन करने पर यह निःशुल्क है। ई-मित्र पर सरकार द्वारा तय शुल्क देना होता है।",
+      "basis": "Official Jan Aadhaar FAQ page"
+    },
+    {
+      "q_en": "Who should be the head of family?",
+      "q_hi": "परिवार का मुखिया किसे बनाना चाहिए?",
+      "a_en": "A woman aged 18 or more gets first preference. If there is none, a man aged 21 or more, otherwise the eldest member. The head must have a bank account.",
+      "a_hi": "18 साल या उससे बड़ी महिला को पहली प्राथमिकता है। ऐसी महिला न हो तो 21 साल या उससे बड़ा पुरुष, नहीं तो सबसे बड़ा सदस्य। मुखिया का बैंक खाता होना चाहिए।",
+      "basis": "Official Jan Aadhaar FAQ and enrolment page"
+    },
+    {
+      "q_en": "My form is verified but no Jan Aadhaar ID is made. Why?",
+      "q_hi": "मेरा फॉर्म सत्यापित हो गया पर जन आधार आईडी नहीं बनी, क्यों?",
+      "a_en": "Usually e-KYC of the head or a member is pending, or the head's bank details are not updated. Complete both through SSO or e-Mitra and the ID will be issued.",
+      "a_hi": "आमतौर पर मुखिया या किसी सदस्य का ई-केवाईसी बाकी होता है, या मुखिया का बैंक विवरण अपडेट नहीं होता। SSO या ई-मित्र से दोनों पूरे करें, फिर आईडी बन जाएगी।",
+      "basis": "Official Jan Aadhaar FAQ page"
+    },
+    {
+      "q_en": "How do I add a newborn baby to Jan Aadhaar?",
+      "q_hi": "नवजात बच्चे का नाम जन आधार में कैसे जोड़ें?",
+      "a_en": "Use the add member option in your SSO ID or at e-Mitra. For a child up to 5 years, a photo and birth certificate (or Aadhaar) are needed. A government circular also covers automatic addition when the birth is registered.",
+      "a_hi": "अपनी SSO आईडी या ई-मित्र पर सदस्य जोड़ने का विकल्प चुनें। 5 साल तक के बच्चे के लिए फोटो और जन्म प्रमाण पत्र (या आधार) चाहिए। जन्म पंजीकरण पर अपने आप नाम जुड़ने का सरकारी परिपत्र भी है।",
+      "basis": "Official FAQ and edit/update page; YouTube video titles on adding members"
+    },
+    {
+      "q_en": "What is the password to open the Jan Aadhaar e-card PDF?",
+      "q_hi": "जन आधार ई-कार्ड PDF खोलने का पासवर्ड क्या है?",
+      "a_en": "Type the first four letters of the head of family's name in capitals, then the day and month of birth. Example: SANTOSH DEVI born 20.01.1970 gives SANT2001.",
+      "a_hi": "मुखिया के नाम के पहले चार अक्षर कैपिटल में और फिर जन्म का दिन व महीना लिखें। उदाहरण: SANTOSH DEVI, जन्म 20.01.1970, तो पासवर्ड SANT2001।",
+      "basis": "Official Jan Aadhaar FAQ page"
+    },
+    {
+      "q_en": "Can I change family income or split my family later?",
+      "q_hi": "क्या बाद में परिवार की आय बदल सकते हैं या परिवार अलग कर सकते हैं?",
+      "a_en": "Yes. Use the income correction or split option in SSO or at e-Mitra. Income can be given only for the last financial year with proof, and all members above 5 need e-KYC for a split.",
+      "a_hi": "हाँ। SSO या ई-मित्र पर आय सुधार या स्प्लिट का विकल्प चुनें। आय केवल पिछले वित्त वर्ष की, प्रमाण के साथ दी जा सकती है, और स्प्लिट के लिए 5 साल से बड़े सभी सदस्यों का ई-केवाईसी ज़रूरी है।",
+      "basis": "Official Jan Aadhaar FAQ page; YouTube videos on income update and family split"
+    }
+  ],
+  "video": {
+    "youtube_id": "3MBRYlfWqAY",
+    "title": "Jan Aadhar Card Enrollment Kaise Kare || New Jan Aadhar Card Kaise Banae ||",
+    "channel": "SMART eMitra",
+    "published": "2026-03",
+    "views": "32,921 (seen 22 Oct 2026); 323 likes",
+    "why": "Comments not readable (YouTube loads them with JavaScript). Picked from a YouTube search for its recent upload (March 2026), the highest views among 2025-2026 Jan Aadhaar enrolment videos, a good like count, a channel focused on e-Mitra training, and a topic that matches the current enrolment flow (new family enrolment via e-Mitra). ID verified with oEmbed."
+  },
+  "videos_alt": [
+    {
+      "youtube_id": "iaq2H6L9jNU",
+      "title": "Jan Aadhar 2.0 नया फैमिली का कैसे बनाये | बिलकुल फ्रेश नया जन आधार बनाना ||Jan Aadhar 2.0 Enrollment",
+      "channel": "Charbhuja Emitra",
+      "published": "2025-10",
+      "views": "22,735; 176 likes",
+      "why": "Comments not readable. Hindi walk-through of fresh family enrolment on Jan Aadhaar 2.0 by an e-Mitra channel; description says it covers documents and online/offline routes. ID verified with oEmbed."
+    }
+  ],
+  "facts": [
+    {"fact": "Rajasthan resident families and state employees living outside the state are eligible; Aadhaar needed above 5 years; children 5 and below can enrol with birth certificate and photo", "url": "https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/en/home-page_detail/jan-aadhaar-enrollment-.html"},
+    {"fact": "Head of family priority: woman 18+, else man 21+, else eldest; head's bank account mandatory", "url": "https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/en/home-page_detail/jan-aadhaar-enrollment-.html"},
+    {"fact": "Documents: bank passbook/statement/cancelled cheque; birth certificate or 10th marksheet; address proof (Aadhaar, domicile, electricity/water bill, ration card); photo for under-5; income certificate/pay slip/ITR/Form-16 if required; details in Hindi and English", "url": "https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/en/home-page_detail/jan-aadhaar-enrollment-.html"},
+    {"fact": "Enrolment through own SSO ID or e-Mitra", "url": "https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/en/home-page_detail/jan-aadhaar-enrollment-.html"},
+    {"fact": "Residency of at least 6 months; employees and pensioners outside state eligible", "url": "https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/en/faqs1.html"},
+    {"fact": "Process starts with Aadhaar authentication of proposed head; two-level verification; 10-digit family ID and 11-digit member IDs", "url": "https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/en/faqs1.html"},
+    {"fact": "Verification: level 1 VDO (rural)/EO (urban); level 2 BSO (rural)/SDO (urban)", "url": "https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/en/faqs1.html"},
+    {"fact": "Enrolment, adding member and updates via own SSO ID are free; e-Mitra charges government-prescribed fee", "url": "https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/en/faqs1.html"},
+    {"fact": "ID not generated if e-KYC or head's bank details pending; 'pending at citizen' needs Aadhaar OTP and e-sign; 'Bank NPCI pending' means waiting for NPCI", "url": "https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/en/faqs1.html"},
+    {"fact": "E-card free after OTP via SSO or at e-Mitra; password = first four letters of head's name + DDMM, e.g. SANT2001", "url": "https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/en/faqs1.html"},
+    {"fact": "Status can be checked via Jan Aadhaar app, own SSO ID or e-Mitra", "url": "https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/en/faqs1.html"},
+    {"fact": "Income: only previous financial year with ITR or notary-verified document; split requires e-KYC of members above 5; domicile and caste certificates update automatically when issued via e-Mitra", "url": "https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/en/faqs1.html"},
+    {"fact": "Edit services: update info, add member, change head, split, merge, transfer head, correct income, delete; via own SSO ID or e-Mitra", "url": "https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/en/home-page_detail/edit-update-in-jan-aadhaar.html"},
+    {"fact": "Jan Aadhaar available on DigiLocker; circular on automatic enrolment of newborn and deletion on death; toll-free 181; nodal phone 0141-2850287", "url": "https://janaadhaar.rajasthan.gov.in/"},
+    {"fact": "Status page link: janaadhaarapp.rajasthan.gov.in/publicJanAadhaar/viewJanAadhaarStatus", "url": "https://janaadhaar.rajasthan.gov.in/"}
+  ],
+  "uncertain": [
+    "Exact e-Mitra fee for new Jan Aadhaar enrolment not stated on official pages (only 'government-prescribed fee')",
+    "No official processing time (days) found",
+    "Exact SSO menu names (e.g. 'Jan Aadhaar' citizen app, enrolment button labels) taken from FAQ wording and user-manual titles; user manual PDFs were not read",
+    "Status page inputs could not be seen (page loads by JavaScript)",
+    "Circular 10 mentions a maximum limit and fee for updates by residents via own SSO ID; amounts not read, which may conflict with the FAQ saying SSO updates are free"
+  ]
+}

@@ -12,22 +12,30 @@
   .pp-row { display: flex; justify-content: space-between; gap: 12px; padding: 9px 0; border-bottom: 0.5px solid rgba(60, 60, 67, 0.14); font-size: 15px; }
   .pp-row span:first-child { color: #6e6e73; }
   .pp-row span:last-child { font-weight: 600; text-align: right; }
-  .pp-people { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-  @media (max-width: 640px) { .pp-people { grid-template-columns: 1fr; } }
-  .pp-person { border-radius: 18px; background: #f5f5f7; padding: 12px; box-shadow: 0 0 0 1.5px transparent inset; }
+  /* two cards side by side only when each gets 280 px; minmax(0, …) so a long file name cannot stretch a column */
+  .pp-people { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 12px; }
+  .pp-person { min-width: 0; border-radius: 18px; background: #f5f5f7; padding: 12px; box-shadow: 0 0 0 1.5px transparent inset; }
   .pp-person.has { box-shadow: 0 0 0 1.5px #1d1d1f inset; background: #fff; }
   .pp-person .hd { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
   .pp-person .no { width: 28px; height: 28px; border-radius: 50%; background: #1d1d1f; color: #fff; display: grid; place-items: center; font-weight: 700; font-size: 14px; flex: none; }
   .pp-person .hd b { display: block; font-size: 15px; } .pp-person .hd small { color: #6e6e73; font-size: 12.5px; }
   .pp-person .nt-drop { padding: 16px 10px; gap: 4px; border-radius: 16px; }
   .pp-person .nt-drop b { font-size: 15px; }
-  .pp-person .ph { display: flex; gap: 10px; align-items: center; margin-bottom: 10px; }
+  .pp-person .ph { display: flex; gap: 10px; align-items: flex-start; margin-bottom: 10px; }
+  .pp-person .ph > div { flex: 1; min-width: 0; }
+  .pp-person .ph .nt-actions { flex-wrap: wrap; gap: 6px; }
   .pp-person .ph canvas { width: 46px; height: 58px; border-radius: 6px; box-shadow: 0 0 0 1px rgba(60, 60, 67, 0.2); flex: none; }
   .pp-person .ph .fn { font-size: 13px; color: #6e6e73; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .pp-person .nt-f input { background: #fff; }
+  .pp-person.has .nt-f input { background: #f2f2f7; }   /* card is white once a photo is added */
+  /* dark mode (page is inverted once — see app.css): same greys as the other blocks */
+  html[data-theme="dark"] .pp-person { background: #d3d3d1; }
+  html[data-theme="dark"] .pp-person.has { background: #d3d3d1; box-shadow: 0 0 0 1.5px #5e5e59 inset; }
+  html[data-theme="dark"] .pp-person .nt-f input, html[data-theme="dark"] .pp-person.has .nt-f input { background: #c3c3c1; }
   .pp-dialog { border: 0; border-radius: 24px; padding: 20px; width: min(92vw, 420px); box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3); }
   .pp-dialog::backdrop { background: rgba(0, 0, 0, 0.45); }
   .pp-dialog .pp-stage canvas { width: 200px; }
+  .pp-sheet.port { max-width: 420px; margin: 0 auto; }
   .pp-guide ol { margin: 6px 0 0; padding-left: 20px; line-height: 1.6; }
 </style>
 @endpush
@@ -177,10 +185,15 @@
         <div class="nt-col nt-sticky">
           <div class="nt-card">
             <div class="nt-step"><i>5</i>{{ bi('Arrange & print', 'लगाएँ और प्रिंट करें') }}</div>
-            <div class="nt-label" style="margin-bottom:8px">{{ bi('How many photos? (A4 landscape)', 'कितनी फोटो? (A4 लेटा)') }}</div>
+            <div class="nt-label" style="margin-bottom:8px">{{ bi('Page direction', 'पेज की दिशा') }}</div>
+            <div class="nt-seg full" role="group" style="margin-bottom:14px">
+              <button type="button" data-orient="land" aria-pressed="true">{{ bi('Landscape', 'लेटा (Landscape)') }}</button>
+              <button type="button" data-orient="port" aria-pressed="false">{{ bi('Portrait', 'खड़ा (Portrait)') }}</button>
+            </div>
+            <div class="nt-label" style="margin-bottom:8px">{{ bi('How many photos?', 'कितनी फोटो?') }}</div>
             <div class="nt-list" style="margin-bottom:14px">
-              @foreach ([[8, 'top-left corner', 'ऊपर बायाँ कोना'], [16, 'top half', 'ऊपर का आधा'], [32, 'full page', 'पूरा पेज']] as [$n, $en, $hi])
-                <button type="button" class="nt-pick" data-count="{{ $n }}" aria-pressed="{{ $n === 8 ? 'true' : 'false' }}"><span class="ic">{{ $n }}</span><span><b>{{ bi($n.' photos', $n.' फोटो') }}</b><small>{{ bi($en, $hi) }}</small></span></button>
+              @foreach ([['land', 8, 'top-left corner', 'ऊपर बायाँ कोना'], ['land', 16, 'top half', 'ऊपर का आधा'], ['land', 32, 'full page', 'पूरा पेज'], ['port', 8, 'top half of the page (4 × 2)', 'पेज का ऊपरी आधा हिस्सा (4 × 2)'], ['port', 16, '4 × 4 from the top', 'ऊपर से 4 × 4']] as [$o, $n, $en, $hi])
+                <button type="button" class="nt-pick" data-for="{{ $o }}" data-count="{{ $n }}" aria-pressed="{{ $n === 8 ? 'true' : 'false' }}" @if ($o === 'port') hidden @endif><span class="ic">{{ $n }}</span><span><b>{{ bi($n.' photos', $n.' फोटो') }}</b><small>{{ bi($en, $hi) }}</small></span></button>
               @endforeach
             </div>
             <div class="nt-label" style="margin-bottom:8px">{{ bi('Position on page', 'पेज पर जगह') }}</div>
@@ -201,8 +214,8 @@
             </div>
             <details class="nt-note info pp-guide" style="display:block;margin-top:14px">
               <summary style="cursor:pointer;font-weight:700">{{ bi('How to print perfectly', 'सही प्रिंट कैसे करें') }}</summary>
-              <div data-l="en"><ol><li>Pick <b>8</b>, <b>16</b> or <b>32</b> photos.</li><li>Download the <b>PDF</b> (best) or <b>JPG</b>, then print it from your computer or any print shop.</li><li>Print on <b>A4 landscape</b>, scale <b>100% / Actual size</b>, margins <b>None</b>. Do not choose "Fit to page".</li><li>Turn off headers and footers. Use photo paper or best quality if your printer has it.</li><li>Cut along the borders. A ruler should read 35 mm across and 45 mm down for each photo.</li><li>8 photos use the top-left corner and 16 the top half. Put the same paper in again to print on the blank part.</li></ol></div>
-              <div data-l="hi"><ol><li><b>8</b>, <b>16</b> या <b>32</b> फोटो चुनें।</li><li><b>PDF</b> (सबसे अच्छा) या <b>JPG</b> डाउनलोड करें, फिर कंप्यूटर या किसी भी प्रिंट शॉप से प्रिंट करें।</li><li><b>A4 लेटा (landscape)</b>, स्केल <b>100% / Actual size</b>, मार्जिन <b>None</b> पर प्रिंट करें। "Fit to page" न चुनें।</li><li>हेडर और फ़ुटर बंद करें। प्रिंटर में हो तो फोटो पेपर या बेस्ट क्वालिटी चुनें।</li><li>बॉर्डर पर काटें। हर फोटो रूलर पर 35 mm चौड़ी और 45 mm ऊँची होनी चाहिए।</li><li>8 फोटो ऊपर बाएँ कोने में और 16 ऊपर के आधे हिस्से में आती हैं। खाली हिस्से पर छापने के लिए वही पेपर दोबारा डालें।</li></ol></div>
+              <div data-l="en"><ol><li>Pick <b>8</b>, <b>16</b> or <b>32</b> photos.</li><li>Download the <b>PDF</b> (best) or <b>JPG</b>, then print it from your computer or any print shop.</li><li>Print on <b>A4</b> in the same direction you picked here (<b>Landscape</b> or <b>Portrait</b>), scale <b>100% / Actual size</b>, margins <b>None</b>. Do not choose "Fit to page".</li><li>Turn off headers and footers. Use photo paper or best quality if your printer has it.</li><li>Cut along the borders. A ruler should read 35 mm across and 45 mm down for each photo.</li><li>8 photos use the top-left corner and 16 the top half. Put the same paper in again to print on the blank part.</li><li>Portrait: 8 photos fit in the top half of the page, 16 photos in a 4 × 4 block.</li></ol></div>
+              <div data-l="hi"><ol><li><b>8</b>, <b>16</b> या <b>32</b> फोटो चुनें।</li><li><b>PDF</b> (सबसे अच्छा) या <b>JPG</b> डाउनलोड करें, फिर कंप्यूटर या किसी भी प्रिंट शॉप से प्रिंट करें।</li><li><b>A4</b> पर वही दिशा चुनें जो यहाँ चुनी है (<b>लेटा / Landscape</b> या <b>खड़ा / Portrait</b>), स्केल <b>100% / Actual size</b>, मार्जिन <b>None</b> पर प्रिंट करें। "Fit to page" न चुनें।</li><li>हेडर और फ़ुटर बंद करें। प्रिंटर में हो तो फोटो पेपर या बेस्ट क्वालिटी चुनें।</li><li>बॉर्डर पर काटें। हर फोटो रूलर पर 35 mm चौड़ी और 45 mm ऊँची होनी चाहिए।</li><li>8 फोटो ऊपर बाएँ कोने में और 16 ऊपर के आधे हिस्से में आती हैं। खाली हिस्से पर छापने के लिए वही पेपर दोबारा डालें।</li><li>खड़ा (Portrait): 8 फोटो पेज के ऊपरी आधे हिस्से में और 16 फोटो 4 × 4 में आती हैं।</li></ol></div>
             </details>
             <div class="nt-actions" style="margin-top:14px">
               <button type="button" class="nt-btn ghost sm" data-go="4"><i data-lucide="arrow-left"></i>{{ bi('Back', 'पीछे') }}</button>

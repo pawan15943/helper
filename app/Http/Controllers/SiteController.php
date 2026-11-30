@@ -2,11 +2,13 @@
 
 namespace App\Http\Controllers;
 
+use App\Http\Controllers\Concerns\KnowsVisitor;
 use App\Models\Category;
 use App\Models\DailyStat;
 use App\Models\Feedback;
 use App\Models\Page;
 use App\Models\PageView;
+use App\Models\Service;
 use App\Models\Setting;
 use App\Models\Tool;
 use App\Models\Visitor;
@@ -16,6 +18,8 @@ use Illuminate\Support\Facades\RateLimiter;
 
 class SiteController extends Controller
 {
+    use KnowsVisitor;
+
     public function home()
     {
         $categories = Category::active()->with(['tools' => fn ($q) => $q->where('is_active', true)])->get()
@@ -78,16 +82,14 @@ class SiteController extends Controller
     private function knownPage(?string $page): string
     {
         $page = (string) $page;
+        if ($page === 'services') return 'services';
+        if (preg_match('#^services/([a-z0-9-]{1,100})$#', $page, $m)) {
+            return Service::published()->where('slug', $m[1])->exists() ? $page : 'home';
+        }
         if ($page === '' || $page === 'home' || !preg_match('/^[a-z0-9-]{1,120}$/', $page)) return 'home';
         $known = Tool::where('slug', $page)->where('is_active', true)->exists()
             || Page::where('slug', $page)->where('is_active', true)->exists();
         return $known ? $page : 'home';
-    }
-
-    /** SHA-256 of the browser's random id + IP + app secret. The raw IP is never stored. */
-    private function visitorHash(Request $r, ?string $vid): string
-    {
-        return hash('sha256', substr((string) $vid, 0, 64).'|'.$r->ip().'|'.config('app.key'));
     }
 
     /**
@@ -123,6 +125,7 @@ class SiteController extends Controller
             if (Tool::where('slug', $page)->where('is_active', true)->increment('views')) {
                 $day->increment('tool_uses');
             }
+            if (str_starts_with($page, 'services/')) Service::where('slug', substr($page, 9))->increment('views');
 
             return response()->json([
                 'success' => true,
@@ -136,15 +139,6 @@ class SiteController extends Controller
             report($e);
             return response()->json(['success' => false])->header('Cache-Control', 'no-store');
         }
-    }
-
-    /** mobile | tablet | desktop, from the browser's user agent. */
-    private function device(Request $r): string
-    {
-        $ua = (string) $r->userAgent();
-        if (preg_match('/iPad|Tablet|PlayBook|Silk|Android(?!.*Mobile)/i', $ua)) return 'tablet';
-        if (preg_match('/Mobi|iPhone|iPod|Android|Opera Mini|IEMobile/i', $ua)) return 'mobile';
-        return 'desktop';
     }
 
     /** Signed token so only the browser that sent a 👍/👎 can add a comment to it. */
@@ -211,7 +205,13 @@ class SiteController extends Controller
         $base = rtrim(Setting::get('canonical_base') ?: url('/'), '/');
         $urls = collect([['/', 1.0]])
             ->merge(Tool::active()->get()->map(fn ($t) => ['/'.$t->slug, 0.9]))
-            ->merge(Page::where('is_active', true)->get()->map(fn ($p) => ['/'.$p->slug, 0.3]));
+            ->merge(Page::where('is_active', true)->get()->map(fn ($p) => ['/'.$p->slug, 0.3]))
+            // service pages have one URL per language: list both, each pointing at its pair
+            ->merge([['/services', 0.8, ['/services', '/hi/services']], ['/hi/services', 0.8, ['/services', '/hi/services']]])
+            ->merge(Service::published()->get()->flatMap(fn ($s) => [
+                ['/services/'.$s->slug, 0.8, $pair = ['/services/'.$s->slug, '/hi/services/'.$s->slug]],
+                ['/hi/services/'.$s->slug, 0.8, $pair],
+            ]));
         return response()->view('sitemap', compact('urls', 'base'))->header('Content-Type', 'application/xml');
     }
 

@@ -42,8 +42,11 @@
   }
   document.querySelectorAll('[data-lang-btn]').forEach(function (b) {
     b.addEventListener('click', function () {
-      set('helper-lang', b.getAttribute('data-lang-btn'));
-      applyLang(b.getAttribute('data-lang-btn'), true);
+      var to = b.getAttribute('data-lang-btn');
+      set('helper-lang', to);
+      // pages with one URL per language (e-Mitra services) open the other URL instead of swapping text
+      if (root.hasAttribute('data-lang-fixed')) { if (to !== lang) location.href = root.getAttribute('data-href-' + to); return; }
+      applyLang(to, true);
     });
   });
 

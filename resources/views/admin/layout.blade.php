@@ -24,6 +24,12 @@
             ['admin.pages.index', 'admin.pages.*', 'file-text', 'Pages', null],
             ['admin.menus.index', 'admin.menus.*', 'menu', 'Menus', null],
         ],
+        'e-Mitra' => [
+            ['admin.services.index', 'admin.services.*', 'landmark', 'Services', \App\Models\Service::count() ?: null],
+            ['admin.questions.index', 'admin.questions.*', 'message-circle-question', 'Questions', \App\Models\Question::where('status', 'new')->count() ?: null],
+            ['admin.service-categories.index', 'admin.service-categories.*', 'folders', 'Service categories', null],
+            ['admin.glossary.index', 'admin.glossary.*', 'book-a', 'Glossary', null],
+        ],
         'Insights' => [['admin.feedback.index', 'admin.feedback.*', 'message-circle-heart', 'Feedback', \App\Models\Feedback::count() ?: null]],
     ];
     if ($u->isSuperAdmin()) {
@@ -86,6 +92,11 @@
   $add('Go to', 'Pages', route('admin.pages.index'), 'file-text', '#34c759');
   $add('Go to', 'Menus', route('admin.menus.index'), 'menu', '#af52de');
   $add('Go to', 'Feedback', route('admin.feedback.index'), 'message-circle-heart', '#ff2d55');
+  $add('Go to', 'e-Mitra services', route('admin.services.index'), 'landmark', '#0a84ff');
+  $add('Go to', 'Questions', route('admin.questions.index'), 'message-circle-question', '#ff9500');
+  $add('Go to', 'Glossary', route('admin.glossary.index'), 'book-a', '#5e5ce6');
+  $add('Create', 'New service', route('admin.services.create'), 'plus', '#0a84ff');
+  foreach (\App\Models\Service::orderBy('name_en')->get(['id', 'name_en', 'name_hi', 'slug']) as $sv) $add('Edit a service', $sv->name_en, route('admin.services.edit', $sv), 'landmark', '#0a84ff', $sv->name_hi.' /services/'.$sv->slug);
   $add('Go to', 'My account', route('admin.account'), 'user-round', '#8e8e93');
   if ($u->isSuperAdmin()) { $add('Go to', 'Site settings', route('admin.settings.index'), 'settings', '#8e8e93'); $add('Go to', 'Admin users', route('admin.users.index'), 'users', '#30b0c7'); }
   $add('Create', 'New tool', route('admin.tools.create'), 'plus', '#ff9500');

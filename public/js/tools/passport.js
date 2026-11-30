@@ -1,5 +1,5 @@
 /* Helper — Passport Size Photo Maker (35 × 45 mm, 413 × 531 px at 300 dpi).
-   Single person: 5-step wizard → 8 / 16 / 32 photos on A4 landscape.
+   Single person: 5-step wizard → 8 / 16 / 32 photos on A4 landscape, or 8 (top half) / 16 on A4 portrait.
    Multi person: 2 or 4 people, 32 photos on one A4.
    Maths follows the old page; fixes: fine-rotate covers the corners, default sheet is top-left at full 35 × 45 mm,
    multi "Adjust" moves the printed photo exactly as the preview shows, empty slots are left blank. */
@@ -13,13 +13,14 @@
 
   /* photo inside a W×H frame: cover-fit, then the user's zoom / move / rotate / flip and light filters.
      Offsets x, y are in 413 × 531 output pixels. */
-  function drawPhoto(ctx, im, W, H, p, withSat) {
-    var d = H_dims(im), ang = (p.rot + (p.ang || 0)) * Math.PI / 180;
+  // FH = frame height (not "H": that name is the HelperImg library in this file)
+  function drawPhoto(ctx, im, W, FH, p, withSat) {
+    var d = H.dims(im), ang = (p.rot + (p.ang || 0)) * Math.PI / 180;
     var sw = p.rot % 180 !== 0, iw = sw ? d.h : d.w, ih = sw ? d.w : d.h;
-    var k = Math.max(W / iw, H / ih);
+    var k = Math.max(W / iw, FH / ih);
     if (p.ang) { // the frame must stay covered after a small tilt too
       var a = Math.abs(p.ang) * Math.PI / 180, c = Math.cos(a), s = Math.sin(a);
-      k = Math.max((W * c + H * s) / iw, (W * s + H * c) / ih);
+      k = Math.max((W * c + FH * s) / iw, (W * s + FH * c) / ih);
     }
     k *= p.z;
     var filt = 'brightness(' + p.bri + '%) contrast(' + p.con + '%)' + (withSat ? ' saturate(' + p.sat + '%)' : '');
@@ -27,14 +28,13 @@
     if (!H.filterOk) { tmp = H.canvas(ctx.canvas.width, ctx.canvas.height); tgt = tmp.getContext('2d'); tgt.setTransform(ctx.getTransform()); }
     tgt.save();
     if (H.filterOk) tgt.filter = filt;
-    tgt.translate(W / 2 + p.x * (W / PW), H / 2 + p.y * (H / PH));
+    tgt.translate(W / 2 + p.x * (W / PW), FH / 2 + p.y * (FH / PH));
     tgt.rotate(ang); tgt.scale(p.flip ? -k : k, k);
     tgt.imageSmoothingQuality = 'high';
     tgt.drawImage(im, -d.w / 2, -d.h / 2);
     tgt.restore();
     if (tmp) { H.manualFilter(tmp, p.bri, p.con, withSat ? p.sat : 100); ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.drawImage(tmp, 0, 0); ctx.restore(); }
   }
-  function H_dims(im) { return H.dims(im); }
 
   /* name + DOB band at the bottom (single: as typed, alpha .88; multi: upper case, alpha .92) */
   function band(ctx, W, Hh, rows, alpha) {
@@ -79,16 +79,17 @@
     stage.addEventListener('wheel', function (e) { var p = get(); if (!p) return; e.preventDefault(); p.z = Math.max(1, Math.min(4, p.z * (e.deltaY < 0 ? 1.06 : 0.94))); onChange(); }, { passive: false });
   }
 
-  async function output(kind, cv, name) {
-    if (kind === 'print') return H.printCanvas(cv, A4W, A4H);
-    if (kind === 'pdf') return H.save(await H.pdfFromCanvas(cv, A4W, A4H), name + '.pdf');
+  async function output(kind, cv, name, w, h) {
+    w = w || A4W; h = h || A4H;
+    if (kind === 'print') return H.printCanvas(cv, w, h);
+    if (kind === 'pdf') return H.save(await H.pdfFromCanvas(cv, w, h), name + '.pdf');
     H.save(await H.encode(cv, 'image/jpeg', 0.95), name + '.jpg');
   }
 
   function press(sel, attr, val) { document.querySelectorAll(sel).forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute(attr) === String(val))); }); }
 
   /* ================= single person ================= */
-  var S = { step: 1, img: null, name: '', p: null, nm: '', dob: '', bd: 3, bc: '#222222', ok: false, count: 8, align: 'tl', gap: 1.4, tab: 'pos' };
+  var S = { step: 1, img: null, name: '', p: null, nm: '', dob: '', bd: 3, bc: '#222222', ok: false, count: 8, orient: 'land', align: 'tl', gap: 1.4, tab: 'pos' };
   function freshP() { return { z: 1, x: 0, y: 0, rot: 0, ang: 0, flip: false, bri: 100, con: 100, sat: 100 }; }
   S.p = freshP();
 
@@ -103,7 +104,10 @@
   function paintTo(id) { var t = $(id), c = t.getContext('2d'); c.clearRect(0, 0, t.width, t.height); c.drawImage(compose(), 0, 0, t.width, t.height); }
 
   /* sheet layout in mm (old calculateA4Layout for an 8 × 4 grid, 3 mm margin, 0.3 mm cut border) */
+  function pageW() { return S.orient === 'port' ? A4H : A4W; }
+  function pageH() { return S.orient === 'port' ? A4W : A4H; }
   function layout() {
+    if (S.orient === 'port') return layoutPort();
     var pw0 = PW / 300 * 25.4, ph0 = PH / 300 * 25.4, g = S.gap, mar = 3, n = S.count;
     var sc = Math.min(1, Math.min((A4W - 2 * mar - 7 * g - 0.6) / (8 * pw0), (A4H - 2 * mar - 3 * g - 0.6) / (4 * ph0)));
     var cw = pw0 * sc, ch = ph0 * sc, c = n <= 8 ? Math.ceil(n / 2) : 8, r = n <= 8 ? 2 : Math.ceil(n / 8);
@@ -111,8 +115,18 @@
     var cells = []; for (var i = 0; i < n; i++) cells.push({ x: x0 + (i % c) * (cw + g), y: y0 + Math.floor(i / c) * (ch + g) });
     return { n: n, c: c, r: r, cw: cw, ch: ch, sc: sc, cells: cells, util: n * cw * ch / (A4W * A4H) * 100 };
   }
+  /* portrait A4 (210 × 297): 8 = 4 × 2 inside the top half (148.5 mm), 16 = 4 × 4; photos stay full size */
+  function layoutPort() {
+    var pw0 = PW / 300 * 25.4, ph0 = PH / 300 * 25.4, g = S.gap, mar = 3, n = S.count, W = A4H, Hp = A4W;
+    var c = 4, r = Math.ceil(n / 4), areaH = n <= 8 ? Hp / 2 : Hp;
+    var sc = Math.min(1, (W - 2 * mar - (c - 1) * g - 0.6) / (c * pw0), (areaH - 2 * mar - (r - 1) * g - 0.6) / (r * ph0));
+    var cw = pw0 * sc, ch = ph0 * sc;
+    var x0 = S.align === 'tl' ? mar : (W - (c * cw + (c - 1) * g)) / 2, y0 = S.align === 'tl' ? mar : (areaH - (r * ch + (r - 1) * g)) / 2;
+    var cells = []; for (var i = 0; i < n; i++) cells.push({ x: x0 + (i % c) * (cw + g), y: y0 + Math.floor(i / c) * (ch + g) });
+    return { n: n, c: c, r: r, cw: cw, ch: ch, sc: sc, cells: cells, util: n * cw * ch / (W * Hp) * 100 };
+  }
   function sheet(dpi) {
-    var k = dpi / 25.4, cv = H.canvas(A4W * k, A4H * k), c = cv.getContext('2d'), L = layout(), P = compose();
+    var k = dpi / 25.4, cv = H.canvas(pageW() * k, pageH() * k), c = cv.getContext('2d'), L = layout(), P = compose();
     c.fillStyle = '#fff'; c.fillRect(0, 0, cv.width, cv.height); c.imageSmoothingQuality = 'high';
     c.strokeStyle = '#444'; c.lineWidth = Math.max(1, 0.3 * k);
     L.cells.forEach(function (q) {
@@ -142,9 +156,9 @@
   }
 
   function sheetInfo() {
-    var L = layout();
-    return T(L.n + ' photos · ' + L.c + ' × ' + L.r + ' · A4 landscape · each ' + L.cw.toFixed(1) + ' × ' + L.ch.toFixed(1) + ' mm' + (L.sc < 0.999 ? ' (' + Math.round(L.sc * 100) + '% of full size — lower the gap for full size)' : '') + ' · gap ' + S.gap + ' mm · ' + Math.round(L.util) + '% of page used',
-      L.n + ' फोटो · ' + L.c + ' × ' + L.r + ' · A4 लेटा · हर एक ' + L.cw.toFixed(1) + ' × ' + L.ch.toFixed(1) + ' mm' + (L.sc < 0.999 ? ' (पूरे साइज़ का ' + Math.round(L.sc * 100) + '% — पूरे साइज़ के लिए जगह कम करें)' : '') + ' · जगह ' + S.gap + ' mm · पेज का ' + Math.round(L.util) + '% इस्तेमाल');
+    var L = layout(), port = S.orient === 'port';
+    return T(L.n + ' photos · ' + L.c + ' × ' + L.r + (port ? ' · A4 portrait' : ' · A4 landscape') + ' · each ' + L.cw.toFixed(1) + ' × ' + L.ch.toFixed(1) + ' mm' + (L.sc < 0.999 ? ' (' + Math.round(L.sc * 100) + '% of full size — lower the gap for full size)' : '') + ' · gap ' + S.gap + ' mm · ' + Math.round(L.util) + '% of page used',
+      L.n + ' फोटो · ' + L.c + ' × ' + L.r + (port ? ' · A4 खड़ा' : ' · A4 लेटा') + ' · हर एक ' + L.cw.toFixed(1) + ' × ' + L.ch.toFixed(1) + ' mm' + (L.sc < 0.999 ? ' (पूरे साइज़ का ' + Math.round(L.sc * 100) + '% — पूरे साइज़ के लिए जगह कम करें)' : '') + ' · जगह ' + S.gap + ' mm · पेज का ' + Math.round(L.util) + '% इस्तेमाल');
   }
 
   function renderS() {
@@ -168,10 +182,12 @@
     if (S.step === 3) paintTo('ppName');
     if (S.step === 4) { paintTo('ppFinal'); summary(); $('ppOk').checked = S.ok; }
     if (S.step === 5) {
-      press('[data-count]', 'data-count', S.count); press('[data-align]', 'data-align', S.align);
+      press('[data-orient]', 'data-orient', S.orient);
+      document.querySelectorAll('[data-for]').forEach(function (b) { b.hidden = b.getAttribute('data-for') !== S.orient; });
+      press('[data-for="' + S.orient + '"][data-count]', 'data-count', S.count); press('[data-align]', 'data-align', S.align);
       $('ppGap').value = S.gap; $('ppGapV').textContent = S.gap + ' mm';
       var pv = $('ppSheet'), c2 = pv.getContext('2d'), sh = sheet(60);
-      pv.width = sh.width; pv.height = sh.height; c2.drawImage(sh, 0, 0);
+      pv.width = sh.width; pv.height = sh.height; c2.drawImage(sh, 0, 0); pv.classList.toggle('port', S.orient === 'port');
       $('ppSheetInfo').textContent = sheetInfo();
     }
   }
@@ -184,7 +200,7 @@
         S.img = im; S.name = f.name; var keep = { bri: S.p.bri, con: S.p.con, sat: S.p.sat };
         S.p = freshP(); S.p.bri = keep.bri; S.p.con = keep.con; S.p.sat = keep.sat; S.ok = false;
         goS(2);
-      }).catch(function () {});
+      }, function () {}); // only a failed load is quiet (it already showed a message); drawing errors still reach the console
     }
     H.picker($('ppDrop'), $('ppFile'), take);
     $('ppCamBtn').addEventListener('click', function () { $('ppCam').click(); });
@@ -212,10 +228,11 @@
     $('ppSkip').addEventListener('click', function () { S.nm = ''; S.dob = ''; $('ppNm').value = ''; $('ppDob').value = ''; goS(4); });
     $('ppOk').addEventListener('change', function () { S.ok = this.checked; });
     $('ppConfirm').addEventListener('click', function () { goS(5); });
+    document.querySelectorAll('[data-orient]').forEach(function (b) { b.addEventListener('click', function () { S.orient = b.getAttribute('data-orient'); if (S.orient === 'port' && S.count > 16) S.count = 16; renderS(); }); });
     document.querySelectorAll('[data-count]').forEach(function (b) { b.addEventListener('click', function () { S.count = +b.getAttribute('data-count'); renderS(); }); });
     document.querySelectorAll('[data-align]').forEach(function (b) { b.addEventListener('click', function () { S.align = b.getAttribute('data-align'); renderS(); }); });
     $('ppGap').addEventListener('input', function () { S.gap = Math.round(+this.value * 10) / 10; renderS(); });
-    document.querySelectorAll('[data-out]').forEach(function (b) { b.addEventListener('click', function () { output(b.getAttribute('data-out'), sheet(300), 'passport-sheet-' + S.count); }); });
+    document.querySelectorAll('[data-out]').forEach(function (b) { b.addEventListener('click', function () { output(b.getAttribute('data-out'), sheet(300), 'passport-sheet-' + S.count + (S.orient === 'port' ? '-portrait' : ''), pageW(), pageH()); }); });
     $('ppOne').addEventListener('click', async function () { H.save(await H.encode(compose(), 'image/jpeg', 0.95), 'single-photo.jpg'); });
     H.encode(H.canvas(2, 2), 'image/jpeg', 0.9).then(function (b) { $('ppShare').hidden = !(b && H.canShare(b, 'single-photo.jpg')); });
     $('ppShare').addEventListener('click', async function () { H.share(await H.encode(compose(), 'image/jpeg', 0.95), 'single-photo.jpg'); });
@@ -287,7 +304,7 @@
     hd.querySelector('small').textContent = T(each + ' photos on the A4 sheet', 'A4 शीट पर ' + each + ' फोटो');
     el.appendChild(hd);
     var input = document.createElement('input'); input.type = 'file'; input.accept = 'image/*'; input.hidden = true; el.appendChild(input);
-    function take(fs) { var f = fs[0]; if (!f) return; loadFile(f).then(function (im) { if (P.img && P.img.close) P.img.close(); P.img = im; P.file = f.name; P.p = freshP(); renderM(); }).catch(function () {}); }
+    function take(fs) { var f = fs[0]; if (!f) return; loadFile(f).then(function (im) { if (P.img && P.img.close) P.img.close(); P.img = im; P.file = f.name; P.p = freshP(); renderM(); }, function () {}); }
     input.addEventListener('change', function () { if (input.files.length) take([input.files[0]]); input.value = ''; });
     if (!P.img) {
       var dz = document.createElement('div'); dz.className = 'nt-drop'; dz.tabIndex = 0; dz.setAttribute('role', 'button');

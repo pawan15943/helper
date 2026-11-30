@@ -3,6 +3,7 @@
 namespace App\Console\Commands;
 
 use App\Models\MenuItem;
+use App\Models\ServiceCategory;
 use App\Models\Setting;
 use App\Models\Tool;
 use Illuminate\Console\Command;
@@ -11,7 +12,7 @@ use Illuminate\Support\Facades\File;
 /**
  * Writes public/js/icons.js: only the Lucide icons the public site uses (instead of all 2,000+ in lucide.min.js).
  * Sources: every word in the site's Blade views, JS and PHP that is an icon name, plus the icons saved in the
- * admin (tools, menus, settings). Runs again by itself when a tool, menu item or setting is saved.
+ * admin (tools, menus, service categories, settings). Runs again by itself when a tool, menu item or setting is saved.
  */
 class BuildIcons extends Command
 {
@@ -32,7 +33,7 @@ class BuildIcons extends Command
 
         $files = array_merge(
             File::glob(resource_path('views/*.blade.php')),
-            File::glob(resource_path('views/{partials,layouts,tools}/*.blade.php'), GLOB_BRACE),
+            File::glob(resource_path('views/{partials,layouts,tools,services}/*.blade.php'), GLOB_BRACE),
             array_filter(File::glob(public_path('js/{,tools/}*.js'), GLOB_BRACE),
                 fn ($f) => !in_array(basename($f), ['lucide.min.js', 'icons.js', 'support.js', 'admin.js', 'admin-dashboard.js'])),
             File::allFiles(app_path()),
@@ -43,7 +44,7 @@ class BuildIcons extends Command
         }
 
         try {
-            foreach ([...Tool::pluck('icon'), ...MenuItem::pluck('icon')] as $i) if ($i) $words[trim($i)] = 1;
+            foreach ([...Tool::pluck('icon'), ...MenuItem::pluck('icon'), ...ServiceCategory::pluck('icon')] as $i) if ($i) $words[trim($i)] = 1;
             foreach (Setting::all(['value_en', 'value_hi']) as $s) {
                 preg_match_all('/data-lucide=["\']([^"\']+)/', $s->value_en.' '.$s->value_hi, $m);
                 $words += array_flip($m[1]);

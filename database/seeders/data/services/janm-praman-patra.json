@@ -1,0 +1,195 @@
+{
+  "slug": "janm-praman-patra",
+  "category": "certificates",
+  "name_en": "Birth certificate",
+  "name_hi": "जन्म प्रमाण पत्र",
+  "aliases": "janm praman patra, janam praman patra, birth certificate, birth registration, janm panjiyan, janm pramanpatra, pehchan birth certificate, जन्म प्रमाण पत्र, जन्म पंजीकरण, जन्म प्रमाणपत्र, जनम प्रमाण पत्र, पहचान पोर्टल जन्म",
+  "summary_en": "A birth certificate is the official record of a child's birth in Rajasthan. Births are registered on the state's Pehchan portal, and the certificate comes with a digital signature. You need it for school admission, Aadhaar, passports and many government schemes.",
+  "summary_hi": "जन्म प्रमाण पत्र राजस्थान में बच्चे के जन्म का सरकारी रिकॉर्ड है। जन्म का पंजीकरण राज्य के पहचान पोर्टल पर होता है और प्रमाण पत्र डिजिटल हस्ताक्षर वाला मिलता है। स्कूल में दाखिले, आधार, पासपोर्ट और कई सरकारी योजनाओं के लिए इसकी जरूरत होती है।",
+  "documents_en": "Printout of the filled online application form\nID proof of the mother and father\nAadhaar number of the mother, father or applicant, and the family's Jan Aadhaar number\nAffidavit, if you apply 30 days to 1 year after the birth (for the District Registrar's permission)\nOrder of the competent magistrate/officer, if you apply more than 1 year after the birth\nScanned ID and address proof (1 page, .jpg) for upload; scanned affidavit if needed",
+  "documents_hi": "ऑनलाइन भरे गए आवेदन फॉर्म का प्रिंट\nमाता और पिता का पहचान पत्र\nमाता, पिता या आवेदक का आधार नंबर और परिवार का जन आधार नंबर\nजन्म के 30 दिन से 1 साल के बीच आवेदन करने पर शपथ पत्र (जिला रजिस्ट्रार की अनुमति के लिए)\nजन्म के 1 साल बाद आवेदन करने पर सक्षम मजिस्ट्रेट/अधिकारी का आदेश\nअपलोड के लिए पहचान और पते का प्रमाण स्कैन (1 पेज, .jpg); जरूरत हो तो शपथ पत्र का स्कैन",
+  "fees_en": "Free if the birth is reported to the Registrar within 21 days. From 30 days to 1 year late, the state rules set a late fee of Rs 50. The e-Mitra kiosk may charge a service fee; check the current fee at the kiosk.",
+  "fees_hi": "जन्म की सूचना 21 दिन के अंदर रजिस्ट्रार को देने पर प्रमाण पत्र निःशुल्क मिलता है। 30 दिन से 1 साल की देरी पर राज्य के नियमों में ₹50 विलंब शुल्क तय है। ई-मित्र कियोस्क सेवा शुल्क ले सकता है; मौजूदा शुल्क कियोस्क पर पूछें।",
+  "time_en": "Report the birth within 21 days. After the Registrar approves, the digitally signed certificate can be downloaded; often the same day, but it can take longer.",
+  "time_hi": "जन्म की सूचना 21 दिन के अंदर दें। रजिस्ट्रार की मंजूरी के बाद डिजिटल हस्ताक्षर वाला प्रमाण पत्र डाउनलोड होता है; अक्सर उसी दिन, पर देर भी हो सकती है।",
+  "official_url": "https://pehchan.rajasthan.gov.in/",
+  "source_name": "Pehchan portal (Rajasthan Civil Registration System), Directorate of Economics and Statistics, Govt of Rajasthan",
+  "meta_desc_en": "Rajasthan birth certificate (janm praman patra): documents, fees, 21-day rule, how to apply on Pehchan or e-Mitra and check status.",
+  "meta_desc_hi": "राजस्थान जन्म प्रमाण पत्र: जरूरी दस्तावेज, शुल्क, 21 दिन का नियम, पहचान पोर्टल या ई-मित्र से आवेदन और स्थिति कैसे देखें।",
+  "sections": [
+    {
+      "type": "list",
+      "title_en": "Why you need it",
+      "title_hi": "यह क्यों जरूरी है",
+      "body_en": "Legal proof of date and place of birth\nNeeded for school admission and Aadhaar\nUsed for many government schemes and documents\nAvailable on DigiLocker and can be sent to your WhatsApp\nFree if registered within 21 days",
+      "body_hi": "जन्म की तारीख और जगह का कानूनी सबूत\nस्कूल में दाखिले और आधार के लिए जरूरी\nकई सरकारी योजनाओं और दस्तावेजों में काम आता है\nडिजीलॉकर पर मिलता है और WhatsApp पर भी भेजा जाता है\n21 दिन के अंदर पंजीकरण पर निःशुल्क"
+    },
+    {
+      "type": "list",
+      "title_en": "Who can apply",
+      "title_hi": "कौन आवेदन कर सकता है",
+      "body_en": "Head of the family or a close relative, for a birth at home or another non-institutional place\nFor births in a hospital, the hospital itself reports the birth to the Registrar\nThe birth can be registered even if the child has no name yet\nApply to the Registrar of the area where the birth took place",
+      "body_hi": "घर या किसी गैर-संस्थागत जगह पर जन्म होने पर परिवार का मुखिया या नजदीकी रिश्तेदार\nअस्पताल में जन्म होने पर अस्पताल खुद रजिस्ट्रार को सूचना देता है\nबच्चे का नाम तय न हो तब भी जन्म का पंजीकरण हो सकता है\nआवेदन उसी क्षेत्र के रजिस्ट्रार को करें जहां जन्म हुआ"
+    },
+    {
+      "type": "steps",
+      "group_en": "How to apply",
+      "group_hi": "आवेदन कैसे करें",
+      "title_en": "Online (SSO)",
+      "title_hi": "ऑनलाइन (SSO)",
+      "body_en": "Log in at sso.rajasthan.gov.in with your SSO ID\nOpen the e-Mitra (citizen) service and choose Pehchan birth registration\nFill in the birth form in Hindi or English; enter the parent's Aadhaar and family Jan Aadhaar\nUpload ID/address proof (and affidavit if late) as .jpg\nSubmit and note the token number; an application without a token is treated as cancelled\nPrint the form and give it with original documents to the Registrar\nDownload the signed certificate after approval",
+      "body_hi": "sso.rajasthan.gov.in पर अपनी SSO आईडी से लॉगिन करें\nई-मित्र (आमजन) सेवा खोलें और पहचान जन्म पंजीकरण चुनें\nजन्म का फॉर्म हिंदी या अंग्रेजी में भरें; माता/पिता का आधार और परिवार का जन आधार डालें\nपहचान/पते का प्रमाण (और देरी हो तो शपथ पत्र) .jpg में अपलोड करें\nसबमिट करें और टोकन नंबर नोट करें; बिना टोकन वाला आवेदन निरस्त माना जाता है\nफॉर्म का प्रिंट लेकर मूल दस्तावेजों के साथ रजिस्ट्रार को दें\nमंजूरी के बाद हस्ताक्षरित प्रमाण पत्र डाउनलोड करें"
+    },
+    {
+      "type": "steps",
+      "group_en": "How to apply",
+      "group_hi": "आवेदन कैसे करें",
+      "title_en": "At an e-Mitra centre",
+      "title_hi": "ई-मित्र केंद्र पर",
+      "body_en": "Take parents' ID, Aadhaar and Jan Aadhaar to the nearest e-Mitra kiosk\nThe operator fills the Pehchan birth form and uploads the scans\nCheck the draft print carefully before final submit\nAdd your email ID to get the signed certificate by email\nKeep the receipt and token number\nSubmit the printed form with originals to the Registrar\nCollect the certificate from the e-Mitra kiosk or the portal after approval",
+      "body_hi": "माता-पिता का पहचान पत्र, आधार और जन आधार लेकर नजदीकी ई-मित्र कियोस्क जाएं\nऑपरेटर पहचान जन्म फॉर्म भरकर स्कैन अपलोड करेगा\nअंतिम सबमिट से पहले ड्राफ्ट प्रिंट ध्यान से जांचें\nप्रमाण पत्र ईमेल पर पाने के लिए अपना ईमेल आईडी जरूर लिखवाएं\nरसीद और टोकन नंबर संभाल कर रखें\nप्रिंट फॉर्म मूल दस्तावेजों के साथ रजिस्ट्रार को दें\nमंजूरी के बाद प्रमाण पत्र ई-मित्र कियोस्क या पोर्टल से लें"
+    },
+    {
+      "type": "steps",
+      "group_en": "How to apply",
+      "group_hi": "आवेदन कैसे करें",
+      "title_en": "At the Registrar office",
+      "title_hi": "रजिस्ट्रार कार्यालय पर",
+      "body_en": "Cities: go to the birth-death Registrar at the Nagar Palika / Nagar Parishad / Nagar Nigam office\nVillages: go to the Registrar at the Gram Panchayat office, PHC or CHC\nFill Form 1 (birth report) and give it within 21 days\nThe Registrar enters it on Pehchan and issues the certificate",
+      "body_hi": "शहर में: नगर पालिका / नगर परिषद / नगर निगम कार्यालय में जन्म-मृत्यु रजिस्ट्रार के पास जाएं\nगांव में: ग्राम पंचायत कार्यालय, प्राथमिक या सामुदायिक स्वास्थ्य केंद्र के रजिस्ट्रार के पास जाएं\nप्रपत्र-1 (जन्म की सूचना) भरकर 21 दिन के अंदर दें\nरजिस्ट्रार इसे पहचान पोर्टल पर दर्ज कर प्रमाण पत्र जारी करेगा"
+    },
+    {
+      "type": "text",
+      "title_en": "Check your application status",
+      "title_hi": "आवेदन की स्थिति देखें",
+      "body_en": "On the Pehchan portal, use the e-Mitra option for registration status, or search your registration. You can also check status in the Pehchan mobile app. You get SMS alerts when you apply and when the birth is registered.\n\nOnce signed, download the certificate from the portal, the app, DigiLocker or an e-Mitra kiosk. Help: toll-free 18001806785 (office hours).",
+      "body_hi": "पहचान पोर्टल पर ई-मित्र – पंजीकरण स्थिति विकल्प या पंजीकरण खोजें से स्थिति देखें। पहचान मोबाइल ऐप में भी स्थिति दिखती है। आवेदन और पंजीकरण होने पर SMS आता है।\n\nहस्ताक्षर होने के बाद प्रमाण पत्र पोर्टल, ऐप, डिजीलॉकर या ई-मित्र कियोस्क से डाउनलोड करें। सहायता: टोल फ्री 18001806785 (कार्यालय समय)।"
+    },
+    {
+      "type": "note",
+      "title_en": "Child's name added later",
+      "title_hi": "बच्चे का नाम बाद में जोड़ना",
+      "body_en": "If the birth was registered without the child's name, you can apply to add the name through the Pehchan portal or e-Mitra. A new certificate is then made with the name.",
+      "body_hi": "अगर जन्म का पंजीकरण बिना नाम के हुआ था, तो पहचान पोर्टल या ई-मित्र से नाम जोड़ने का आवेदन कर सकते हैं। इसके बाद नाम के साथ नया प्रमाण पत्र बनता है।"
+    },
+    {
+      "type": "links",
+      "title_en": "Official links",
+      "title_hi": "आधिकारिक लिंक",
+      "body_en": "Pehchan portal | https://pehchan.rajasthan.gov.in/\ne-Mitra application guidelines (Pehchan) | https://pehchan.rajasthan.gov.in/pehchan1/PublicInstructionFormEmitra.aspx?YTBlZjU5NGY=OGRmMzAzZjQ3Y2QzMTE5ODZhZGYwMzU=\nSSO Rajasthan | https://sso.rajasthan.gov.in/\ne-Mitra portal | https://emitra.rajasthan.gov.in/",
+      "body_hi": "पहचान पोर्टल | https://pehchan.rajasthan.gov.in/\nई-मित्र आवेदन दिशा-निर्देश (पहचान) | https://pehchan.rajasthan.gov.in/pehchan1/PublicInstructionFormEmitra.aspx?YTBlZjU5NGY=OGRmMzAzZjQ3Y2QzMTE5ODZhZGYwMzU=\nSSO राजस्थान | https://sso.rajasthan.gov.in/\nई-मित्र पोर्टल | https://emitra.rajasthan.gov.in/"
+    }
+  ],
+  "faqs": [
+    {
+      "q_en": "Is the birth certificate free?",
+      "q_hi": "क्या जन्म प्रमाण पत्र निःशुल्क है?",
+      "a_en": "Yes, if the birth is reported to the Registrar within 21 days. Late registration has a fee, and e-Mitra kiosks may take a service charge.",
+      "a_hi": "हां, अगर जन्म की सूचना 21 दिन के अंदर रजिस्ट्रार को दी जाए। देरी पर शुल्क लगता है और ई-मित्र कियोस्क सेवा शुल्क ले सकता है।",
+      "basis": "Pehchan portal home page; People also ask"
+    },
+    {
+      "q_en": "The child was born in a hospital. Do I need to apply?",
+      "q_hi": "बच्चा अस्पताल में पैदा हुआ है। क्या मुझे आवेदन करना होगा?",
+      "a_en": "Hospitals report births directly on Pehchan. Online applications through e-Mitra are only for births outside an institution, such as at home.",
+      "a_hi": "अस्पताल जन्म की सूचना सीधे पहचान पोर्टल पर देते हैं। ई-मित्र से ऑनलाइन आवेदन केवल गैर-संस्थागत जन्म, जैसे घर पर जन्म, के लिए है।",
+      "basis": "Pehchan e-Mitra application guidelines"
+    },
+    {
+      "q_en": "Can I register the birth before choosing a name?",
+      "q_hi": "क्या नाम तय होने से पहले जन्म पंजीकरण हो सकता है?",
+      "a_en": "Yes. The birth can be registered without the child's name, and the name can be added later through Pehchan or e-Mitra.",
+      "a_hi": "हां। बच्चे के नाम के बिना भी जन्म का पंजीकरण हो सकता है, और नाम बाद में पहचान या ई-मित्र से जोड़ा जा सकता है।",
+      "basis": "Pehchan portal home page; YouTube search titles on name addition"
+    },
+    {
+      "q_en": "What if more than one year has passed since the birth?",
+      "q_hi": "जन्म को एक साल से ज्यादा हो गया हो तो क्या करें?",
+      "a_en": "Under the 2025 Rajasthan rules, you need an order from the District Magistrate, SDM or an authorised Executive Magistrate. Then the Registrar can register the birth.",
+      "a_hi": "राजस्थान के 2025 नियमों के अनुसार, जिला मजिस्ट्रेट, एसडीएम या अधिकृत कार्यपालक मजिस्ट्रेट का आदेश चाहिए। उसके बाद रजिस्ट्रार जन्म दर्ज कर सकता है।",
+      "basis": "Rajasthan Registration of Births and Deaths (Amendment) Rules 2025; People also ask"
+    },
+    {
+      "q_en": "How do I download my old birth certificate?",
+      "q_hi": "पुराना जन्म प्रमाण पत्र कैसे डाउनलोड करें?",
+      "a_en": "Registrations after 2014 can be searched in DigiLocker or downloaded from Pehchan. For older paper records, Pehchan has a separate application to get a computerised certificate.",
+      "a_hi": "2014 के बाद के पंजीकरण डिजीलॉकर में खोजे या पहचान से डाउनलोड किए जा सकते हैं। पुराने कागजी रिकॉर्ड के लिए पहचान पर कंप्यूटरीकृत प्रमाण पत्र का अलग आवेदन है।",
+      "basis": "Pehchan portal home page; YouTube titles on old certificates"
+    },
+    {
+      "q_en": "Is Aadhaar needed for birth registration?",
+      "q_hi": "क्या जन्म पंजीकरण में आधार जरूरी है?",
+      "a_en": "Yes. The application needs the Aadhaar of the mother, father or applicant and the family's Jan Aadhaar number.",
+      "a_hi": "हां। आवेदन में माता, पिता या आवेदक का आधार और परिवार का जन आधार नंबर जरूरी है।",
+      "basis": "Pehchan e-Mitra application guidelines"
+    }
+  ],
+  "video": {
+    "youtube_id": "c3Lble0cMOg",
+    "title": "rajasthan birth certificate kaise banaye 2025 || rajasthan me birth certificate kaise banaye online",
+    "channel": "E learn and Grow",
+    "published": "2026-01 (approx., shown as '9 months ago')",
+    "views": "about 9,500",
+    "why": "Comments not readable (YouTube loads them by JavaScript; watch-page fetch also timed out). Picked from YouTube search results as the most recent Rajasthan-specific Hindi walkthrough with decent views; title matches the online Pehchan process. Id confirmed via oEmbed. Content not watched, so step accuracy not checked."
+  },
+  "videos_alt": [
+    {
+      "youtube_id": "3tukevyf9y0",
+      "title": "Birth Certificate Online apply | ई मित्र से जन्म प्रमाण पत्र का ऑनलाइन आवेदन कैसे करें? | Emitra",
+      "channel": "EMitra Information",
+      "published": "about 2024 (shown as '2 years ago')",
+      "views": "about 7,300",
+      "why": "e-Mitra kiosk flow; older upload. Id confirmed via oEmbed."
+    }
+  ],
+  "facts": [
+    {
+      "fact": "Birth/death info given to the Registrar within 21 days gets the certificate free; Form 1 for birth, Form 2 for death; birth can be registered without the child's name",
+      "url": "https://pehchan.rajasthan.gov.in/pehchan2/Mainpage.aspx"
+    },
+    {
+      "fact": "Urban Registrar at every Nagar Palika/Parishad/Nigam; rural Registrar at Gram Panchayat/PHC/CHC",
+      "url": "https://pehchan.rajasthan.gov.in/pehchan2/Mainpage.aspx"
+    },
+    {
+      "fact": "Public can apply online on the portal or at e-Mitra kiosks; Android/iOS app; certificates downloadable and on DigiLocker; toll-free 18001806785",
+      "url": "https://pehchan.rajasthan.gov.in/pehchan2/Mainpage.aspx"
+    },
+    {
+      "fact": "Birth, death and marriage certificates delivered on WhatsApp after digital sign by Registrar",
+      "url": "https://pehchan.rajasthan.gov.in/pehchan2/Mainpage.aspx"
+    },
+    {
+      "fact": "e-Mitra/citizen online applications only via e-Mitra (SSO) login; only for non-institutional events; print must be given to Registrar with originals",
+      "url": "https://pehchan.rajasthan.gov.in/pehchan1/PublicInstructionFormEmitra.aspx?YTBlZjU5NGY=OGRmMzAzZjQ3Y2QzMTE5ODZhZGYwMzU="
+    },
+    {
+      "fact": "Birth documents: application print, parents' ID, affidavit for 30 days-1 year, magistrate permission affidavit after 1 year; upload ID/address proof and affidavit as .jpg",
+      "url": "https://pehchan.rajasthan.gov.in/pehchan1/PublicInstructionFormEmitra.aspx?YTBlZjU5NGY=OGRmMzAzZjQ3Y2QzMTE5ODZhZGYwMzU="
+    },
+    {
+      "fact": "Aadhaar of mother/father/applicant and family Jan Aadhaar required in birth application; no token number = application cancelled; give email to get signed certificate by email",
+      "url": "https://pehchan.rajasthan.gov.in/pehchan1/PublicInstructionFormEmitra.aspx?YTBlZjU5NGY=OGRmMzAzZjQ3Y2QzMTE5ODZhZGYwMzU="
+    },
+    {
+      "fact": "Delay of 30 days to 1 year: written permission of District Registrar/Block Statistical Officer, late fee Rs 50, self-attested document (Form 14); after 1 year: order of DM/SDM/authorised Executive Magistrate",
+      "url": "https://pehchan.rajasthan.gov.in/pehchan1/Download/rules2025.pdf"
+    },
+    {
+      "fact": "Registration mandatory within 21 days under RBD Act 1969; SMS alerts on application/registration; certificate downloadable from portal, app or e-Mitra; same-day issuance listed as a benefit; baby name addition module",
+      "url": "https://informatics.nic.in/uploads/pdfs/753a0759_17_20_eps_pehchan.pdf"
+    },
+    {
+      "fact": "Pehchan WhatsApp bot introduced; data linked with Jan Aadhaar, UIDAI and RGI-CRS",
+      "url": "https://informatics.nic.in/files/websites/april-2026/rajasthan-holds-state-level-workshop-on-pehchan-civil-registration-system.php"
+    }
+  ],
+  "uncertain": [
+    "Exact late fee for 22-30 days after birth not found in the official text I could read",
+    "e-Mitra service charge for this service not confirmed",
+    "No official guaranteed time limit (Lok Seva Guarantee) for issue found",
+    "Time limit and fee for adding the child's name later not confirmed on a current official page (2018 NIC article says name addition applies up to 15 years from birth)",
+    "Pehchan pages load unreliably (many 404/500 errors); the 2023/2026 central amendments may change rules for delays over one year",
+    "Video content not watched; comments not readable"
+  ]
+}

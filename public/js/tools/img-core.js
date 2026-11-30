@@ -202,6 +202,53 @@
     return new Blob(parts, { type: 'application/pdf' });
   }
 
+  /* Many-page PDF of JPEG pictures placed in mm.
+     pages: [{ w, h, items: [{ blob (JPEG), px: [width, height], x, y, w, h, cut }] }] — x/y from the top-left; cut draws a dashed cutting line. */
+  async function pdfPages(pages) {
+    var enc = new TextEncoder(), parts = [], offs = [], len = 0, id = 2, k = 72 / 25.4, f = function (v) { return (v * k).toFixed(2); };
+    function put(x) { var b = typeof x === 'string' ? enc.encode(x) : x; parts.push(b); len += b.length; }
+    function obj(n, body) { offs[n] = len; put(n + ' 0 obj\n' + body + '\nendobj\n'); }
+    function stream(n, dict, bytes) { offs[n] = len; put(n + ' 0 obj\n<< ' + dict + ' /Length ' + bytes.length + ' >>\nstream\n'); put(bytes); put('\nendstream\nendobj\n'); }
+    put('%PDF-1.4\n%\xE2\xE3\xCF\xD3\n');
+    var plan = pages.map(function (pg) { return { id: ++id, cs: ++id, ims: pg.items.map(function () { return ++id; }) }; });
+    obj(1, '<< /Type /Catalog /Pages 2 0 R >>');
+    obj(2, '<< /Type /Pages /Kids [' + plan.map(function (p) { return p.id + ' 0 R'; }).join(' ') + '] /Count ' + pages.length + ' >>');
+    for (var i = 0; i < pages.length; i++) {
+      var pg = pages[i], p = plan[i], cs = '';
+      obj(p.id, '<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ' + f(pg.w) + ' ' + f(pg.h) + '] /Resources << /XObject << ' +
+        pg.items.map(function (it, j) { return '/Im' + j + ' ' + p.ims[j] + ' 0 R'; }).join(' ') + ' >> >> /Contents ' + p.cs + ' 0 R >>');
+      pg.items.forEach(function (it, j) {
+        cs += 'q ' + f(it.w) + ' 0 0 ' + f(it.h) + ' ' + f(it.x) + ' ' + f(pg.h - it.y - it.h) + ' cm /Im' + j + ' Do Q\n';
+        if (it.cut) cs += 'q 0.55 G 0.5 w [3 2] 0 d ' + f(it.x - 0.4) + ' ' + f(pg.h - it.y - it.h - 0.4) + ' ' + f(it.w + 0.8) + ' ' + f(it.h + 0.8) + ' re S Q\n';
+      });
+      stream(p.cs, '', enc.encode(cs));
+      for (var j = 0; j < pg.items.length; j++) {
+        var it = pg.items[j];
+        stream(p.ims[j], '/Type /XObject /Subtype /Image /Width ' + it.px[0] + ' /Height ' + it.px[1] + ' /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode', new Uint8Array(await it.blob.arrayBuffer()));
+      }
+    }
+    var xref = len, x = 'xref\n0 ' + (id + 1) + '\n0000000000 65535 f \n';
+    for (var n = 1; n <= id; n++) x += String(offs[n]).padStart(10, '0') + ' 00000 n \n';
+    put(x + 'trailer\n<< /Size ' + (id + 1) + ' /Root 1 0 R >>\nstartxref\n' + xref + '\n%%EOF');
+    return new Blob(parts, { type: 'application/pdf' });
+  }
+
+  /* Print the same pages as pdfPages from a hidden frame, at 100% scale and no margins. */
+  function printPages(pages) {
+    var urls = [], html = pages.map(function (pg) {
+      return '<div class="pg" style="width:' + pg.w + 'mm;height:' + pg.h + 'mm">' + pg.items.map(function (it) {
+        var u = URL.createObjectURL(it.blob); urls.push(u);
+        return '<img src="' + u + '" style="left:' + it.x + 'mm;top:' + it.y + 'mm;width:' + it.w + 'mm;height:' + it.h + 'mm' + (it.cut ? ';outline:0.2mm dashed #8c8c8c;outline-offset:0.4mm' : '') + '">';
+      }).join('') + '</div>';
+    }).join('');
+    var fr = document.createElement('iframe');
+    fr.setAttribute('aria-hidden', 'true'); fr.style.cssText = 'position:fixed;right:0;bottom:0;width:0;height:0;border:0;visibility:hidden';
+    fr.srcdoc = '<!doctype html><style>@page{size:' + pages[0].w + 'mm ' + pages[0].h + 'mm;margin:0}html,body{margin:0}.pg{position:relative;overflow:hidden;break-after:page;page-break-after:always}.pg:last-child{break-after:auto;page-break-after:auto}img{position:absolute;display:block}</style>' + html +
+      '<script>var im=document.images,n=im.length;function go(){if(--n<=0)setTimeout(function(){window.focus();window.print()},150)}for(var i=0;i<im.length;i++){if(im[i].complete)go();else{im[i].onload=go;im[i].onerror=go}}<\/script>';
+    document.body.appendChild(fr);
+    setTimeout(function () { fr.remove(); urls.forEach(URL.revokeObjectURL); }, 120000);
+  }
+
   /* Print a canvas at an exact paper size from a hidden frame (100% scale, no margins). */
   function printCanvas(cv, wmm, hmm) {
     var fr = document.createElement('iframe');
@@ -227,5 +274,5 @@
 
   function baseName(n) { return String(n || 'image').replace(/\.[^.]+$/, ''); }
 
-  window.HelperImg = { toast: toast, picker: picker, baseName: baseName, pdfFromCanvas: pdfFromCanvas, printCanvas: printCanvas, filterOk: filterOk, manualFilter: manualFilter, T: T, size: size, okType: okType, load: load, dims: dims, canvas: canvas, encode: encode, toTarget: toTarget, palettePng: palettePng, crc: crc, zip: zip, save: save, share: share, canShare: canShare };
+  window.HelperImg = { toast: toast, picker: picker, baseName: baseName, pdfFromCanvas: pdfFromCanvas, printCanvas: printCanvas, pdfPages: pdfPages, printPages: printPages, filterOk: filterOk, manualFilter: manualFilter, T: T, size: size, okType: okType, load: load, dims: dims, canvas: canvas, encode: encode, toTarget: toTarget, palettePng: palettePng, crc: crc, zip: zip, save: save, share: share, canShare: canShare };
 })();

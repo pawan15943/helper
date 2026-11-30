@@ -8,7 +8,7 @@ use Illuminate\Http\Request;
 
 class PageController extends Controller
 {
-    private const RESERVED = ['admin', 'visit', 'sitemap', 'robots', 'up'];
+    private const RESERVED = ['admin', 'visit', 'sitemap', 'robots', 'up', 'services', 'hi', 'feedback'];
 
     public function index()
     {

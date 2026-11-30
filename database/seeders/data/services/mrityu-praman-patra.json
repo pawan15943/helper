@@ -1,0 +1,170 @@
+{
+  "slug": "mrityu-praman-patra",
+  "category": "certificates",
+  "name_en": "Death certificate",
+  "name_hi": "मृत्यु प्रमाण पत्र",
+  "aliases": "mrityu praman patra, mirtyu praman patra, mrtyu praman patra, death certificate, death registration, mrityu panjiyan, pehchan death certificate, मृत्यु प्रमाण पत्र, मृत्यु पंजीकरण, मृत्यु प्रमाणपत्र, मरण प्रमाण पत्र",
+  "summary_en": "A death certificate is the official record of a person's death in Rajasthan. Deaths are registered on the state's Pehchan portal and the certificate is digitally signed. Families need it for property transfer, insurance, pension, bank claims and to remove the name from Jan Aadhaar and other records.",
+  "summary_hi": "मृत्यु प्रमाण पत्र राजस्थान में किसी व्यक्ति की मृत्यु का सरकारी रिकॉर्ड है। मृत्यु का पंजीकरण पहचान पोर्टल पर होता है और प्रमाण पत्र डिजिटल हस्ताक्षर वाला मिलता है। संपत्ति के नामांतरण, बीमा, पेंशन, बैंक क्लेम और जन आधार जैसे रिकॉर्ड से नाम हटाने के लिए परिवार को इसकी जरूरत होती है।",
+  "documents_en": "Printout of the filled online application form\nID proof of the person who died and of the applicant\nAadhaar of the deceased, or of their mother/father/husband/wife, or of the applicant, and the family's Jan Aadhaar number\nAffidavit, if you apply 30 days to 1 year after the death (for the District Registrar's permission)\nOrder of the competent magistrate/officer, if you apply more than 1 year after the death\nScanned ID and address proof (1 page, .jpg) for upload; scanned affidavit if needed",
+  "documents_hi": "ऑनलाइन भरे गए आवेदन फॉर्म का प्रिंट\nमृतक और आवेदक का पहचान पत्र\nमृतक का, या उसके माता/पिता/पति/पत्नी का, या आवेदक का आधार और परिवार का जन आधार नंबर\nमृत्यु के 30 दिन से 1 साल के बीच आवेदन करने पर शपथ पत्र (जिला रजिस्ट्रार की अनुमति के लिए)\nमृत्यु के 1 साल बाद आवेदन करने पर सक्षम मजिस्ट्रेट/अधिकारी का आदेश\nअपलोड के लिए पहचान और पते का प्रमाण स्कैन (1 पेज, .jpg); जरूरत हो तो शपथ पत्र का स्कैन",
+  "fees_en": "Free if the death is reported to the Registrar within 21 days. From 30 days to 1 year late, the state rules set a late fee of Rs 50. The e-Mitra kiosk may charge a service fee; check the current fee at the kiosk.",
+  "fees_hi": "मृत्यु की सूचना 21 दिन के अंदर रजिस्ट्रार को देने पर प्रमाण पत्र निःशुल्क मिलता है। 30 दिन से 1 साल की देरी पर राज्य के नियमों में ₹50 विलंब शुल्क तय है। ई-मित्र कियोस्क सेवा शुल्क ले सकता है; मौजूदा शुल्क कियोस्क पर पूछें।",
+  "time_en": "Report the death within 21 days. After the Registrar approves, the digitally signed certificate can be downloaded; often the same day, but it can take longer.",
+  "time_hi": "मृत्यु की सूचना 21 दिन के अंदर दें। रजिस्ट्रार की मंजूरी के बाद डिजिटल हस्ताक्षर वाला प्रमाण पत्र डाउनलोड होता है; अक्सर उसी दिन, पर देर भी हो सकती है।",
+  "official_url": "https://pehchan.rajasthan.gov.in/",
+  "source_name": "Pehchan portal (Rajasthan Civil Registration System), Directorate of Economics and Statistics, Govt of Rajasthan",
+  "meta_desc_en": "Rajasthan death certificate (mrityu praman patra): documents, fees, 21-day rule, apply on Pehchan or e-Mitra, check status and download.",
+  "meta_desc_hi": "राजस्थान मृत्यु प्रमाण पत्र: जरूरी दस्तावेज, शुल्क, 21 दिन का नियम, पहचान पोर्टल या ई-मित्र से आवेदन, स्थिति और डाउनलोड।",
+  "sections": [
+    {
+      "type": "list",
+      "title_en": "Why you need it",
+      "title_hi": "यह क्यों जरूरी है",
+      "body_en": "Legal proof of the date and place of death\nNeeded for property and land transfer to heirs\nNeeded for insurance, bank and pension claims\nAvailable on DigiLocker and can be sent to WhatsApp\nFree if registered within 21 days",
+      "body_hi": "मृत्यु की तारीख और जगह का कानूनी सबूत\nवारिसों के नाम संपत्ति और जमीन के नामांतरण के लिए जरूरी\nबीमा, बैंक और पेंशन क्लेम के लिए जरूरी\nडिजीलॉकर पर मिलता है और WhatsApp पर भी भेजा जाता है\n21 दिन के अंदर पंजीकरण पर निःशुल्क"
+    },
+    {
+      "type": "list",
+      "title_en": "Who can apply",
+      "title_hi": "कौन आवेदन कर सकता है",
+      "body_en": "Head of the family or a close relative, for a death at home or another non-institutional place\nFor deaths in a hospital, the hospital reports the death to the Registrar\nApply to the Registrar of the area where the death took place",
+      "body_hi": "घर या किसी गैर-संस्थागत जगह पर मृत्यु होने पर परिवार का मुखिया या नजदीकी रिश्तेदार\nअस्पताल में मृत्यु होने पर अस्पताल रजिस्ट्रार को सूचना देता है\nआवेदन उसी क्षेत्र के रजिस्ट्रार को करें जहां मृत्यु हुई"
+    },
+    {
+      "type": "steps",
+      "group_en": "How to apply",
+      "group_hi": "आवेदन कैसे करें",
+      "title_en": "Online (SSO)",
+      "title_hi": "ऑनलाइन (SSO)",
+      "body_en": "Log in at sso.rajasthan.gov.in with your SSO ID\nOpen the e-Mitra (citizen) service and choose Pehchan death registration\nFill in the death form; enter the required Aadhaar and the family Jan Aadhaar\nUpload ID/address proof (and affidavit if late) as .jpg\nSubmit and note the token number; an application without a token is treated as cancelled\nPrint the form and give it with original documents to the Registrar\nDownload the signed certificate after approval",
+      "body_hi": "sso.rajasthan.gov.in पर अपनी SSO आईडी से लॉगिन करें\nई-मित्र (आमजन) सेवा खोलें और पहचान मृत्यु पंजीकरण चुनें\nमृत्यु का फॉर्म भरें; जरूरी आधार और परिवार का जन आधार डालें\nपहचान/पते का प्रमाण (और देरी हो तो शपथ पत्र) .jpg में अपलोड करें\nसबमिट करें और टोकन नंबर नोट करें; बिना टोकन वाला आवेदन निरस्त माना जाता है\nफॉर्म का प्रिंट लेकर मूल दस्तावेजों के साथ रजिस्ट्रार को दें\nमंजूरी के बाद हस्ताक्षरित प्रमाण पत्र डाउनलोड करें"
+    },
+    {
+      "type": "steps",
+      "group_en": "How to apply",
+      "group_hi": "आवेदन कैसे करें",
+      "title_en": "At an e-Mitra centre",
+      "title_hi": "ई-मित्र केंद्र पर",
+      "body_en": "Take the ID of the deceased and your own ID, Aadhaar and Jan Aadhaar to the e-Mitra kiosk\nThe operator fills the Pehchan death form and uploads the scans\nCheck the draft print carefully before final submit\nGive your email ID to get the signed certificate by email\nKeep the receipt and token number\nSubmit the printed form with originals to the Registrar\nCollect the certificate from the kiosk or portal after approval",
+      "body_hi": "मृतक और अपना पहचान पत्र, आधार और जन आधार लेकर ई-मित्र कियोस्क जाएं\nऑपरेटर पहचान मृत्यु फॉर्म भरकर स्कैन अपलोड करेगा\nअंतिम सबमिट से पहले ड्राफ्ट प्रिंट ध्यान से जांचें\nप्रमाण पत्र ईमेल पर पाने के लिए ईमेल आईडी लिखवाएं\nरसीद और टोकन नंबर संभाल कर रखें\nप्रिंट फॉर्म मूल दस्तावेजों के साथ रजिस्ट्रार को दें\nमंजूरी के बाद प्रमाण पत्र कियोस्क या पोर्टल से लें"
+    },
+    {
+      "type": "steps",
+      "group_en": "How to apply",
+      "group_hi": "आवेदन कैसे करें",
+      "title_en": "At the Registrar office",
+      "title_hi": "रजिस्ट्रार कार्यालय पर",
+      "body_en": "Cities: go to the birth-death Registrar at the Nagar Palika / Nagar Parishad / Nagar Nigam office\nVillages: go to the Registrar at the Gram Panchayat office, PHC or CHC\nFill Form 2 (death report) and give it within 21 days\nThe Registrar enters it on Pehchan and issues the certificate",
+      "body_hi": "शहर में: नगर पालिका / नगर परिषद / नगर निगम कार्यालय में जन्म-मृत्यु रजिस्ट्रार के पास जाएं\nगांव में: ग्राम पंचायत कार्यालय, प्राथमिक या सामुदायिक स्वास्थ्य केंद्र के रजिस्ट्रार के पास जाएं\nप्रपत्र-2 (मृत्यु की सूचना) भरकर 21 दिन के अंदर दें\nरजिस्ट्रार इसे पहचान पोर्टल पर दर्ज कर प्रमाण पत्र जारी करेगा"
+    },
+    {
+      "type": "text",
+      "title_en": "Check your application status",
+      "title_hi": "आवेदन की स्थिति देखें",
+      "body_en": "On the Pehchan portal, use the e-Mitra option for registration status, or search your registration. The Pehchan mobile app also shows status. You get SMS alerts when you apply and when the death is registered.\n\nOnce signed, download the certificate from the portal, the app, DigiLocker or an e-Mitra kiosk. Help: toll-free 18001806785 (office hours).",
+      "body_hi": "पहचान पोर्टल पर ई-मित्र – पंजीकरण स्थिति विकल्प या पंजीकरण खोजें से स्थिति देखें। पहचान मोबाइल ऐप में भी स्थिति दिखती है। आवेदन और पंजीकरण होने पर SMS आता है।\n\nहस्ताक्षर होने के बाद प्रमाण पत्र पोर्टल, ऐप, डिजीलॉकर या ई-मित्र कियोस्क से डाउनलोड करें। सहायता: टोल फ्री 18001806785 (कार्यालय समय)।"
+    },
+    {
+      "type": "links",
+      "title_en": "Official links",
+      "title_hi": "आधिकारिक लिंक",
+      "body_en": "Pehchan portal | https://pehchan.rajasthan.gov.in/\ne-Mitra application guidelines (Pehchan) | https://pehchan.rajasthan.gov.in/pehchan1/PublicInstructionFormEmitra.aspx?YTBlZjU5NGY=OGRmMzAzZjQ3Y2QzMTE5ODZhZGYwMzU=\nSSO Rajasthan | https://sso.rajasthan.gov.in/\ne-Mitra portal | https://emitra.rajasthan.gov.in/",
+      "body_hi": "पहचान पोर्टल | https://pehchan.rajasthan.gov.in/\nई-मित्र आवेदन दिशा-निर्देश (पहचान) | https://pehchan.rajasthan.gov.in/pehchan1/PublicInstructionFormEmitra.aspx?YTBlZjU5NGY=OGRmMzAzZjQ3Y2QzMTE5ODZhZGYwMzU=\nSSO राजस्थान | https://sso.rajasthan.gov.in/\nई-मित्र पोर्टल | https://emitra.rajasthan.gov.in/"
+    }
+  ],
+  "faqs": [
+    {
+      "q_en": "Is the death certificate free?",
+      "q_hi": "क्या मृत्यु प्रमाण पत्र निःशुल्क है?",
+      "a_en": "Yes, if the death is reported to the Registrar within 21 days. A late fee applies after that, and e-Mitra may take a service charge.",
+      "a_hi": "हां, अगर मृत्यु की सूचना 21 दिन के अंदर रजिस्ट्रार को दी जाए। उसके बाद विलंब शुल्क लगता है और ई-मित्र सेवा शुल्क ले सकता है।",
+      "basis": "Pehchan portal home page; People also ask"
+    },
+    {
+      "q_en": "How do I get a death certificate after 21 days?",
+      "q_hi": "21 दिन के बाद मृत्यु प्रमाण पत्र कैसे बनेगा?",
+      "a_en": "From 30 days to 1 year, you need an affidavit, the District Registrar's written permission and a Rs 50 late fee. After 1 year, you need an order from the DM, SDM or an authorised Executive Magistrate.",
+      "a_hi": "30 दिन से 1 साल तक शपथ पत्र, जिला रजिस्ट्रार की लिखित अनुमति और ₹50 विलंब शुल्क चाहिए। 1 साल बाद जिला मजिस्ट्रेट, एसडीएम या अधिकृत कार्यपालक मजिस्ट्रेट का आदेश चाहिए।",
+      "basis": "Rajasthan RBD Amendment Rules 2025; YouTube titles on death certificate after 21 days"
+    },
+    {
+      "q_en": "The death happened in a hospital. What should the family do?",
+      "q_hi": "मृत्यु अस्पताल में हुई। परिवार क्या करे?",
+      "a_en": "Hospitals report deaths directly on Pehchan. e-Mitra online applications are only for deaths outside an institution, such as at home.",
+      "a_hi": "अस्पताल मृत्यु की सूचना सीधे पहचान पोर्टल पर देते हैं। ई-मित्र से ऑनलाइन आवेदन केवल गैर-संस्थागत मृत्यु, जैसे घर पर मृत्यु, के लिए है।",
+      "basis": "Pehchan e-Mitra application guidelines"
+    },
+    {
+      "q_en": "Which Aadhaar is needed for death registration?",
+      "q_hi": "मृत्यु पंजीकरण में किसका आधार चाहिए?",
+      "a_en": "The Aadhaar of the deceased, or of their mother, father, husband or wife, or of the applicant. The family's Jan Aadhaar number is also needed.",
+      "a_hi": "मृतक का, या उसके माता, पिता, पति या पत्नी का, या आवेदक का आधार। परिवार का जन आधार नंबर भी जरूरी है।",
+      "basis": "Pehchan e-Mitra application guidelines"
+    },
+    {
+      "q_en": "How can I download the death certificate?",
+      "q_hi": "मृत्यु प्रमाण पत्र कैसे डाउनलोड करें?",
+      "a_en": "After the Registrar signs it, download it from the Pehchan portal or app, from DigiLocker, or get it at an e-Mitra kiosk. It can also come on WhatsApp.",
+      "a_hi": "रजिस्ट्रार के हस्ताक्षर के बाद इसे पहचान पोर्टल या ऐप, डिजीलॉकर से डाउनलोड करें, या ई-मित्र कियोस्क से लें। यह WhatsApp पर भी आ सकता है।",
+      "basis": "Pehchan portal home page; YouTube titles on download"
+    },
+    {
+      "q_en": "Where do I apply if the death happened in another town?",
+      "q_hi": "मृत्यु दूसरे शहर में हुई हो तो आवेदन कहां करें?",
+      "a_en": "Apply to the Registrar of the area where the death took place, not where the family lives.",
+      "a_hi": "आवेदन उसी क्षेत्र के रजिस्ट्रार को करें जहां मृत्यु हुई, न कि जहां परिवार रहता है।",
+      "basis": "Pehchan e-Mitra application guidelines"
+    }
+  ],
+  "video": {
+    "youtube_id": "EDXWFyYwCTs",
+    "title": "Death Certificate Kaise Banaye Emitra se 2025 | मृत्यु प्रमाण पत्र कैसे बनवाएं 2025 पूरी जानकारी",
+    "channel": "Emitra Training Course",
+    "published": "about 2024-2025 (shown as '2 years ago')",
+    "views": "about 45,900",
+    "why": "Comments not readable (load by JavaScript; watch-page fetch timed out). Picked from YouTube search: Rajasthan e-Mitra training channel, Hindi, title says it covers the e-Mitra death certificate process, solid views. Id confirmed via oEmbed. Content not watched."
+  },
+  "videos_alt": [
+    {
+      "youtube_id": "Q0d4Ky8ZvtI",
+      "title": "Death Certificate Online Kaise Banaye 2026 | मृत्यु प्रमाण पत्र ऑनलाइन आवेदन",
+      "channel": "PRAVEEN KUMAWAT (Govt Teacher)",
+      "published": "2026-08 (approx., shown as '2 months ago')",
+      "views": "about 1,100",
+      "why": "Newer upload tagged e-Mitra; low views. Id confirmed via oEmbed."
+    }
+  ],
+  "facts": [
+    {
+      "fact": "Death info given within 21 days gets the certificate free; Form 2 for death; urban and rural Registrar offices",
+      "url": "https://pehchan.rajasthan.gov.in/pehchan2/Mainpage.aspx"
+    },
+    {
+      "fact": "Apply on portal or e-Mitra; app; DigiLocker; WhatsApp delivery; toll-free 18001806785",
+      "url": "https://pehchan.rajasthan.gov.in/pehchan2/Mainpage.aspx"
+    },
+    {
+      "fact": "Death documents: application print, ID of deceased and applicant, affidavit for 30 days-1 year, magistrate permission after 1 year; Aadhaar of deceased/parent/spouse/applicant and Jan Aadhaar; non-institutional events only; apply to Registrar of event area",
+      "url": "https://pehchan.rajasthan.gov.in/pehchan1/PublicInstructionFormEmitra.aspx?YTBlZjU5NGY=OGRmMzAzZjQ3Y2QzMTE5ODZhZGYwMzU="
+    },
+    {
+      "fact": "30 days-1 year: permission of District Registrar/BSO + Rs 50 late fee + self-attested document; after 1 year: order of DM/SDM/authorised Executive Magistrate",
+      "url": "https://pehchan.rajasthan.gov.in/pehchan1/Download/rules2025.pdf"
+    },
+    {
+      "fact": "Registration mandatory within 21 days; SMS alerts; MCCD (cause of death) form; same-day issuance listed as a benefit",
+      "url": "https://informatics.nic.in/uploads/pdfs/753a0759_17_20_eps_pehchan.pdf"
+    },
+    {
+      "fact": "MCCD codes captured at death registration to generate MCCD form for citizens",
+      "url": "https://informatics.nic.in/news/1506"
+    }
+  ],
+  "uncertain": [
+    "Exact late fee for 22-30 days not found in readable official text",
+    "e-Mitra service charge not confirmed",
+    "No official guaranteed delivery time found",
+    "Video content not watched; comments not readable"
+  ]
+}

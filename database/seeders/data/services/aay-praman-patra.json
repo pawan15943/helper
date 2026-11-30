@@ -1,0 +1,174 @@
+{
+ "slug": "aay-praman-patra",
+ "category": "certificates",
+ "name_en": "Income certificate",
+ "name_hi": "आय प्रमाण पत्र",
+ "aliases": "aay praman patra, aay praman, aay praman patra rajasthan, income certificate rajasthan, income certificate, family income certificate, aay ghoshna patra, income declaration form, 4 page income certificate, आय प्रमाण पत्र, आय प्रमाण, आय घोषणा पत्र, आय प्रमाणपत्र, आमदनी प्रमाण पत्र",
+ "summary_en": "An income certificate shows how much your family earns in a year. Scholarships, government schemes, admissions and some caste (OBC) applications ask for it. In Rajasthan, the Revenue Department offers 'Application for Income Certificate' through e-Mitra.",
+ "summary_hi": "आय प्रमाण पत्र बताता है कि आपके परिवार की सालाना कमाई कितनी है। छात्रवृत्ति, सरकारी योजनाओं, प्रवेश और कुछ जाति (OBC) आवेदनों में यह माँगा जाता है। राजस्थान में राजस्व विभाग की सेवा 'Application for Income Certificate' ई-मित्र पर मिलती है।",
+ "documents_en": "Jan Aadhaar number of your family\nAadhaar card\nAny proof of income you have, for example income tax return papers\nRecent passport size photo\nThe income form or declaration, if your kiosk or scheme asks for it\nThe full official document list was not published in the e-Mitra guidelines we checked, so confirm it at the kiosk",
+ "documents_hi": "परिवार का जन आधार नंबर\nआधार कार्ड\nआय का जो भी सबूत हो, जैसे आयकर रिटर्न के कागज़\nनई पासपोर्ट साइज फोटो\nआय का फॉर्म या घोषणा पत्र, अगर कियोस्क या योजना माँगे\nपूरी सरकारी दस्तावेज़ सूची ई-मित्र के दिशा-निर्देशों में नहीं मिली, इसलिए कियोस्क पर पक्का कर लें",
+ "fees_en": "At an e-Mitra kiosk: Rs 50 per application as e-Mitra service charge, plus any department fee. Printing a digitally signed certificate costs Rs 20 per print. If you apply yourself on SSO, the payment page shows the department fee to pay online. If a kiosk asks for more, complain on toll free 1800-180-6127.",
+ "fees_hi": "ई-मित्र कियोस्क पर: हर आवेदन के लिए ₹50 ई-मित्र सेवा शुल्क, साथ में विभाग का शुल्क (अगर हो)। डिजिटल हस्ताक्षर वाला प्रमाण पत्र प्रिंट करवाने के ₹20 प्रति प्रिंट। अगर आप खुद SSO से आवेदन करते हैं तो भुगतान पेज पर विभाग का शुल्क दिखेगा, वही ऑनलाइन भरें। कियोस्क वाला ज़्यादा पैसे माँगे तो टोल फ्री 1800-180-6127 पर शिकायत करें।",
+ "time_en": "The official papers we checked do not give a fixed number of days. Track your application with the transaction ID or ask at the kiosk.",
+ "time_hi": "जो सरकारी कागज़ हमने देखे, उनमें तय दिन नहीं लिखे हैं। ट्रांज़ैक्शन ID से आवेदन की स्थिति देखें या ई-मित्र पर पूछें।",
+ "official_url": "https://emitra.rajasthan.gov.in/",
+ "source_name": "e-Mitra / SSO Rajasthan, Revenue Department, Govt of Rajasthan",
+ "meta_desc_en": "Rajasthan income certificate (aay praman patra): uses, documents, Rs 50 e-Mitra fee, how to apply on SSO or at e-Mitra, and status check.",
+ "meta_desc_hi": "राजस्थान आय प्रमाण पत्र: किस काम आता है, दस्तावेज़, ई-मित्र शुल्क, SSO या ई-मित्र से आवेदन और स्टेटस देखने का तरीका।",
+ "sections": [
+  {
+   "type": "list",
+   "title_en": "Where it is used",
+   "title_hi": "यह कहाँ काम आता है",
+   "body_en": "Scholarships and fee help for students\nGovernment schemes that have an income limit\nCaste certificate forms ask for income proof if it is not online\nOBC forms ask for family income to check the creamy layer\nNote: the EWS certificate is a different service (Income and Asset certificate)",
+   "body_hi": "छात्रवृत्ति और पढ़ाई की फीस में मदद\nआय सीमा वाली सरकारी योजनाएँ\nजाति प्रमाण पत्र के फॉर्म में आय का सबूत (अगर ऑनलाइन न हो)\nOBC फॉर्म में क्रीमी लेयर जाँचने के लिए परिवार की आय\nध्यान दें: EWS प्रमाण पत्र अलग सेवा है (आय एवं संपत्ति प्रमाण पत्र)"
+  },
+  {
+   "type": "list",
+   "title_en": "Who can apply",
+   "title_hi": "कौन आवेदन कर सकता है",
+   "body_en": "Residents of Rajasthan who need proof of their family income\nYour family should have a Jan Aadhaar, because e-Mitra certificate services start with the Jan Aadhaar number\nStudents apply with their family's income details",
+   "body_hi": "राजस्थान के निवासी जिन्हें परिवार की आय का सबूत चाहिए\nपरिवार का जन आधार होना चाहिए, क्योंकि ई-मित्र की प्रमाण पत्र सेवाएँ जन आधार नंबर से शुरू होती हैं\nविद्यार्थी अपने परिवार की आय की जानकारी के साथ आवेदन करते हैं"
+  },
+  {
+   "type": "steps",
+   "group_en": "How to apply",
+   "group_hi": "आवेदन कैसे करें",
+   "title_en": "Online (SSO)",
+   "title_hi": "ऑनलाइन (SSO)",
+   "body_en": "Log in at sso.rajasthan.gov.in with your SSO ID\nOpen the E-MITRA app from the dashboard\nUnder Services, open Certificate services (Application)\nSearch 'Application for Income Certificate' and select it\nEnter your family's Jan Aadhaar number, select the member and verify with the OTP\nFill the form, upload documents and save\nPay the fee shown and download the receipt with the transaction ID",
+   "body_hi": "sso.rajasthan.gov.in पर अपनी SSO ID से लॉगिन करें\nडैशबोर्ड में E-MITRA ऐप खोलें\nसर्विसेज में प्रमाण पत्र सेवायें (Application) खोलें\n'Application for Income Certificate' खोजकर चुनें\nपरिवार का जन आधार नंबर डालें, सदस्य चुनें और OTP से सत्यापन करें\nफॉर्म भरें, दस्तावेज़ अपलोड करें और सेव करें\nदिखाया गया शुल्क भरें और ट्रांज़ैक्शन ID वाली रसीद डाउनलोड करें"
+  },
+  {
+   "type": "steps",
+   "group_en": "How to apply",
+   "group_hi": "आवेदन कैसे करें",
+   "title_en": "At an e-Mitra centre",
+   "title_hi": "ई-मित्र केंद्र पर",
+   "body_en": "Ask the kiosk which income form your purpose needs and fill it\nTake Jan Aadhaar, Aadhaar, photo and income proof to the nearest e-Mitra kiosk\nThe operator applies under 'Application for Income Certificate' and uploads your papers\nTell the operator the OTP that comes on your Jan Aadhaar mobile number\nPay Rs 50 e-Mitra charge plus any department fee and take the receipt",
+   "body_hi": "कियोस्क से पूछें कि आपके काम के लिए आय का कौन सा फॉर्म चाहिए और उसे भरें\nजन आधार, आधार, फोटो और आय का सबूत लेकर नज़दीकी ई-मित्र कियोस्क पर जाएँ\nऑपरेटर 'Application for Income Certificate' सेवा में आवेदन करके कागज़ अपलोड करेगा\nजन आधार वाले मोबाइल पर आया OTP ऑपरेटर को बताएँ\n₹50 ई-मित्र शुल्क और विभाग का शुल्क (अगर हो) देकर रसीद लें"
+  },
+  {
+   "type": "text",
+   "title_en": "Check your application status",
+   "title_hi": "आवेदन की स्थिति कैसे देखें",
+   "body_en": "Keep the receipt and the transaction ID (token number) you get after payment.\n\nOpen the e-Mitra 'Online verification / Transaction Status' page and enter the transaction ID. It shows the status, the life cycle (which level the file is at, with remarks) and lets you verify the certificate.\n\nIf you applied at a kiosk, the operator can check the status with your receipt.",
+   "body_hi": "भुगतान के बाद मिली रसीद और ट्रांज़ैक्शन ID (टोकन नंबर) संभाल कर रखें।\n\nई-मित्र के 'Online verification / Transaction Status' पेज पर ट्रांज़ैक्शन ID डालें। इसमें आवेदन की स्थिति, लाइफ साइकिल (फाइल किस स्तर पर है और क्या टिप्पणी है) दिखती है और प्रमाण पत्र की जाँच भी हो सकती है।\n\nकियोस्क से आवेदन किया है तो रसीद दिखाकर ऑपरेटर से स्थिति पूछ सकते हैं।"
+  },
+  {
+   "type": "note",
+   "title_en": "Keep income in Jan Aadhaar correct",
+   "title_hi": "जन आधार में आय सही रखें",
+   "body_en": "When a family enrols in Jan Aadhaar, it gives a self-declaration of income. Keep this income up to date, because many state services read your family details from Jan Aadhaar.",
+   "body_hi": "जन आधार में नामांकन के समय परिवार आय की स्व-घोषणा देता है। यह आय अपडेट रखें, क्योंकि राज्य की कई सेवाएँ परिवार की जानकारी जन आधार से लेती हैं।"
+  },
+  {
+   "type": "links",
+   "title_en": "Official links",
+   "title_hi": "आधिकारिक लिंक",
+   "body_en": "SSO Rajasthan login | https://sso.rajasthan.gov.in/signin\ne-Mitra portal | https://emitra.rajasthan.gov.in/\nApplication forms and guidelines | https://emitra.rajasthan.gov.in/emitra/report/guideline\nStatus / transaction check | https://emitra.rajasthan.gov.in/emitra/online-verification\ne-Mitra service charges | https://emitra.rajasthan.gov.in/emitra/rate\nJan Aadhaar portal | https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/en/home.html",
+   "body_hi": "SSO राजस्थान लॉगिन | https://sso.rajasthan.gov.in/signin\nई-मित्र पोर्टल | https://emitra.rajasthan.gov.in/\nआवेदन फॉर्म और दिशा-निर्देश | https://emitra.rajasthan.gov.in/emitra/report/guideline\nस्टेटस / ट्रांज़ैक्शन जाँच | https://emitra.rajasthan.gov.in/emitra/online-verification\nई-मित्र सेवा शुल्क | https://emitra.rajasthan.gov.in/emitra/rate\nजन आधार पोर्टल | https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/en/home.html"
+  }
+ ],
+ "faqs": [
+  {
+   "q_en": "Is the income certificate the same as the EWS certificate?",
+   "q_hi": "क्या आय प्रमाण पत्र और EWS प्रमाण पत्र एक ही हैं?",
+   "a_en": "No. EWS is a separate e-Mitra service called 'Income and Asset certificate for Economically Weaker Sections', with separate forms for state and central use.",
+   "a_hi": "नहीं। EWS ई-मित्र पर अलग सेवा है, 'आर्थिक रूप से कमज़ोर वर्ग के लिए आय एवं संपत्ति प्रमाण पत्र', और राज्य व केंद्र के लिए अलग फॉर्म हैं।",
+   "basis": "People also ask + official e-Mitra service list"
+  },
+  {
+   "q_en": "How many days does it take?",
+   "q_hi": "कितने दिन में बनता है?",
+   "a_en": "The official papers we checked do not give a fixed number of days. Track it with your transaction ID on the e-Mitra status page.",
+   "a_hi": "जो सरकारी कागज़ हमने देखे, उनमें तय दिन नहीं लिखे हैं। ई-मित्र के स्टेटस पेज पर ट्रांज़ैक्शन ID से देखें।",
+   "basis": "YouTube comments (z28sKRGzw6U: 'kitne din me ban jata hai')"
+  },
+  {
+   "q_en": "How long is it valid?",
+   "q_hi": "यह कितने समय तक मान्य रहता है?",
+   "a_en": "The official sources we checked do not state a validity period. Check the rules of the scholarship or scheme you are applying for.",
+   "a_hi": "जो सरकारी स्रोत हमने देखे, उनमें वैधता अवधि नहीं लिखी है। जिस छात्रवृत्ति या योजना में आवेदन कर रहे हैं, उसके नियम देखें।",
+   "basis": "YouTube comments (z28sKRGzw6U: 'iski validity kitni hai')"
+  },
+  {
+   "q_en": "Do I need a Tehsildar's signature or a notary?",
+   "q_hi": "क्या तहसीलदार के हस्ताक्षर या नोटरी ज़रूरी है?",
+   "a_en": "We could not find an official rule on this for the income certificate. Different schemes ask for different formats, so follow the scheme notice or ask your e-Mitra kiosk.",
+   "a_hi": "आय प्रमाण पत्र के लिए इस पर कोई सरकारी नियम हमें नहीं मिला। अलग-अलग योजनाएँ अलग प्रारूप माँगती हैं, इसलिए योजना की सूचना देखें या ई-मित्र से पूछें।",
+   "basis": "YouTube comments (z28sKRGzw6U, a70HbGZ1ml8: Tehsildar signature, notary, Sarpanch/Parshad signature)"
+  },
+  {
+   "q_en": "I am a student with no income. Whose income do I show?",
+   "q_hi": "मैं विद्यार्थी हूँ, मेरी कोई आय नहीं। किसकी आय दिखाऊँ?",
+   "a_en": "Show your family's income, as asked in the form. For OBC caste forms, family income means the yearly income of parents and minor children.",
+   "a_hi": "फॉर्म में जैसा पूछा गया है, परिवार की आय दिखाएँ। OBC जाति फॉर्म में परिवार की आय का मतलब माता-पिता और नाबालिग बच्चों की सालाना आय है।",
+   "basis": "YouTube comments (z28sKRGzw6U: 'me student hu meri aay kaise banau') + official OBC form"
+  },
+  {
+   "q_en": "The kiosk is charging too much. What can I do?",
+   "q_hi": "कियोस्क वाला ज़्यादा पैसे ले रहा है, क्या करें?",
+   "a_en": "The e-Mitra charge for an application is Rs 50, plus any department fee. Complain on the e-Mitra toll free number 1800-180-6127.",
+   "a_hi": "आवेदन का ई-मित्र शुल्क ₹50 है, साथ में विभाग का शुल्क (अगर हो)। ई-मित्र टोल फ्री नंबर 1800-180-6127 पर शिकायत करें।",
+   "basis": "Official e-Mitra rate page"
+  }
+ ],
+ "video": {
+  "youtube_id": "z28sKRGzw6U",
+  "title": "आय प्रमाण पत्र फॉर्म कैसे भरें | Income Certificate Rajasthan 4 Page Form",
+  "channel": "Kotputli Inspired",
+  "published": "2026-01",
+  "views": "about 42,300 views, 70 comments (Oct 2026); like count hidden",
+  "why": "Comments were readable through YouTube's comment feed: mostly practical questions (Tehsildar signature, validity, how many days, where to upload), few complaints. Picked as a recent (Jan 2026) Rajasthan-specific Hindi video on filling the income form that most kiosks use; it is about filling the form, not a full SSO walkthrough. No good official-flow SSO video for this service was found."
+ },
+ "videos_alt": [
+  {
+   "youtube_id": "a70HbGZ1ml8",
+   "title": "राजस्थान आय प्रमाण पत्र 4 पेज 2025||income certificate rajasthan 4 page fill up Kaise kare?",
+   "channel": "HINDI MOTIV",
+   "published": "2024-11",
+   "views": "about 90,800 views, 1,248 likes, 96 comments",
+   "why": "Most liked Rajasthan income form video; comments praise the detail, one notes the 'identity' part was skipped. Older (Nov 2024)."
+  }
+ ],
+ "facts": [
+  {
+   "fact": "e-Mitra service list includes 'Application for Income Certificate' under Revenue Department (G2C)",
+   "url": "https://emitraapp.rajasthan.gov.in/webServicesRepository/getServiceRevenueDetails"
+  },
+  {
+   "fact": "EWS is a separate Revenue Department service: Income and Asset certificate for EWS (State and Center forms)",
+   "url": "https://emitra.rajasthan.gov.in/emitra/report/guideline"
+  },
+  {
+   "fact": "e-Mitra rate page: Rs 50 per application for all kinds of government services; Rs 20 per print for pre-printed certificates; departmental charges additional; complaints 1800-180-6127",
+   "url": "https://emitra.rajasthan.gov.in/emitra/rate"
+  },
+  {
+   "fact": "Jan Aadhaar enrolment mandatory documents include self-declaration of income",
+   "url": "https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/hi/_-_-_-.html"
+  },
+  {
+   "fact": "SC/ST and OBC caste forms ask for income certificate / income tax return papers if not available online",
+   "url": "https://emitraapp.rajasthan.gov.in//emitrashared/USER_MGMT_DOCS/GUIDELINE_AND_EFORM/2022/10/13/GAndE_1665675056372.pdf"
+  },
+  {
+   "fact": "OBC form counts yearly income of family (parents and minor children) from all sources, excluding salary and agricultural land income",
+   "url": "https://emitraapp.rajasthan.gov.in//emitrashared_2026/USER_MGMT_DOCS/GUIDELINE_AND_EFORM/2026/6/3/GAndE_1780464107335.pdf"
+  },
+  {
+   "fact": "e-Mitra 'Online verification / Transaction Status' shows status and life cycle by transaction ID",
+   "url": "https://emitra.rajasthan.gov.in/emitra/online-verification"
+  }
+ ],
+ "uncertain": [
+  "No official document list, form or step guide for 'Application for Income Certificate' was found on the e-Mitra guidelines page; online steps follow the general e-Mitra certificate flow and should be confirmed.",
+  "Income certificate is not named in e-Mitra Circular 35 Annexure B; the Rs 50 figure comes from the e-Mitra rate page ('all kind of government services').",
+  "Department fee, time limit and validity period not found in official sources.",
+  "Many videos show a '4 page' income form (affidavit/attested) used for scholarships and Jan Aadhaar income update; we found no official page describing this form or who must attest it.",
+  "Issuing authority (Tehsildar or other) not confirmed officially.",
+  "Digitally signed download of income certificate not confirmed; the e-Mitra download page lists only Bonafide/Caste certificates."
+ ]
+}

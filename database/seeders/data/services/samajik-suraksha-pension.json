@@ -1,0 +1,228 @@
+{
+  "slug": "samajik-suraksha-pension",
+  "category": "pension-schemes",
+  "name_en": "Social security pension (old age, widow/single woman, disability)",
+  "name_hi": "सामाजिक सुरक्षा पेंशन (वृद्धावस्था, विधवा/एकल नारी, विशेष योग्यजन)",
+  "aliases": "samajik suraksha pension, social security pension, rajssp, ssp rajasthan, vridha pension, vriddhavastha pension, old age pension, budhapa pension, vridhjan samman pension, widow pension, vidhwa pension, ekal nari pension, single woman pension, viklang pension, divyang pension, vishesh yogyajan pension, disability pension, kisan pension, वृद्धावस्था पेंशन, बुढ़ापा पेंशन, वृद्धजन सम्मान पेंशन, विधवा पेंशन, एकल नारी पेंशन, विकलांग पेंशन, विशेष योग्यजन पेंशन, सामाजिक सुरक्षा पेंशन",
+  "summary_en": "Rajasthan pays a monthly pension to elderly people, widows and other single women, and persons with disabilities who have low income. The money goes straight to the bank account linked with Jan Aadhaar. You apply online at an e-Mitra or with the Rajasthan Social Pension mobile app, using Aadhaar fingerprint or face check.",
+  "summary_hi": "राजस्थान सरकार कम आय वाले बुज़ुर्गों, विधवा व अन्य एकल महिलाओं और विशेष योग्यजनों को हर महीने पेंशन देती है। पैसा सीधे जन आधार से जुड़े बैंक खाते में आता है। आवेदन ई-मित्र पर या Rajasthan Social Pension मोबाइल ऐप से, आधार अंगूठा या चेहरा सत्यापन से ऑनलाइन होता है।",
+  "documents_en": "Jan Aadhaar card (your details are taken from Jan Aadhaar data)\nAadhaar number for fingerprint or face check\nBank account updated in Jan Aadhaar\nFor disability pension: disability category and percentage must show in Jan Aadhaar (link your online/UDID disability certificate)\nThe online process is paperless; you do not need to give separate papers to the officer",
+  "documents_hi": "जन आधार कार्ड (आपकी जानकारी जन आधार डाटा से ली जाती है)\nअंगूठा या चेहरा सत्यापन के लिए आधार नंबर\nजन आधार में अपडेट बैंक खाता\nविशेष योग्यजन पेंशन के लिए: जन आधार में दिव्यांगता की श्रेणी व प्रतिशत दर्ज हो (ऑनलाइन/UDID दिव्यांगता प्रमाण पत्र जन आधार से लिंक कराएं)\nऑनलाइन प्रक्रिया पेपरलेस है; अधिकारी को अलग से कागज़ देने की ज़रूरत नहीं",
+  "fees_en": "The official portal does not list any government fee for applying. The face-check yearly verification through the mobile app is free. An e-Mitra kiosk may take a service charge; check the current charge at the kiosk or on the e-Mitra portal.",
+  "fees_hi": "आधिकारिक पोर्टल पर आवेदन का कोई सरकारी शुल्क नहीं बताया गया है। मोबाइल ऐप से चेहरा सत्यापन द्वारा वार्षिक सत्यापन निःशुल्क है। ई-मित्र कियोस्क सेवा शुल्क ले सकता है; मौजूदा शुल्क कियोस्क या ई-मित्र पोर्टल पर जांचें।",
+  "time_en": "Up to 30 days for verification and 15 days for sanction; if no action, it is approved on its own after 45 days.",
+  "time_hi": "सत्यापन के लिए 30 दिन और स्वीकृति के लिए 15 दिन तक; कोई कार्यवाही न हो तो 45 दिन बाद आवेदन अपने आप स्वीकृत हो जाता है।",
+  "official_url": "https://ssp.rajasthan.gov.in/",
+  "source_name": "Social Security Pension portal (RajSSP), Social Justice & Empowerment Department, Govt of Rajasthan",
+  "meta_desc_en": "Rajasthan social security pension for old age, widow/single women and disability: eligibility, amount, how to apply at e-Mitra or app, status check.",
+  "meta_desc_hi": "राजस्थान सामाजिक सुरक्षा पेंशन: वृद्धावस्था, एकल नारी, विशेष योग्यजन – पात्रता, राशि, ई-मित्र या ऐप से आवेदन और स्थिति जांच।",
+  "sections": [
+    {
+      "type": "list",
+      "title_en": "Monthly pension amount (as shown on the SSP portal)",
+      "title_hi": "मासिक पेंशन राशि (SSP पोर्टल के अनुसार)",
+      "body_en": "Old age pension (Vridhjan Samman): ₹1,350 a month\nSingle woman pension (Ekal Nari Samman), age 18 to below 75: ₹1,350 a month\nSingle woman pension, age 75 or more: ₹1,500 a month\nDisability pension (Vishesh Yogyajan Samman): ₹1,350 a month\nDisability pension for people cured of leprosy: ₹2,500 a month; for silicosis patients: ₹1,500 a month\nSmall and marginal farmer old age pension: ₹1,350 a month\nMoney is paid into the bank account linked with Jan Aadhaar",
+      "body_hi": "वृद्धजन सम्मान पेंशन: ₹1,350 प्रति माह\nएकल नारी सम्मान पेंशन, 18 से 75 वर्ष से कम आयु: ₹1,350 प्रति माह\nएकल नारी सम्मान पेंशन, 75 वर्ष या अधिक आयु: ₹1,500 प्रति माह\nविशेष योग्यजन सम्मान पेंशन: ₹1,350 प्रति माह\nकुष्ठ रोग मुक्त लाभार्थी: ₹2,500 प्रति माह; सिलिकोसिस पीड़ित: ₹1,500 प्रति माह\nलघु एवं सीमांत कृषक वृद्धजन पेंशन: ₹1,350 प्रति माह\nराशि जन आधार से जुड़े बैंक खाते में आती है"
+    },
+    {
+      "type": "list",
+      "title_en": "Who can apply",
+      "title_hi": "कौन आवेदन कर सकता है",
+      "body_en": "Old age: women aged 55 or more and men aged 58 or more, with yearly income up to ₹48,000\nSingle woman: widow, divorced or abandoned woman aged 18 or more, with yearly income up to ₹48,000\nDisability: a person of any age with 40% or more disability, a person of short stature (below 3 feet 6 inches), or a transgender person, with yearly income up to ₹60,000\nSmall or marginal farmer: women 55+ and men 58+ who are small or marginal farmers as defined by the state\nYour family must have a Jan Aadhaar card with correct age, gender and bank details",
+      "body_hi": "वृद्धावस्था: 55 वर्ष या अधिक आयु की महिला और 58 वर्ष या अधिक आयु के पुरुष, वार्षिक आय ₹48,000 तक\nएकल नारी: 18 वर्ष या अधिक आयु की विधवा, तलाकशुदा या परित्यक्ता महिला, वार्षिक आय ₹48,000 तक\nविशेष योग्यजन: किसी भी आयु का व्यक्ति जिसकी निःशक्तता 40% या अधिक हो, बौना व्यक्ति (3 फीट 6 इंच से कम), या किन्नर/ट्रांसजेंडर व्यक्ति, वार्षिक आय ₹60,000 तक\nलघु या सीमांत कृषक: 55+ महिला और 58+ पुरुष जो राज्य की परिभाषा के अनुसार लघु/सीमांत कृषक हों\nपरिवार का जन आधार कार्ड होना चाहिए, जिसमें आयु, लिंग और बैंक विवरण सही हों"
+    },
+    {
+      "type": "steps",
+      "group_en": "How to apply",
+      "group_hi": "आवेदन कैसे करें",
+      "title_en": "At an e-Mitra centre",
+      "title_hi": "ई-मित्र केंद्र पर",
+      "body_en": "Go to any e-Mitra kiosk with your Jan Aadhaar card and Aadhaar number\nThe operator opens the pension application and picks your name from Jan Aadhaar data\nThe operator chooses the right pension type (old age, single woman or disability)\nGive your fingerprint for Aadhaar check; if the thumb does not work, the operator can use face check through the FaceRD app\nCheck your bank details and other details carefully before submitting\nTake the receipt and note the application number",
+      "body_hi": "जन आधार कार्ड और आधार नंबर लेकर किसी भी ई-मित्र कियोस्क पर जाएं\nऑपरेटर पेंशन आवेदन खोलकर जन आधार डाटा से आपका नाम चुनेगा\nऑपरेटर सही पेंशन योजना चुनेगा (वृद्धावस्था, एकल नारी या विशेष योग्यजन)\nआधार सत्यापन के लिए अंगूठा लगाएं; अंगूठा न लगे तो FaceRD ऐप से चेहरा सत्यापन हो सकता है\nजमा करने से पहले बैंक विवरण व अन्य जानकारी ध्यान से जांचें\nरसीद लें और आवेदन संख्या नोट करें"
+    },
+    {
+      "type": "steps",
+      "group_en": "How to apply",
+      "group_hi": "आवेदन कैसे करें",
+      "title_en": "Mobile app (Rajasthan Social Pension)",
+      "title_hi": "मोबाइल ऐप (Rajasthan Social Pension)",
+      "body_en": "Install the RajSSP 'Rajasthan Social Pension' app and the 'Aadhaar FaceRD' app from the Google Play Store\nOpen the app and enter the applicant's Jan Aadhaar details\nSelect the applicant from the family list and choose the pension type\nComplete face check of the applicant through Aadhaar FaceRD\nCheck all details and submit\nNote the application number to check status later",
+      "body_hi": "गूगल प्ले स्टोर से RajSSP का 'Rajasthan Social Pension' ऐप और 'Aadhaar FaceRD' ऐप इंस्टॉल करें\nऐप खोलकर आवेदक का जन आधार विवरण डालें\nपरिवार की सूची से आवेदक चुनें और पेंशन योजना चुनें\nAadhaar FaceRD से आवेदक का चेहरा सत्यापन करें\nसारी जानकारी जांचकर आवेदन जमा करें\nस्थिति देखने के लिए आवेदन संख्या नोट करें"
+    },
+    {
+      "type": "note",
+      "title_en": "If fingerprint and face check both fail (disability pension)",
+      "title_hi": "अगर अंगूठा और चेहरा दोनों सत्यापन न हों (विशेष योग्यजन पेंशन)",
+      "body_en": "A person with disability who cannot apply by fingerprint or face check can apply through the pension sanctioning officer (SDO/BDO). An OTP is sent to the mobile number linked with the applicant's Aadhaar. For this, disability category and percentage must already be in Jan Aadhaar.",
+      "body_hi": "जो विशेष योग्यजन अंगूठा या चेहरा सत्यापन से आवेदन नहीं कर पा रहे, वे पेंशन स्वीकृतिकर्ता अधिकारी (एसडीओ/बीडीओ) के माध्यम से आवेदन कर सकते हैं। इसमें आधार से जुड़े मोबाइल पर ओटीपी आता है। इसके लिए जन आधार में दिव्यांगता की श्रेणी व प्रतिशत पहले से दर्ज होना ज़रूरी है।"
+    },
+    {
+      "type": "text",
+      "title_en": "Check your application and payment status",
+      "title_hi": "आवेदन और भुगतान की स्थिति कैसे देखें",
+      "body_en": "Open the SSP portal (ssp.rajasthan.gov.in) and go to the Reports menu. Use 'Pensioner Online Status' to see your application, and 'Pensioner Payment Register' to see payments of the last 12 months. You need your application number or PPO number.\n\nThe same information is also shown on the Jan Soochna portal (jansoochna.rajasthan.gov.in).\n\nEvery pensioner must do a yearly verification. It starts on 1 November each year for the next calendar year. You can do it with fingerprint at an e-Mitra, e-Mitra Plus or CSC, or free of cost with face check in the Rajasthan Social Pension app. If payment stops because verification was missed, it is paid with arrears after you complete verification.",
+      "body_hi": "SSP पोर्टल (ssp.rajasthan.gov.in) खोलें और Reports मेन्यू में जाएं। 'Pensioner Online Status' से आवेदन की स्थिति और 'Pensioner Payment Register' से पिछले 12 महीनों के भुगतान देखें। इसके लिए आवेदन संख्या या पीपीओ नंबर चाहिए।\n\nयही जानकारी जन सूचना पोर्टल (jansoochna.rajasthan.gov.in) पर भी मिलती है।\n\nहर पेंशनर को हर साल वार्षिक सत्यापन कराना ज़रूरी है। यह हर साल 1 नवंबर से अगले कैलेंडर वर्ष के लिए शुरू होता है। सत्यापन ई-मित्र, ई-मित्र प्लस या सीएससी पर अंगूठे से, या Rajasthan Social Pension ऐप में चेहरा सत्यापन से निःशुल्क हो सकता है। सत्यापन न होने से भुगतान रुका हो, तो सत्यापन के बाद एरियर सहित भुगतान मिलता है।"
+    },
+    {
+      "type": "list",
+      "title_en": "Help and contact",
+      "title_hi": "सहायता और संपर्क",
+      "body_en": "SSP help desk phone: 0141-5111007, 0141-5111010, 0141-2740637\nEmail: ssp-rj@nic.in\nFor field problems contact your SDO office (urban) or BDO office / Panchayat Samiti (rural)",
+      "body_hi": "SSP हेल्प डेस्क फोन: 0141-5111007, 0141-5111010, 0141-2740637\nईमेल: ssp-rj@nic.in\nस्थानीय समस्या के लिए शहरी क्षेत्र में एसडीओ कार्यालय और ग्रामीण क्षेत्र में बीडीओ कार्यालय / पंचायत समिति से संपर्क करें"
+    },
+    {
+      "type": "links",
+      "title_en": "Official links",
+      "title_hi": "आधिकारिक लिंक",
+      "body_en": "Social Security Pension portal (RajSSP) | https://ssp.rajasthan.gov.in/\nPension FAQ (PDF) | https://ssp.rajasthan.gov.in/LoginContent/DownloadAppForm.aspx?File=990\nJan Soochna portal | https://jansoochna.rajasthan.gov.in/\ne-Mitra portal | https://emitra.rajasthan.gov.in/\nSSO Rajasthan | https://sso.rajasthan.gov.in/signin\nSocial Justice & Empowerment Department | https://sje.rajasthan.gov.in/",
+      "body_hi": "सामाजिक सुरक्षा पेंशन पोर्टल (RajSSP) | https://ssp.rajasthan.gov.in/\nपेंशन FAQ (PDF) | https://ssp.rajasthan.gov.in/LoginContent/DownloadAppForm.aspx?File=990\nजन सूचना पोर्टल | https://jansoochna.rajasthan.gov.in/\nई-मित्र पोर्टल | https://emitra.rajasthan.gov.in/\nएसएसओ राजस्थान | https://sso.rajasthan.gov.in/signin\nसामाजिक न्याय एवं अधिकारिता विभाग | https://sje.rajasthan.gov.in/"
+    }
+  ],
+  "faqs": [
+    {
+      "q_en": "Do I need to upload documents or submit a paper form after applying online?",
+      "q_hi": "ऑनलाइन आवेदन के बाद क्या दस्तावेज़ अपलोड करने या कागज़ी फॉर्म जमा करने होंगे?",
+      "a_en": "No. The online pension application is paperless and uses your Jan Aadhaar data. Officers do not need separate papers or your personal visit for a normal application.",
+      "a_hi": "नहीं। ऑनलाइन पेंशन आवेदन पेपरलेस है और जन आधार डाटा से होता है। सामान्य आवेदन में अधिकारी को अलग से कागज़ या आपकी उपस्थिति की ज़रूरत नहीं होती।",
+      "basis": "YouTube comments (RABp_KR6OUg, yFHohIcBRMY) + SSP SOP"
+    },
+    {
+      "q_en": "What is the minimum age for old age pension?",
+      "q_hi": "वृद्धावस्था पेंशन के लिए कम से कम कितनी उम्र चाहिए?",
+      "a_en": "Women can apply at 55 years and men at 58 years. Yearly income should not be more than ₹48,000.",
+      "a_hi": "महिला 55 वर्ष और पुरुष 58 वर्ष की आयु पर आवेदन कर सकते हैं। वार्षिक आय ₹48,000 से अधिक नहीं होनी चाहिए।",
+      "basis": "YouTube comments (RABp_KR6OUg) + SSP eligibility page"
+    },
+    {
+      "q_en": "My age, name or gender is different in Aadhaar, Jan Aadhaar and the pension portal. What should I do?",
+      "q_hi": "आधार, जन आधार और पेंशन पोर्टल पर मेरी उम्र, नाम या लिंग अलग है। क्या करें?",
+      "a_en": "Get e-KYC of Jan Aadhaar done so that Aadhaar details are copied into Jan Aadhaar. After that, when the yearly verification is done, the pension portal is updated too.",
+      "a_hi": "जन आधार की ई-केवाईसी कराएं, ताकि आधार की जानकारी जन आधार में अपडेट हो जाए। इसके बाद वार्षिक सत्यापन होने पर पेंशन पोर्टल पर भी जानकारी अपडेट हो जाती है।",
+      "basis": "official SSP FAQ"
+    },
+    {
+      "q_en": "My pension was stopped. Can it be started again, or do I apply fresh?",
+      "q_hi": "मेरी पेंशन बंद हो गई है। क्या वह फिर चालू हो सकती है या नया आवेदन करना होगा?",
+      "a_en": "Once a pension is cancelled, a fresh application is not allowed. If you are still eligible, the sanctioning officer (SDO/BDO) can reopen it, up to 36 months from the date of cancellation, and arrears are paid.",
+      "a_hi": "एक बार पेंशन निरस्त होने पर नया आवेदन नहीं होता। अगर आप अब भी पात्र हैं, तो स्वीकृतिकर्ता अधिकारी (एसडीओ/बीडीओ) निरस्त होने की तारीख से 36 महीने तक इसे फिर चालू कर सकते हैं और एरियर भी मिलता है।",
+      "basis": "YouTube comments (RABp_KR6OUg) + official SSP FAQ and SOP"
+    },
+    {
+      "q_en": "My pension was approved, but money is not coming. What should I check?",
+      "q_hi": "पेंशन स्वीकृत हो गई पर पैसा नहीं आ रहा। क्या जांचें?",
+      "a_en": "First check that the correct bank account is in Jan Aadhaar, because the portal takes bank details from Jan Aadhaar. Also make sure the yearly verification is done. If it still does not come, contact your SDO/BDO office, as each case is checked separately.",
+      "a_hi": "पहले देखें कि जन आधार में सही बैंक खाता दर्ज है, क्योंकि पोर्टल बैंक विवरण जन आधार से लेता है। यह भी देखें कि वार्षिक सत्यापन हो चुका है। फिर भी पैसा न आए, तो एसडीओ/बीडीओ कार्यालय से संपर्क करें, क्योंकि हर मामले की अलग जांच होती है।",
+      "basis": "YouTube comments (RABp_KR6OUg) + official SSP FAQ"
+    },
+    {
+      "q_en": "Fingerprint is not working at e-Mitra. How can the form be filled?",
+      "q_hi": "ई-मित्र पर अंगूठा नहीं लग रहा। फॉर्म कैसे भरें?",
+      "a_en": "The form can be filled using face check through the face scan (FaceRD) app. For yearly verification, if both fail, the sanctioning officer can verify you with an OTP.",
+      "a_hi": "फेस स्कैन (FaceRD) ऐप से चेहरा सत्यापन करके फॉर्म भरा जा सकता है। वार्षिक सत्यापन में दोनों तरीके न चलें तो स्वीकृतिकर्ता अधिकारी ओटीपी से सत्यापन कर सकते हैं।",
+      "basis": "YouTube comments (yFHohIcBRMY) + official SSP FAQ"
+    },
+    {
+      "q_en": "How much pension do people aged 75 or more get?",
+      "q_hi": "75 वर्ष या उससे अधिक आयु वालों को कितनी पेंशन मिलती है?",
+      "a_en": "The SSP portal shows ₹1,500 a month for single women aged 75 or more, and ₹1,350 a month for old age pension. Amounts change with government orders, so check the SSP portal for the latest figure.",
+      "a_hi": "SSP पोर्टल पर 75 वर्ष या अधिक आयु की एकल नारी के लिए ₹1,500 प्रति माह और वृद्धजन पेंशन के लिए ₹1,350 प्रति माह दिखाया गया है। राशि सरकारी आदेश से बदलती रहती है, इसलिए नई राशि SSP पोर्टल पर देखें।",
+      "basis": "YouTube comments (RABp_KR6OUg) + SSP eligibility page"
+    }
+  ],
+  "video": {
+    "youtube_id": "RABp_KR6OUg",
+    "title": "Mobile Se Pension Aavedan Kaise Karen | Rajssp Mobile App Se Pension Form Kaise Bhare",
+    "channel": "E-Mitra Help Video",
+    "published": "2024-11",
+    "views": "88,555 views, 2,757 likes, ~60 comments (22 Oct 2026)",
+    "why": "Comments were readable via YouTube's comment API: mostly practical questions (documents, age, restarting stopped pension), no complaints that steps are wrong; one user says they applied via the app and got approval. Picked because it shows the current official RajSSP mobile-app route (listed in the SSP SOP), uploaded Nov 2024, highest likes among pension how-to videos, channel has 436K subscribers. Not checked frame by frame."
+  },
+  "videos_alt": [
+    {
+      "youtube_id": "yFHohIcBRMY",
+      "title": "Rajasthan Pension Form Kaise Bhare 2025 - सामाजिक सुरक्षा पेंशन योजना ऑनलाइन आवेदन कैसे करें ईमित्र",
+      "channel": "Emitra Training Course",
+      "published": "2023-07",
+      "views": "195,771 views, 2,396 likes, 126 comments",
+      "why": "e-Mitra kiosk route; most viewed; comments praise clear explanation and mention OTP/face option when biometrics fail. Older (July 2023) and one comment says the thumbnail shows old age but the demo is single-woman pension."
+    }
+  ],
+  "facts": [
+    {
+      "fact": "SSP portal lists four state pensions: Vraddhajan (old age), Vishesh Yogyajan (disability), Akel Narri (widow/single woman) and Krishak Vraddhajan (farmer); help desk 0141-5111007, 5111010, 2740637, email ssp-rj@nic.in",
+      "url": "https://ssp.rajasthan.gov.in/"
+    },
+    {
+      "fact": "Eligibility: old age – women 55+, men 58+; Ekal Nari – widow/divorced/abandoned woman 18+; disability – any age with 40%+ disability, dwarf below 3 ft 6 in, or transgender; small/marginal farmer – women 55+, men 58+",
+      "url": "https://ssp.rajasthan.gov.in/HtmlPages/Schemes/DisablityDetail.aspx"
+    },
+    {
+      "fact": "Annual income limit: ₹48,000 for old age and Ekal Nari; ₹60,000 for disability pension",
+      "url": "https://ssp.rajasthan.gov.in/HtmlPages/Schemes/DisablityDetail.aspx"
+    },
+    {
+      "fact": "Monthly benefit: old age ₹1350; Ekal Nari ₹1350 (18 to <75), ₹1500 (75+); disability ₹1350, leprosy-cured ₹2500, silicosis ₹1500; farmer ₹1350",
+      "url": "https://ssp.rajasthan.gov.in/HtmlPages/Schemes/DisablityDetail.aspx"
+    },
+    {
+      "fact": "National schemes (IGNOAPS/IGNWPS/IGNDPS) for BPL: 60+ old age, widows 40+, 18+ with 80% disability; same monthly amounts shown",
+      "url": "https://ssp.rajasthan.gov.in/HtmlPages/Schemes/DisablityDetail.aspx"
+    },
+    {
+      "fact": "Eligible pensioners are identified by Patwari and Tehsildar; SDO (urban) and BDO (rural) are sanctioning authorities; PPO prepared by Treasury Officer",
+      "url": "https://ssp.rajasthan.gov.in/HtmlPages/Schemes/FlowDiagram.aspx"
+    },
+    {
+      "fact": "Application is made using Jan Aadhaar data after Aadhaar biometric check, at any e-Mitra or through the 'Rajasthan Social Pension' mobile app",
+      "url": "https://ssp.rajasthan.gov.in/LoginContent/DownloadAppForm.aspx?File=970"
+    },
+    {
+      "fact": "Disabled applicants who fail biometrics can apply via the sanctioning officer with OTP on Aadhaar-linked mobile; disability category and percentage must be in Jan Aadhaar",
+      "url": "https://ssp.rajasthan.gov.in/LoginContent/DownloadAppForm.aspx?File=970"
+    },
+    {
+      "fact": "If no Jan Aadhaar change in last 6 months, application is auto-approved immediately; process is paperless, no separate documents or personal presence needed",
+      "url": "https://ssp.rajasthan.gov.in/LoginContent/DownloadAppForm.aspx?File=970"
+    },
+    {
+      "fact": "Verification officer has up to 30 days, then sanctioning officer 15 days; otherwise auto-approved after total 45 days",
+      "url": "https://ssp.rajasthan.gov.in/LoginContent/DownloadAppForm.aspx?File=970"
+    },
+    {
+      "fact": "Yearly verification is mandatory, starts 1 November each year for next calendar year; via fingerprint at e-Mitra/CSC/e-Mitra Plus or free face recognition in 'Rajasthan Social Pension' and 'Aadhar FaceRD' apps; stopped payments are paid with arrears after verification",
+      "url": "https://ssp.rajasthan.gov.in/LoginContent/DownloadAppForm.aspx?File=970"
+    },
+    {
+      "fact": "After cancellation, a fresh pension application cannot be made; sanctioning officer must reopen it and arrears are paid",
+      "url": "https://ssp.rajasthan.gov.in/LoginContent/DownloadAppForm.aspx?File=970"
+    },
+    {
+      "fact": "Mismatch in DOB/gender/name is fixed by Jan Aadhaar e-KYC followed by yearly verification; bank account must be corrected in Jan Aadhaar",
+      "url": "https://ssp.rajasthan.gov.in/LoginContent/DownloadAppForm.aspx?File=990"
+    },
+    {
+      "fact": "If biometric fails during e-Mitra application, use face scan app; cancelled pension can be restarted up to 36 months from cancellation",
+      "url": "https://ssp.rajasthan.gov.in/LoginContent/DownloadAppForm.aspx?File=990"
+    },
+    {
+      "fact": "Pensioner can see application status via 'Pensioner Online Status' and last 12 months payments via 'Pensioner Payment Register' in Reports menu; also on Jan Soochna portal",
+      "url": "https://ssp.rajasthan.gov.in/LoginContent/DownloadAppForm.aspx?File=990"
+    },
+    {
+      "fact": "Disability data must come from UDID/Swavlamban certificate linked to Jan Aadhaar; old offline certificates are not in Jan Aadhaar data",
+      "url": "https://ssp.rajasthan.gov.in/LoginContent/DownloadAppForm.aspx?File=990"
+    },
+    {
+      "fact": "SJE department links the RajSSP Android app (com.rajsspmob.rajsspmob)",
+      "url": "https://sje.rajasthan.gov.in/"
+    }
+  ],
+  "uncertain": [
+    "Pension amounts: the SSP portal eligibility page (checked 22 Oct 2026) shows ₹1,350 base and ₹1,500 for 75+ single women, but news sites report a hike to ₹1,450 in the 2026-27 budget. Could not find the official order; the page may be out of date.",
+    "The SSP page shows the 75+ higher rate only for Ekal Nari pension; some sites say old age pensioners aged 75+ also get more. Not confirmed.",
+    "No official e-Mitra service charge for pension application found.",
+    "Exact app screens/steps for new application in the Rajasthan Social Pension app taken from the SOP and the video, not from an official app manual.",
+    "Income limit for small/marginal farmer pension not shown on the portal table.",
+    "Whether a resident-of-Rajasthan condition or minimum years of residence applies is not stated on the portal (only implied through Jan Aadhaar)."
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "slug": "ews-praman-patra",
+  "category": "certificates",
+  "name_en": "EWS certificate (Income & Asset certificate)",
+  "name_hi": "ईडब्ल्यूएस (EWS) प्रमाण पत्र / आय एवं संपत्ति प्रमाण पत्र",
+  "aliases": "ews certificate, ews praman patra, ews certificate rajasthan, income and asset certificate, aarthik roop se kamjor varg praman patra, economically weaker section certificate, gen ews, ई डब्ल्यू एस प्रमाण पत्र, ईडब्ल्यूएस सर्टिफिकेट, आर्थिक रूप से कमजोर वर्ग प्रमाण पत्र, आय एवं संपत्ति प्रमाण पत्र",
+  "summary_en": "The EWS certificate (Income & Asset Certificate) lets people from economically weaker families who are not in SC, ST or OBC lists claim 10% reservation in government jobs and admissions. In Rajasthan you apply online through e-Mitra or SSO, and the Sub-Divisional Officer (SDM) issues it.",
+  "summary_hi": "ईडब्ल्यूएस प्रमाण पत्र (आय एवं संपत्ति प्रमाण पत्र) से आर्थिक रूप से कमजोर परिवारों के वे लोग, जो एससी, एसटी या ओबीसी सूची में नहीं हैं, सरकारी नौकरी और दाखिले में 10% आरक्षण का लाभ ले सकते हैं। राजस्थान में इसके लिए ई-मित्र या SSO से ऑनलाइन आवेदन होता है और उपखंड अधिकारी (एसडीएम) इसे जारी करते हैं।",
+  "documents_en": "Filled application form with your photo, attested by a responsible person\nAadhaar number\nAddress proof number: Aadhaar, ration card, voter ID, rent agreement, gas connection, or electricity/water bill K. No.\nProof of your or your father's caste, any two: land jamabandi, mool niwas praman patra, birth certificate, or plot patta showing caste\nGovernment employees: Form 16 from the head of office\nPrivate/PSU employees: annual salary statement or Form 16 from employer\nPatwari report on land and plot (made during verification)\nAffidavit/self-declaration on income and property",
+  "documents_hi": "आवेदक की फोटो लगा भरा हुआ आवेदन फॉर्म, किसी जिम्मेदार व्यक्ति से सत्यापित\nआधार नंबर\nपते का प्रमाण नंबर: आधार, राशन कार्ड, मतदाता पहचान पत्र, किरायानामा, गैस कनेक्शन या बिजली/पानी बिल का K. No.\nखुद या पिता की जाति का प्रमाण, कोई दो: जमीन की जमाबंदी, मूल निवास प्रमाण पत्र, जन्म प्रमाण पत्र या जाति लिखा भूखंड पट्टा\nसरकारी कर्मचारी: कार्यालयाध्यक्ष से जारी फॉर्म 16\nनिजी/सरकारी उपक्रम के कर्मचारी: नियोक्ता से वार्षिक वेतन विवरण या फॉर्म 16\nजमीन और भूखंड पर हल्का पटवारी की जांच रिपोर्ट (जांच के दौरान बनती है)\nआय और संपत्ति के बारे में शपथ पत्र/स्व-घोषणा",
+  "fees_en": "Official pages I could read do not state a fee. e-Mitra kiosks charge a service fee; check the current fee on the e-Mitra portal or at the kiosk.",
+  "fees_hi": "जो सरकारी पेज देखे गए उनमें शुल्क नहीं लिखा है। ई-मित्र कियोस्क सेवा शुल्क लेता है; मौजूदा शुल्क ई-मित्र पोर्टल या कियोस्क पर पूछें।",
+  "time_en": "The 2019 state order says the SDM should issue the certificate within 15 days after checking the application.",
+  "time_hi": "2019 के राज्य आदेश के अनुसार आवेदन की जांच के बाद एसडीएम 15 दिन के अंदर प्रमाण पत्र जारी करेंगे।",
+  "official_url": "https://emitra.rajasthan.gov.in/",
+  "source_name": "e-Mitra / SSO Rajasthan; Social Justice & Empowerment Dept order (2019), Govt of Rajasthan",
+  "meta_desc_en": "Rajasthan EWS certificate: who is eligible, Rs 8 lakh income limit, documents, apply via e-Mitra or SSO, SDM issues in about 15 days.",
+  "meta_desc_hi": "राजस्थान EWS प्रमाण पत्र: पात्रता, ₹8 लाख आय सीमा, जरूरी दस्तावेज, ई-मित्र या SSO से आवेदन, एसडीएम लगभग 15 दिन में जारी करते हैं।",
+  "sections": [
+    {
+      "type": "list",
+      "title_en": "Benefits",
+      "title_hi": "लाभ",
+      "body_en": "10% reservation in state government jobs and in admission to state educational institutions\n10% reservation in central government jobs and admissions (central format)\nOne online application through e-Mitra for both formats",
+      "body_hi": "राज्य सरकार की नौकरियों और राज्य के शैक्षणिक संस्थानों में प्रवेश में 10% आरक्षण\nकेंद्र सरकार की नौकरियों और प्रवेश में 10% आरक्षण (केंद्र का प्रारूप)\nदोनों प्रारूप के लिए ई-मित्र से ऑनलाइन आवेदन"
+    },
+    {
+      "type": "list",
+      "title_en": "Who can apply",
+      "title_hi": "कौन आवेदन कर सकता है",
+      "body_en": "You are a bona fide resident of Rajasthan (for the state format)\nYour caste is not in the SC, ST, OBC or MBC lists\nYour family's total yearly income from all sources is below Rs 8 lakh (income of the financial year before you apply)\nFamily means you, your parents, brothers and sisters under 18, your spouse and children under 18\nThe 2019 rules also exclude families owning certain farm land, flats or plots\nApply in Rajasthan through the SDM of your area",
+      "body_hi": "आप राजस्थान के मूल निवासी हों (राज्य प्रारूप के लिए)\nआपकी जाति एससी, एसटी, ओबीसी या एमबीसी सूची में न हो\nपरिवार की सभी स्रोतों से कुल वार्षिक आय ₹8 लाख से कम हो (आवेदन से पहले वाले वित्त वर्ष की आय)\nपरिवार में आप, आपके माता-पिता, 18 वर्ष से कम उम्र के भाई-बहन, पति/पत्नी और 18 वर्ष से कम उम्र के बच्चे गिने जाते हैं\n2019 के नियमों में तय सीमा से ज्यादा खेती की जमीन, फ्लैट या प्लॉट वाले परिवार बाहर रखे गए थे\nराजस्थान में अपने क्षेत्र के उपखंड अधिकारी (एसडीएम) के यहां आवेदन करें"
+    },
+    {
+      "type": "steps",
+      "group_en": "How to apply",
+      "group_hi": "आवेदन कैसे करें",
+      "title_en": "Online (SSO)",
+      "title_hi": "ऑनलाइन (SSO)",
+      "body_en": "Log in at sso.rajasthan.gov.in with your SSO ID\nOpen e-Mitra and search for the EWS / Income & Asset certificate service\nSelect your Jan Aadhaar family member and fill income, property and caste details\nUpload photo, address proof, caste proof and income proof\nPay the fee online and submit\nSave the receipt; the application goes to the SDM for checking\nDownload the certificate from SSO/e-Mitra after it is issued",
+      "body_hi": "sso.rajasthan.gov.in पर अपनी SSO आईडी से लॉगिन करें\nई-मित्र खोलें और EWS / आय एवं संपत्ति प्रमाण पत्र सेवा खोजें\nजन आधार से परिवार का सदस्य चुनें और आय, संपत्ति और जाति का विवरण भरें\nफोटो, पते का प्रमाण, जाति का प्रमाण और आय का प्रमाण अपलोड करें\nऑनलाइन शुल्क भरकर सबमिट करें\nरसीद संभालें; आवेदन जांच के लिए एसडीएम के पास जाता है\nजारी होने के बाद प्रमाण पत्र SSO/ई-मित्र से डाउनलोड करें"
+    },
+    {
+      "type": "steps",
+      "group_en": "How to apply",
+      "group_hi": "आवेदन कैसे करें",
+      "title_en": "At an e-Mitra centre",
+      "title_hi": "ई-मित्र केंद्र पर",
+      "body_en": "Fill the EWS application form and get your photo attested\nTake Aadhaar, Jan Aadhaar, address proof, two caste proofs and income proof to the e-Mitra kiosk\nThe operator applies online and uploads the documents\nPay the kiosk fee and keep the receipt\nThe Patwari and the SDM office check your land, plots and income\nCollect the printed certificate from the kiosk once issued",
+      "body_hi": "EWS आवेदन फॉर्म भरें और फोटो सत्यापित करवाएं\nआधार, जन आधार, पते का प्रमाण, जाति के दो प्रमाण और आय का प्रमाण लेकर ई-मित्र कियोस्क जाएं\nऑपरेटर ऑनलाइन आवेदन कर दस्तावेज अपलोड करेगा\nकियोस्क शुल्क देकर रसीद रखें\nपटवारी और एसडीएम कार्यालय आपकी जमीन, प्लॉट और आय की जांच करेंगे\nजारी होने पर प्रमाण पत्र का प्रिंट कियोस्क से लें"
+    },
+    {
+      "type": "text",
+      "title_en": "Check your application status",
+      "title_hi": "आवेदन की स्थिति देखें",
+      "body_en": "Log in to SSO and open e-Mitra to see the status of your application using the receipt or token number. An e-Mitra kiosk can also check it for you.\n\nIf false details are given, the Collector can cancel the certificate and legal action can be taken.",
+      "body_hi": "SSO में लॉगिन कर ई-मित्र में रसीद या टोकन नंबर से अपने आवेदन की स्थिति देखें। ई-मित्र कियोस्क से भी स्थिति पता कर सकते हैं।\n\nगलत जानकारी देने पर कलेक्टर प्रमाण पत्र रद्द कर सकते हैं और कानूनी कार्यवाही हो सकती है।"
+    },
+    {
+      "type": "links",
+      "title_en": "Official links",
+      "title_hi": "आधिकारिक लिंक",
+      "body_en": "e-Mitra portal | https://emitra.rajasthan.gov.in/\nSSO Rajasthan | https://sso.rajasthan.gov.in/\nEWS certificate order (SJE Dept) | https://sje.rajasthan.gov.in/Default.aspx?PageID=2221",
+      "body_hi": "ई-मित्र पोर्टल | https://emitra.rajasthan.gov.in/\nSSO राजस्थान | https://sso.rajasthan.gov.in/\nEWS प्रमाण पत्र आदेश (सामाजिक न्याय एवं अधिकारिता विभाग) | https://sje.rajasthan.gov.in/Default.aspx?PageID=2221"
+    }
+  ],
+  "faqs": [
+    {
+      "q_en": "Who issues the EWS certificate in Rajasthan?",
+      "q_hi": "राजस्थान में EWS प्रमाण पत्र कौन जारी करता है?",
+      "a_en": "The 2019 state order names the Sub-Divisional Officer (SDM) of your area as the competent officer. You apply online through e-Mitra or CSC.",
+      "a_hi": "2019 के राज्य आदेश में आपके क्षेत्र के उपखंड अधिकारी (एसडीएम) को सक्षम अधिकारी बताया गया है। आवेदन ई-मित्र या सीएससी से ऑनलाइन होता है।",
+      "basis": "SJE Rajasthan EWS order 2019; People also ask"
+    },
+    {
+      "q_en": "What is the income limit?",
+      "q_hi": "आय सीमा कितनी है?",
+      "a_en": "The family's total yearly income from all sources must be below Rs 8 lakh for the financial year.",
+      "a_hi": "परिवार की सभी स्रोतों से कुल वार्षिक आय वित्त वर्ष में ₹8 लाख से कम होनी चाहिए।",
+      "basis": "SJE Rajasthan EWS order 2019 (annexed GoI OM); People also ask"
+    },
+    {
+      "q_en": "Can OBC or MBC families get an EWS certificate?",
+      "q_hi": "क्या ओबीसी या एमबीसी परिवार EWS प्रमाण पत्र बनवा सकते हैं?",
+      "a_en": "No. It is only for people whose caste is not in the SC, ST, central OBC or state OBC lists.",
+      "a_hi": "नहीं। यह केवल उन लोगों के लिए है जिनकी जाति एससी, एसटी, केंद्रीय ओबीसी या राज्य ओबीसी सूची में नहीं है।",
+      "basis": "SJE Rajasthan EWS order 2019"
+    },
+    {
+      "q_en": "Can I use the Rajasthan EWS certificate for central jobs?",
+      "q_hi": "क्या राजस्थान का EWS प्रमाण पत्र केंद्र की नौकरी में चलेगा?",
+      "a_en": "Central jobs accept only the central format. The Rajasthan order provides both a central format and a state format, so ask for the right one.",
+      "a_hi": "केंद्र की नौकरियों में केवल केंद्र का प्रारूप मान्य है। राजस्थान आदेश में केंद्र और राज्य दोनों प्रारूप हैं, इसलिए सही प्रारूप मांगें।",
+      "basis": "SJE Rajasthan EWS order 2019 (Annexure 1 and 2); People also ask; YouTube titles on central vs state EWS"
+    },
+    {
+      "q_en": "How long does it take?",
+      "q_hi": "कितना समय लगता है?",
+      "a_en": "The 2019 state order asks the SDM to issue it within 15 days after checking. Delays can happen during verification.",
+      "a_hi": "2019 के राज्य आदेश में एसडीएम को जांच के बाद 15 दिन में जारी करने को कहा गया है। जांच में देरी हो सकती है।",
+      "basis": "SJE Rajasthan EWS order 2019"
+    },
+    {
+      "q_en": "How long is the EWS certificate valid?",
+      "q_hi": "EWS प्रमाण पत्र कितने समय तक मान्य है?",
+      "a_en": "It is based on income of one financial year, so most recruiters ask for a fresh one each year. Check the validity rule in your exam or job notice.",
+      "a_hi": "यह एक वित्त वर्ष की आय पर बनता है, इसलिए ज्यादातर भर्तियों में हर साल नया प्रमाण पत्र मांगा जाता है। अपनी परीक्षा या नौकरी की सूचना में मान्यता का नियम देखें।",
+      "basis": "People also ask; GoI OM (income for financial year)"
+    }
+  ],
+  "video": {
+    "youtube_id": "OZNpfRGMpnw",
+    "title": "EWS का ऑफलाइन फॉर्म कैसे भरे 2026 || New EWS Certificate Kaise Banawaye || EWS Offline Form Fill up",
+    "channel": "Charbhuja Emitra",
+    "published": "2026-01 (approx., shown as '9 months ago')",
+    "views": "about 11,400",
+    "why": "Comments not readable (load by JavaScript; watch-page fetch timed out). Picked from YouTube search as a recent Rajasthan e-Mitra operator channel showing the current EWS form (the form is needed before the e-Mitra online step), good views for its age. Id confirmed via oEmbed. Content not watched."
+  },
+  "videos_alt": [
+    {
+      "youtube_id": "pZpIO2cm6h4",
+      "title": "ई-मित्र से EWS प्रमाण पत्र कैसे बनाएं | EWS Certificate Online Apply 2026 | पूरी जानकारी",
+      "channel": "Aadvik Dhakad Vlogs",
+      "published": "2026-10 (approx., shown as '2 weeks ago')",
+      "views": "about 500",
+      "why": "Very recent e-Mitra online flow; low views. Id confirmed via oEmbed."
+    }
+  ],
+  "facts": [
+    {
+      "fact": "Rajasthan SJE circular dated 12.03.2019: SDM posted in the state is the competent officer to issue Income & Asset Certificate for central and state reservation",
+      "url": "https://sje.rajasthan.gov.in/EWS%20ORDER%2014278_13_March_2019.pdf"
+    },
+    {
+      "fact": "Applicants apply online through e-Mitra centres and CSC centres; certificates issued online by competent officers",
+      "url": "https://sje.rajasthan.gov.in/EWS%20ORDER%2014278_13_March_2019.pdf"
+    },
+    {
+      "fact": "Competent officer to issue the certificate within 15 days after verification against government records",
+      "url": "https://sje.rajasthan.gov.in/EWS%20ORDER%2014278_13_March_2019.pdf"
+    },
+    {
+      "fact": "False information: legal action against applicant; District Collector to cancel wrongly issued certificate",
+      "url": "https://sje.rajasthan.gov.in/EWS%20ORDER%2014278_13_March_2019.pdf"
+    },
+    {
+      "fact": "Certificate only for applicants not in SC, ST, central OBC and state OBC lists; state notification of 19.02.2019 gave 10% EWS reservation in state services and institutions",
+      "url": "https://sje.rajasthan.gov.in/EWS%20ORDER%2014278_13_March_2019.pdf"
+    },
+    {
+      "fact": "Annexure-3 document list: attested photo; address proof number (Aadhaar/ration/voter/rent/gas/electricity-water K No.); caste proof any two (jamabandi/mool niwas/birth cert/patta); Form 16 for govt employees; salary statement or Form 16 for PSU/private; Halka Patwari report",
+      "url": "https://sje.rajasthan.gov.in/EWS%20ORDER%2014278_13_March_2019.pdf"
+    },
+    {
+      "fact": "EWS: family gross annual income below Rs 8 lakh for the financial year; asset limits (5 acres farm land etc.) in central OM annexed",
+      "url": "https://sje.rajasthan.gov.in/EWS%20ORDER%2014278_13_March_2019.pdf"
+    },
+    {
+      "fact": "SJE notifications page lists 'Issuance of income and asset certificate for economy weaker section (EWS)'",
+      "url": "https://sje.rajasthan.gov.in/Default.aspx?PageID=2221"
+    },
+    {
+      "fact": "State rule (Feb 2019) annexed: EWS = bona fide resident of Rajasthan, not SC/ST/BC/MBC, family gross annual income below Rs 8 lakh for financial year prior to application; family = applicant, parents, siblings under 18, spouse, children under 18; asset-based exclusions listed",
+      "url": "https://sje.rajasthan.gov.in/EWS%20ORDER%2014278_13_March_2019.pdf"
+    }
+  ],
+  "uncertain": [
+    "Main source is a 2019 order (OCR of scanned PDF); later Rajasthan changes (e.g. reported removal of asset conditions for state EWS, or Tehsildar as issuing officer) not confirmed on an official page",
+    "Fee and e-Mitra service charge not confirmed",
+    "Validity period for Rajasthan state-format certificate not confirmed officially",
+    "Exact e-Mitra service name and SSO screen steps not confirmed on an official page (based on the general e-Mitra flow)",
+    "Lok Seva Guarantee time limit for this service not found",
+    "Video content not watched; comments not readable"
+  ]
+}

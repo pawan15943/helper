@@ -266,9 +266,10 @@
 <div style="background:#fff;border:1px solid #e5e5ea;border-radius:20px;padding:clamp(14px,3vw,22px);box-shadow:none;display:flex;flex-direction:column;gap:12px">
 <div style="font-size:13px;font-weight:700;letter-spacing:.06em;color:#0071e3">4 · Scan before print</div>
 <div style="display:flex;flex-direction:column;gap:8px">
-<sc-for list="{{ idScans }}" as="o" hint-placeholder-count="4"><button onClick="{{ o.pick }}" style="display:flex;justify-content:space-between;gap:12px;text-align:left;padding:10px 12px;border-radius:12px;cursor:pointer;font-size:14px;border:1px solid {{ o.border }};background:{{ o.bg }};color:#1d1d1f"><span style="font-weight:600">{{ o.name }}</span><span style="color:#6e6e73">{{ o.desc }}</span></button></sc-for>
+<sc-for list="{{ idScans }}" as="o" hint-placeholder-count="5"><button onClick="{{ o.pick }}" style="display:flex;justify-content:space-between;gap:12px;text-align:left;padding:10px 12px;border-radius:12px;cursor:pointer;font-size:14px;border:1px solid {{ o.border }};background:{{ o.bg }};color:#1d1d1f"><span style="font-weight:600">{{ o.name }}</span><span style="color:#6e6e73">{{ o.desc }}</span></button></sc-for>
 </div>
-<div style="font-size:12px;color:#6e6e73">Scan cleans the background, evens out light and sharpens text. Printing and download use the scanned look.</div>
+<sc-if value="{{ idScanLook }}" hint-placeholder-val="{{ false }}"><label style="font-size:12px;color:#6e6e73;display:flex;flex-direction:column;gap:4px">Scanner brightness {{ idsbriTxt }}<input type="range" min="-30" max="30" step="1" value="{{ idsbri }}" onChange="{{ setIdsbri }}" style="accent-color:#0071e3"></label></sc-if>
+<div style="font-size:12px;color:#6e6e73">Scan cleans the background, evens out light and sharpens text. Scanner look also removes shadows and uneven light from mobile photos, like a real scanner. Printing and download use the scanned look.</div>
 </div></sc-if><sc-if value="{{ aHalf }}" hint-placeholder-val="{{ false }}"><div style="background:#fff;border:1px solid #e5e5ea;border-radius:20px;padding:clamp(14px,3vw,22px);box-shadow:none;display:flex;flex-direction:column;gap:14px">
 <div style="font-size:13px;font-weight:700;letter-spacing:.06em;color:#0071e3">2 · Adjust image</div>
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
@@ -609,7 +610,7 @@
 @verbatim
 <script type="text/x-dc" data-dc-script>
 class Component extends DCLogic {
-  state = { wtab: 1, ppsheet: 'full', ppland: false, ppcols: 4, pprows: 2, ppox: 0, ppoy: 0, ppn: null, ppgap: 2, ppmar: 3, pporient: 'landscape', ppmode: 'half', ppcut: true, ppenl: false, ppalign: 'centre', ppstep: 1, ppname: '', ppdob: '', ppsz: 0, ppw: 413, pph: 531, ppz: 1, ppx: 0, ppy: 0, pprot: 0, ppang: 0, ppflip: false, ppbri: 100, ppcon: 100, ppsat: 100, ppbg: '#ffffff', ppbd: 3, ppbc: '#222222', ppcount: 8, ppok: false, ppfn: '', sigOnly: false, toast: null, lang: 'en', theme: 'light', type: 'photo', pi: 0, cw: 300, ch: 300, ckb: 100, hasImg: false, fileName: '', zoom: 1, ox: 0, oy: 0, rot: 0, angle: 0, flip: false, bri: 100, con: 100, bg: '#ffffff', status: '', ak: 'upload', amode: 'fit', aor: 'auto', amg: 10, aw: 100, aname: '', aview: 'single', idw: 85.6, idh: 54, idgap: 10, idGuides: true, fname: '', bname: '', ids: [{ zoom: 1, ox: 0, oy: 0, rot: 0, bri: 100, con: 100, mode: 'fit' }, { zoom: 1, ox: 0, oy: 0, rot: 0, bri: 100, con: 100, mode: 'fit' }], idsel: 0, idscan: 'off', idshow: 'scan', tab: 'a4', hdir: 'e2h', hbusy: false, cadv: false, hmg: 5, hsel: 0, hscan: 'off', hshow: 'scan', hname: ['', ''], hs: [{ zoom: 1, ox: 0, oy: 0, rot: 0, bri: 100, con: 100, mode: 'fit' }, { zoom: 1, ox: 0, oy: 0, rot: 0, bri: 100, con: 100, mode: 'fit' }], cfmt: 'jpg', cq: 85, cmax: 0, cbusy: false, cn: 0, ptool: 'img', pgs: 'a4', por: 'auto', pmg: 10, pcm: 'strong', pcq: 85, pdpi: 150, ptarget: 0, pgray: false, pbusy: false, pmsg: '', pnn: 0, vq: 'high', vsp: 'bal', vres: 0, vmute: false, vn: 0, hfont: 'Noto Sans Devanagari', hfs: 22, hlh: 1.6, hbold: false, hal: 'left', hrich: false, hin: '', hout: '', hwords: [], hact: '', hAuto: false, hcopied: false, pn: 8, paper: '46', psw: 35, psh: 45, pname: '', pdate: '', pguides: true, cp: { step: 1, unit: 'px', dpi: 300, bg: '#ffffff', fmt: 'jpeg', pw: 200, ph: 230, pkb: 50, sw: 140, sh: 60, skb: 20, pz: 1, px: 0, py: 0, sz: 1, sx: 0, sy: 0, pn: '', sn: '', f0: '', f1: '', nm: '', dob: '' } };
+  state = { wtab: 1, ppsheet: 'full', ppland: false, ppcols: 4, pprows: 2, ppox: 0, ppoy: 0, ppn: null, ppgap: 2, ppmar: 3, pporient: 'landscape', ppmode: 'half', ppcut: true, ppenl: false, ppalign: 'centre', ppstep: 1, ppname: '', ppdob: '', ppsz: 0, ppw: 413, pph: 531, ppz: 1, ppx: 0, ppy: 0, pprot: 0, ppang: 0, ppflip: false, ppbri: 100, ppcon: 100, ppsat: 100, ppbg: '#ffffff', ppbd: 3, ppbc: '#222222', ppcount: 8, ppok: false, ppfn: '', sigOnly: false, toast: null, lang: 'en', theme: 'light', type: 'photo', pi: 0, cw: 300, ch: 300, ckb: 100, hasImg: false, fileName: '', zoom: 1, ox: 0, oy: 0, rot: 0, angle: 0, flip: false, bri: 100, con: 100, bg: '#ffffff', status: '', ak: 'upload', amode: 'fit', aor: 'auto', amg: 10, aw: 100, aname: '', aview: 'single', idw: 85.6, idh: 54, idgap: 10, idGuides: true, fname: '', bname: '', ids: [{ zoom: 1, ox: 0, oy: 0, rot: 0, bri: 100, con: 100, mode: 'fit' }, { zoom: 1, ox: 0, oy: 0, rot: 0, bri: 100, con: 100, mode: 'fit' }], idsel: 0, idscan: 'off', idshow: 'scan', idsbri: 0, tab: 'a4', hdir: 'e2h', hbusy: false, cadv: false, hmg: 5, hsel: 0, hscan: 'off', hshow: 'scan', hname: ['', ''], hs: [{ zoom: 1, ox: 0, oy: 0, rot: 0, bri: 100, con: 100, mode: 'fit' }, { zoom: 1, ox: 0, oy: 0, rot: 0, bri: 100, con: 100, mode: 'fit' }], cfmt: 'jpg', cq: 85, cmax: 0, cbusy: false, cn: 0, ptool: 'img', pgs: 'a4', por: 'auto', pmg: 10, pcm: 'strong', pcq: 85, pdpi: 150, ptarget: 0, pgray: false, pbusy: false, pmsg: '', pnn: 0, vq: 'high', vsp: 'bal', vres: 0, vmute: false, vn: 0, hfont: 'Noto Sans Devanagari', hfs: 22, hlh: 1.6, hbold: false, hal: 'left', hrich: false, hin: '', hout: '', hwords: [], hact: '', hAuto: false, hcopied: false, pn: 8, paper: '46', psw: 35, psh: 45, pname: '', pdate: '', pguides: true, cp: { step: 1, unit: 'px', dpi: 300, bg: '#ffffff', fmt: 'jpeg', pw: 200, ph: 230, pkb: 50, sw: 140, sh: 60, skb: 20, pz: 1, px: 0, py: 0, sz: 1, sx: 0, sy: 0, pn: '', sn: '', f0: '', f1: '', nm: '', dob: '' } };
   prevRef = React.createRef(); aprevRef = React.createRef(); afileRef = React.createRef(); aimg = null; fimg = null; bimg = null; ffileRef = React.createRef(); bfileRef = React.createRef();
   himg = [null, null]; hRef0 = React.createRef(); hRef1 = React.createRef(); hdrag = null;
   loadHalf(f, i) {
@@ -620,7 +621,34 @@ class Component extends DCLogic {
   }
   updH(p) { this.setState((q) => { const hs = q.hs.slice(); hs[q.hsel] = { ...hs[q.hsel], ...p }; return { hs }; }); }
   updId(p) { this.setState((q) => { const ids = (q.ids || [{ zoom: 1, ox: 0, oy: 0, rot: 0, bri: 100, con: 100, mode: 'fit' }, { zoom: 1, ox: 0, oy: 0, rot: 0, bri: 100, con: 100, mode: 'fit' }]).slice(); ids[q.idsel || 0] = { ...ids[q.idsel || 0], ...p }; return { ids }; }); }
-  scanCanvas(tc, mode) {
+  /* Scanner look (same method as js/tools/scanner.js): estimate the paper light at every point
+     (max filter removes text, box blur smooths), divide it out so shadows and uneven light vanish,
+     then levels to a clean white page while keeping the ink colour. bri: -30 … +30. */
+  scanBlur(a, w, h, r, max) {
+    const out = new Float32Array(w * h), tmp = new Float32Array(w * h);
+    for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { let s = 0, n = 0; for (let j = -r; j <= r; j++) { const v = a[y * w + Math.min(w - 1, Math.max(0, x + j))]; if (max) { if (v > s) s = v; } else { s += v; n++; } } tmp[y * w + x] = max ? s : s / n; }
+    for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { let s = 0, n = 0; for (let j = -r; j <= r; j++) { const v = tmp[Math.min(h - 1, Math.max(0, y + j)) * w + x]; if (max) { if (v > s) s = v; } else { s += v; n++; } } out[y * w + x] = max ? s : s / n; }
+    return out;
+  }
+  scannerLook(tc, bri) {
+    const W = tc.width, H = tc.height, w = Math.max(4, Math.round(W / 8)), h = Math.max(4, Math.round(H / 8));
+    const sm = document.createElement('canvas'); sm.width = w; sm.height = h; const sx = sm.getContext('2d'); sx.imageSmoothingQuality = 'high'; sx.drawImage(tc, 0, 0, w, h);
+    const sd = sx.getImageData(0, 0, w, h), sp = sd.data;
+    for (let ch = 0; ch < 3; ch++) { let L = new Float32Array(w * h); for (let i = 0; i < w * h; i++) L[i] = sp[i * 4 + ch]; L = this.scanBlur(this.scanBlur(this.scanBlur(L, w, h, 3, true), w, h, 3, false), w, h, 3, false); for (let i = 0; i < w * h; i++) sp[i * 4 + ch] = L[i]; }
+    for (let i = 0; i < w * h; i++) sp[i * 4 + 3] = 255;
+    sx.putImageData(sd, 0, 0);
+    const big = document.createElement('canvas'); big.width = W; big.height = H; const bx = big.getContext('2d'); bx.imageSmoothingQuality = 'high'; bx.drawImage(sm, 0, 0, W, H);
+    const bg = bx.getImageData(0, 0, W, H).data, ctx = tc.getContext('2d'), im = ctx.getImageData(0, 0, W, H), d = im.data;
+    const add = (bri || 0) * 2, lo = 35, hi = 228 - add, span = 255 / Math.max(20, hi - lo), sat = 1.25, cl = (v) => (v < 0 ? 0 : v > 255 ? 255 : v);
+    for (let i = 0; i < d.length; i += 4) {
+      if (d[i + 3] === 0) { d[i] = d[i + 1] = d[i + 2] = d[i + 3] = 255; continue; }
+      const r = d[i] * 255 / Math.max(40, bg[i]), g = d[i + 1] * 255 / Math.max(40, bg[i + 1]), b = d[i + 2] * 255 / Math.max(40, bg[i + 2]), l = r * 0.299 + g * 0.587 + b * 0.114, L2 = cl((l - lo) * span);
+      d[i] = cl(L2 + (r - l) * sat); d[i + 1] = cl(L2 + (g - l) * sat); d[i + 2] = cl(L2 + (b - l) * sat); d[i + 3] = 255;
+    }
+    ctx.putImageData(im, 0, 0);
+  }
+  scanCanvas(tc, mode, bri) {
+    if (mode === 'scan') return this.scannerLook(tc, bri);
     const ctx = tc.getContext('2d'), d = ctx.getImageData(0, 0, tc.width, tc.height), p = d.data, hist = new Uint32Array(256); let n = 0;
     for (let i = 0; i < p.length; i += 4) { if (p[i + 3] < 200) continue; hist[((p[i] * 299 + p[i + 1] * 587 + p[i + 2] * 114) / 1000) | 0]++; n++; }
     if (!n) return;
@@ -811,10 +839,13 @@ class Component extends DCLogic {
   vTick() { this.setState({ vn: Math.random() }); }
   async vLoad() {
     if (this.vff) return this.vff;
-    const base = 'https://unpkg.com/@ffmpeg/', blobURL = async (u, type) => URL.createObjectURL(new Blob([await (await fetch(u)).arrayBuffer()], { type }));
-    if (!window.FFmpegWASM) await new Promise((res, rej) => { const s = document.createElement('script'); s.src = base + 'ffmpeg@0.12.10/dist/umd/ffmpeg.js'; s.onload = res; s.onerror = rej; document.head.appendChild(s); });
-    const ff = new window.FFmpegWASM.FFmpeg();
-    await ff.load({ coreURL: await blobURL(base + 'core@0.12.6/dist/umd/ffmpeg-core.js', 'text/javascript'), wasmURL: await blobURL(base + 'core@0.12.6/dist/umd/ffmpeg-core.wasm', 'application/wasm'), classWorkerURL: await blobURL(base + 'ffmpeg@0.12.10/dist/umd/814.ffmpeg.js', 'text/javascript') });
+    // ffmpeg's small wrapper is served from this site, because its worker must come from the same site;
+    // the big core + wasm are loaded from the CDN (cached by the browser after the first time).
+    const site = document.querySelector('script[src*="/js/app.js"]').src.replace(/js\/app\.js.*$/, '');
+    const core = 'https://unpkg.com/@ffmpeg/core@0.12.6/dist/esm/';
+    const { FFmpeg } = await import(site + 'js/vendor/ffmpeg/index.js');
+    const ff = new FFmpeg();
+    await ff.load({ coreURL: core + 'ffmpeg-core.js', wasmURL: core + 'ffmpeg-core.wasm' });
     this.vff = ff; return ff;
   }
   async vStart() {
@@ -1104,7 +1135,7 @@ class Component extends DCLogic {
         t.filter = 'brightness(' + q.bri + '%) contrast(' + q.con + '%)';
         t.translate(w / 2 + q.ox * k, h / 2 + q.oy * k); t.rotate((q.rot * Math.PI) / 180); t.scale(kk, kk);
         t.drawImage(im, -im.width / 2, -im.height / 2);
-        if (useScan && s.idscan !== 'off') this.scanCanvas(tc, s.idscan);
+        if (useScan && s.idscan !== 'off') this.scanCanvas(tc, s.idscan, s.idsbri || 0);
         ctx.save(); ctx.beginPath(); ctx.rect(Math.round(x * k), Math.round(y * k), w, h); ctx.clip();
         ctx.drawImage(tc, Math.round(x * k), Math.round(y * k));
         ctx.restore();
@@ -1427,7 +1458,9 @@ class Component extends DCLogic {
     const setCount = (n) => () => this.setState({ pn: n, paper: 'A4' });
     const counts = [8, 16, 24, 32, 40, 48, 999].map((n) => { const on = st.pn === n; return { label: n === 999 ? 'Full A4' : n + ' photos', border: on ? '#0071e3' : '#d2d2d7', bg: on ? '#0071e3' : '#fff', fg: on ? '#fff' : '#1d1d1f', pick: setCount(n) }; });
     const AB = (on) => ({ border: on ? '#0071e3' : '#d2d2d7', bg: on ? '#0071e3' : '#fff', fg: on ? '#fff' : '#1d1d1f' });
+    const A = st.aview === 'half' ? { mm: [0, 0], land: false } : this.renderA4(20);
     const hs = st.hs[st.hsel], isH = st.aview === 'half', SCANS = [['off', 'Off', 'print as is'], ['auto', 'Auto-enhance', 'colour, clean white'], ['gray', 'Grayscale', 'document look'], ['bw', 'Black & white', 'sharp text']];
+    const ID_SCANS = [SCANS[0], ['scan', 'Scanner look', 'removes shadows, clean white like a scanner'], ...SCANS.slice(1)];
     const hasSrc = this.hasA(), isId = st.aview === 'id';
     const idsCur = (st.ids && st.ids[st.idsel || 0]) || { zoom: 1, ox: 0, oy: 0, rot: 0, bri: 100, con: 100, mode: 'fit' };
     const dim = (k) => (e) => this.setState({ [k]: Math.max(0, +e.target.value || 0) });
@@ -1549,7 +1582,7 @@ class Component extends DCLogic {
       aClear: () => { this.aimg = null; this.setState({ aname: '', ak: 'upload', amode: 'fit', aor: 'auto', amg: 10, aw: 100 }); },
       clearFront: () => { this.fimg = null; this.setState((q) => { const ids = (q.ids || [{ zoom: 1, ox: 0, oy: 0, rot: 0, bri: 100, con: 100, mode: 'fit' }, { zoom: 1, ox: 0, oy: 0, rot: 0, bri: 100, con: 100, mode: 'fit' }]).slice(); ids[0] = { zoom: 1, ox: 0, oy: 0, rot: 0, bri: 100, con: 100, mode: 'fit' }; return { fname: '', ids }; }); },
       clearBack: () => { this.bimg = null; this.setState((q) => { const ids = (q.ids || [{ zoom: 1, ox: 0, oy: 0, rot: 0, bri: 100, con: 100, mode: 'fit' }, { zoom: 1, ox: 0, oy: 0, rot: 0, bri: 100, con: 100, mode: 'fit' }]).slice(); ids[1] = { zoom: 1, ox: 0, oy: 0, rot: 0, bri: 100, con: 100, mode: 'fit' }; return { bname: '', ids }; }); },
-      idClearAll: () => { this.fimg = null; this.bimg = null; this.setState({ fname: '', bname: '', idw: 85.6, idh: 54, idgap: 10, idGuides: true, idsel: 0, idscan: 'off', idshow: 'scan', ids: [{ zoom: 1, ox: 0, oy: 0, rot: 0, bri: 100, con: 100, mode: 'fit' }, { zoom: 1, ox: 0, oy: 0, rot: 0, bri: 100, con: 100, mode: 'fit' }] }); },
+      idClearAll: () => { this.fimg = null; this.bimg = null; this.setState({ fname: '', bname: '', idw: 85.6, idh: 54, idgap: 10, idGuides: true, idsel: 0, idscan: 'off', idshow: 'scan', idsbri: 0, ids: [{ zoom: 1, ox: 0, oy: 0, rot: 0, bri: 100, con: 100, mode: 'fit' }, { zoom: 1, ox: 0, oy: 0, rot: 0, bri: 100, con: 100, mode: 'fit' }] }); },
       clearHalf0: () => { this.himg[0] = null; this.setState((q) => { const hn = q.hname.slice(), hs = q.hs.slice(); hn[0] = ''; hs[0] = { zoom: 1, ox: 0, oy: 0, rot: 0, bri: 100, con: 100, mode: 'fit' }; return { hname: hn, hs }; }); },
       clearHalf1: () => { this.himg[1] = null; this.setState((q) => { const hn = q.hname.slice(), hs = q.hs.slice(); hn[1] = ''; hs[1] = { zoom: 1, ox: 0, oy: 0, rot: 0, bri: 100, con: 100, mode: 'fit' }; return { hname: hn, hs }; }); },
       hClearAll: () => { this.himg = [null, null]; this.setState({ hname: ['', ''], hmg: 5, hsel: 0, hscan: 'off', hshow: 'scan', hs: [{ zoom: 1, ox: 0, oy: 0, rot: 0, bri: 100, con: 100, mode: 'fit' }, { zoom: 1, ox: 0, oy: 0, rot: 0, bri: 100, con: 100, mode: 'fit' }] }); },
@@ -1624,9 +1657,10 @@ class Component extends DCLogic {
       idz: idsCur.zoom, idzPct: Math.round(idsCur.zoom * 100) + '%', setIdz: (e) => this.updId({ zoom: +e.target.value }),
       idRotL: () => this.updId({ rot: (idsCur.rot + 270) % 360 }), idRotR: () => this.updId({ rot: (idsCur.rot + 90) % 360 }),
       idReset: () => this.updId({ zoom: 1, ox: 0, oy: 0, rot: 0, bri: 100, con: 100, mode: 'fit' }),
+      idScanLook: (st.idscan || 'off') === 'scan', idsbri: st.idsbri || 0, idsbriTxt: (st.idsbri > 0 ? '+' : '') + (st.idsbri || 0), setIdsbri: (e) => this.setState({ idsbri: +e.target.value, idshow: 'scan' }),
       idBri: idsCur.bri, idCon: idsCur.con, setIdBri: (e) => this.updId({ bri: +e.target.value }), setIdCon: (e) => this.updId({ con: +e.target.value }),
-      idScans: SCANS.map(([k, name, desc]) => ({ name, desc, border: (st.idscan || 'off') === k ? '#0071e3' : '#d2d2d7', bg: (st.idscan || 'off') === k ? '#e8f2fe' : '#fff', pick: () => this.setState({ idscan: k, idshow: 'scan' }) })),
-      aInfo: isH ? 'A4 portrait · two halves of ' + (210 - 2 * st.hmg) + '×' + (148.5 - 2 * st.hmg) + ' mm · no border · scan: ' + SCANS.find((x) => x[0] === st.hscan)[1].toLowerCase() + ' · 300 dpi' : isId ? 'A4 portrait · front and back at ' + st.idw + '×' + st.idh + ' mm each · scan: ' + (SCANS.find((x) => x[0] === (st.idscan || 'off')) || SCANS[0])[1].toLowerCase() + ' · 300 dpi' : hasSrc ? 'A4 ' + (A.land ? 'landscape' : 'portrait') + ' · image prints at about ' + A.mm[0] + '×' + A.mm[1] + ' mm · 300 dpi' : 'Choose an image to see the preview.',
+      idScans: ID_SCANS.map(([k, name, desc]) => ({ name, desc, border: (st.idscan || 'off') === k ? '#0071e3' : '#d2d2d7', bg: (st.idscan || 'off') === k ? '#e8f2fe' : '#fff', pick: () => this.setState({ idscan: k, idshow: 'scan' }) })),
+      aInfo: isH ? 'A4 portrait · two halves of ' + (210 - 2 * st.hmg) + '×' + (148.5 - 2 * st.hmg) + ' mm · no border · scan: ' + SCANS.find((x) => x[0] === st.hscan)[1].toLowerCase() + ' · 300 dpi' : isId ? 'A4 portrait · front and back at ' + st.idw + '×' + st.idh + ' mm each · scan: ' + (ID_SCANS.find((x) => x[0] === (st.idscan || 'off')) || SCANS[0])[1].toLowerCase() + ' · 300 dpi' : hasSrc ? 'A4 ' + (A.land ? 'landscape' : 'portrait') + ' · image prints at about ' + A.mm[0] + '×' + A.mm[1] + ' mm · 300 dpi' : 'Choose an image to see the preview.',
       aPrint: () => { if (!this.hasA()) return this.notify('Add an image first.'); const r = this.renderA4(300); this.printCv(r.cv, r.W, r.H); },
       aDl: () => { if (!this.hasA()) return this.notify('Add an image first.'); const r = this.renderA4(300); r.cv.toBlob((b) => { const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'a4-print.jpg'; a.click(); }, 'image/jpeg', 0.95); },
       lang: st.lang, langOpts: [{ value: 'en', name: 'English' }, { value: 'hi', name: 'हिन्दी' }], setLang: (e) => { const k = e.target.value; try { localStorage.setItem('helper-lang', k); } catch (x) {} this.setState({ lang: k }); },

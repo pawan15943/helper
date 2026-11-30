@@ -6,6 +6,7 @@ use App\Http\Controllers\Controller;
 use App\Models\Category;
 use App\Models\MenuItem;
 use App\Models\Page;
+use App\Models\ServiceCategory;
 use App\Models\Tool;
 use Illuminate\Http\Request;
 
@@ -14,7 +15,7 @@ class QuickController extends Controller
 {
     private function model(string $kind): string
     {
-        return ['tool' => Tool::class, 'category' => Category::class, 'page' => Page::class, 'menu' => MenuItem::class][$kind] ?? abort(404);
+        return ['tool' => Tool::class, 'category' => Category::class, 'page' => Page::class, 'menu' => MenuItem::class, 'svc-category' => ServiceCategory::class][$kind] ?? abort(404);
     }
 
     public function toggle(string $kind, int $id)

@@ -8,10 +8,13 @@
     $desc = ($lang === 'hi' && !empty($meta['desc_hi'])) ? $meta['desc_hi'] : ($meta['desc_en'] ?? '');
     $canon = $base.($path === '/' ? '/' : $path);
     $image = $meta['image'] ?? setting('og_image');
-    $pageKey = $isTool ? $tool->slug : ($path === '/' ? 'home' : trim($path, '/'));
+    $pageKey = $meta['page_key'] ?? ($isTool ? $tool->slug : ($path === '/' ? 'home' : trim($path, '/')));
+    // pages with their own URL per language (/services/x and /hi/services/x): the URL decides the language
+    $alt = $meta['alternates'] ?? null;
+    if ($alt) $canon = $base.$alt[$lang];
 @endphp
 <!DOCTYPE html>
-<html lang="{{ $lang }}" @class(['is-tool' => $isTool]) data-theme="light">
+<html lang="{{ $lang }}" @class(['is-tool' => $isTool]) data-theme="light" @if ($alt) data-lang-fixed data-href-en="{{ url($alt['en']) }}" data-href-hi="{{ url($alt['hi']) }}" @endif>
 <head>
 <meta charset="utf-8">
 <meta name="csrf-token" content="{{ csrf_token() }}">
@@ -21,9 +24,15 @@
 @if (!empty($meta['keywords']))<meta name="keywords" content="{{ $meta['keywords'] }}">@endif
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="{{ $canon }}">
+@if ($alt)
+<link rel="alternate" hreflang="en" href="{{ $base.$alt['en'] }}">
+<link rel="alternate" hreflang="hi" href="{{ $base.$alt['hi'] }}">
+<link rel="alternate" hreflang="x-default" href="{{ $base.$alt['en'] }}">
+@else
 <link rel="alternate" hreflang="en" href="{{ $canon }}">
 <link rel="alternate" hreflang="hi" href="{{ $canon }}?lang=hi">
 <link rel="alternate" hreflang="x-default" href="{{ $canon }}">
+@endif
 <meta property="og:site_name" content="{{ $siteName }}">
 <meta property="og:type" content="website">
 <meta property="og:title" content="{{ $title }}">
@@ -45,6 +54,7 @@ try {
   var d = document.documentElement, q = new URLSearchParams(location.search).get('lang');
   if (q === 'hi' || q === 'en') localStorage.setItem('helper-lang', q);
   var l = localStorage.getItem('helper-lang'); if (l !== 'hi' && l !== 'en') l = d.lang === 'hi' ? 'hi' : 'en';
+  if (d.hasAttribute('data-lang-fixed')) { l = d.lang; localStorage.setItem('helper-lang', l); }
   d.lang = l;
   var t = localStorage.getItem('helper-theme');
   if (t !== 'dark' && t !== 'light') t = (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';

@@ -52,7 +52,7 @@ class ToolController extends Controller
     private function data(Request $r, ?int $id = null): array
     {
         $d = $r->validate([
-            'slug' => 'required|alpha_dash|unique:tools,slug'.($id ? ",$id" : ''),
+            'slug' => 'required|alpha_dash|not_in:admin,visit,sitemap,robots,up,services,hi,feedback|unique:tools,slug'.($id ? ",$id" : ''),
             'category_id' => 'nullable|exists:categories,id',
             'view' => 'nullable|string|max:100',
             'name_en' => 'required|string|max:150', 'name_hi' => 'nullable|string|max:150',

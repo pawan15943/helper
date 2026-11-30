@@ -1,0 +1,193 @@
+{
+  "slug": "ration-card",
+  "category": "identity-family",
+  "name_en": "Ration card: new card and add member (NFSA Rajasthan)",
+  "name_hi": "राशन कार्ड: नया कार्ड और नाम जोड़ना (खाद्य सुरक्षा)",
+  "aliases": "ration card, rashan card, ration card rajasthan, naya ration card, new ration card apply, ration card me naam jode, ration card name add, add member ration card, nfsa rajasthan, khadya suraksha, food security rajasthan, rrcc, राशन कार्ड, नया राशन कार्ड, राशन कार्ड में नाम जोड़ना, खाद्य सुरक्षा योजना, एनएफएसए",
+  "summary_en": "A ration card shows your family's details for the public distribution system in Rajasthan. Families listed under the National Food Security Act (NFSA) get subsidised grain from the ration shop. You can apply for a new card, add a family member, or ask for your name to be added to the NFSA list.",
+  "summary_hi": "राशन कार्ड राजस्थान में सार्वजनिक वितरण प्रणाली के लिए आपके परिवार की जानकारी दिखाता है। राष्ट्रीय खाद्य सुरक्षा अधिनियम (NFSA) की सूची में शामिल परिवारों को राशन की दुकान से सस्ता अनाज मिलता है। आप नया कार्ड, परिवार के सदस्य का नाम जोड़ने, या खाद्य सुरक्षा सूची में नाम जुड़वाने के लिए आवेदन कर सकते हैं।",
+  "documents_en": "Jan Aadhaar of the family (ration card details are linked with Jan Aadhaar)\nExisting ration card number, if you want to add a member\nDetails and ID of the member to be added\nProof of your NFSA category, if you are applying for food security (for example pension order or labour card)\nThe official site does not publish a full list; ask the e-Mitra operator for the current list before you go",
+  "documents_hi": "परिवार का जन आधार (राशन कार्ड की जानकारी जन आधार से जुड़ी होती है)\nसदस्य जोड़ना हो तो मौजूदा राशन कार्ड नंबर\nजोड़े जाने वाले सदस्य की जानकारी और पहचान पत्र\nखाद्य सुरक्षा के लिए आवेदन कर रहे हैं तो अपनी पात्रता श्रेणी का प्रमाण (जैसे पेंशन आदेश या श्रमिक कार्ड)\nआधिकारिक साइट पर पूरी सूची नहीं दी गई है; जाने से पहले ई-मित्र ऑपरेटर से मौजूदा सूची पूछ लें",
+  "fees_en": "The official site does not list a fee. Fees can differ; check the current fee on the e-Mitra portal or at the kiosk.",
+  "fees_hi": "आधिकारिक साइट पर शुल्क नहीं बताया गया है। शुल्क बदल सकता है; मौजूदा शुल्क ई-मित्र पोर्टल या कियोस्क पर पता करें।",
+  "time_en": "Fixed time limit under the Rajasthan Public Services Guarantee Act, 2011. The days are not shown online; ask at the office or e-Mitra.",
+  "time_hi": "राजस्थान लोक सेवा गारंटी अधिनियम, 2011 के तहत तय समय सीमा। दिन ऑनलाइन नहीं दिए गए; कार्यालय या ई-मित्र पर पूछें।",
+  "official_url": "https://food.rajasthan.gov.in/",
+  "source_name": "Food and Civil Supplies Department, Government of Rajasthan",
+  "meta_desc_en": "Apply for a new ration card or add a member in Rajasthan: NFSA eligibility, who is excluded, online and e-Mitra steps, status check and helpline.",
+  "meta_desc_hi": "राजस्थान में नया राशन कार्ड या नाम जोड़ने का आवेदन: खाद्य सुरक्षा पात्रता, कौन बाहर है, ऑनलाइन व ई-मित्र प्रक्रिया, स्टेटस और हेल्पलाइन।",
+  "sections": [
+    {
+      "type": "list",
+      "title_en": "Types of ration card in Rajasthan",
+      "title_hi": "राजस्थान में राशन कार्ड के प्रकार",
+      "body_en": "APL Blue: general families with two gas cylinders\nAPL Green: general families with one gas cylinder\nBPL Dark Pink: BPL families chosen by Gram Sabha or the urban body\nState BPL Dark Green: State BPL families chosen the same way\nAntyodaya Yellow: Antyodaya families chosen the same way",
+      "body_hi": "एपीएल नीला: दो गैस सिलेंडर वाले सामान्य परिवार\nएपीएल हरा: एक गैस सिलेंडर वाले सामान्य परिवार\nबीपीएल गहरा गुलाबी: ग्राम सभा या नगर निकाय द्वारा चुने गए बीपीएल परिवार\nस्टेट बीपीएल गहरा हरा: इसी तरह चुने गए स्टेट बीपीएल परिवार\nअंत्योदय पीला: इसी तरह चुने गए अंत्योदय परिवार"
+    },
+    {
+      "type": "list",
+      "title_en": "Who can get food security (NFSA)",
+      "title_hi": "खाद्य सुरक्षा (NFSA) किसे मिल सकती है",
+      "body_en": "The department lists 44 groups that can be included, such as:\nAntyodaya, BPL and State BPL families\nOld age, widow, single woman and disability pension holders\nLandless, marginal and small farmers in villages\nSahariya and Kathodi tribal families\nConstruction workers, street vendors, rickshaw pullers, porters and domestic workers\nWaste pickers and slum families in towns\nTransgender persons, single women and elderly couples with no children",
+      "body_hi": "विभाग ने 44 श्रेणियां बताई हैं जिन्हें शामिल किया जा सकता है, जैसे:\nअंत्योदय, बीपीएल और स्टेट बीपीएल परिवार\nवृद्धावस्था, विधवा, एकल नारी और विशेष योग्यजन पेंशन पाने वाले\nगांव के भूमिहीन, सीमांत और लघु किसान\nसहरिया और कथौड़ी जनजाति के परिवार\nनिर्माण श्रमिक, स्ट्रीट वेंडर, रिक्शा चालक, कुली और घरेलू कामगार\nशहर के कचरा बीनने वाले और कच्ची बस्ती के परिवार\nट्रांसजेंडर, एकल महिलाएं और निःसंतान बुजुर्ग दंपती"
+    },
+    {
+      "type": "list",
+      "title_en": "Who cannot get food security (NFSA)",
+      "title_hi": "किसे खाद्य सुरक्षा नहीं मिलेगी",
+      "body_en": "A family member pays income tax\nA member is a regular government or semi-government employee, or gets a pension above Rs 1 lakh a year\nA member owns a four-wheeler (a tractor or one commercial vehicle for livelihood is allowed)\nThe family has more land than the small farmer limit\nTotal family income is above Rs 1 lakh a year\nA pucca house over 2,000 sq ft in a village\nPucca property over 1,000 sq ft in a municipal corporation or council area, or over 1,500 sq ft in a municipality area (slums excluded)",
+      "body_hi": "परिवार का कोई सदस्य आयकर देता है\nकोई सदस्य नियमित सरकारी या अर्ध-सरकारी कर्मचारी है, या साल में 1 लाख रुपये से ज़्यादा पेंशन पाता है\nकिसी सदस्य के पास चार पहिया वाहन है (ट्रैक्टर या रोज़ी-रोटी के लिए एक व्यावसायिक वाहन छूट में है)\nपरिवार के पास लघु किसान की सीमा से ज़्यादा ज़मीन है\nपरिवार की कुल आय साल में 1 लाख रुपये से ज़्यादा है\nगांव में 2,000 वर्ग फुट से बड़ा पक्का मकान\nनगर निगम या परिषद क्षेत्र में 1,000 वर्ग फुट से बड़ी, या नगरपालिका क्षेत्र में 1,500 वर्ग फुट से बड़ी पक्की संपत्ति (कच्ची बस्ती छोड़कर)"
+    },
+    {
+      "type": "steps",
+      "group_en": "How to apply",
+      "group_hi": "आवेदन कैसे करें",
+      "title_en": "Online (rrcc portal / SSO)",
+      "title_hi": "ऑनलाइन (rrcc पोर्टल / SSO)",
+      "body_en": "To add a member: open rrcc.rajasthan.gov.in and choose the form to add a new member to a ration card\nSelect your district and enter your ration card number\nFill in the new member's details and upload the papers asked for\nSubmit and note the application number\nFor food security (NFSA): use the NFSA application form on the same portal\nFor a brand new ration card: the department links the application to sso.rajasthan.gov.in; log in with your SSO ID and follow the ration card option",
+      "body_hi": "सदस्य जोड़ने के लिए: rrcc.rajasthan.gov.in खोलें और राशन कार्ड में नया सदस्य जोड़ने का फॉर्म चुनें\nअपना ज़िला चुनें और राशन कार्ड नंबर डालें\nनए सदस्य की जानकारी भरें और मांगे गए कागज़ अपलोड करें\nसबमिट करें और आवेदन नंबर लिख लें\nखाद्य सुरक्षा (NFSA) के लिए: इसी पोर्टल पर NFSA आवेदन फॉर्म भरें\nबिल्कुल नए राशन कार्ड के लिए: विभाग ने आवेदन sso.rajasthan.gov.in से जोड़ा है; अपनी SSO आईडी से लॉगिन करके राशन कार्ड विकल्प चुनें"
+    },
+    {
+      "type": "steps",
+      "group_en": "How to apply",
+      "group_hi": "आवेदन कैसे करें",
+      "title_en": "At an e-Mitra centre",
+      "title_hi": "ई-मित्र केंद्र पर",
+      "body_en": "Go to the nearest e-Mitra or CSC with your Jan Aadhaar and papers\nTell the operator if you want a new card, a member added, or an NFSA application\nThe department has a form for making or changing a ration card through e-Mitra or CSC; the operator fills it online\nCheck names and details before final submit\nPay the fee and take the receipt with the form number",
+      "body_hi": "जन आधार और कागज़ लेकर नज़दीकी ई-मित्र या CSC पर जाएं\nऑपरेटर को बताएं कि नया कार्ड, सदस्य जोड़ना या NFSA आवेदन करना है\nविभाग का ई-मित्र / CSC से राशन कार्ड बनवाने या संशोधन का फॉर्म है; ऑपरेटर इसे ऑनलाइन भरेगा\nअंतिम सबमिट से पहले नाम और जानकारी जांच लें\nशुल्क दें और फॉर्म नंबर वाली रसीद लें"
+    },
+    {
+      "type": "text",
+      "title_en": "Check your application status",
+      "title_hi": "आवेदन की स्थिति देखें",
+      "body_en": "On food.rajasthan.gov.in, open Reports, then Ration Card Application Status, and enter your ration card number or form number. The same page has a link to download the ration card.\n\nFor an add-member or NFSA application made on rrcc.rajasthan.gov.in, use the status options on that portal.\n\nIn villages the card is issued by the Vikas Adhikari of the Panchayat Samiti. In towns it is the Executive Officer or Commissioner of the urban body.",
+      "body_hi": "food.rajasthan.gov.in पर रिपोर्ट में जाकर राशन कार्ड आवेदन स्थिति खोलें और राशन कार्ड नंबर या फॉर्म नंबर डालें। इसी पेज पर राशन कार्ड डाउनलोड करने का लिंक भी है।\n\nrrcc.rajasthan.gov.in पर किए गए सदस्य जोड़ने या NFSA आवेदन की स्थिति उसी पोर्टल के स्टेटस विकल्प से देखें।\n\nगांवों में राशन कार्ड पंचायत समिति के विकास अधिकारी जारी करते हैं। शहरों में नगर निकाय के अधिशासी अधिकारी या आयुक्त जारी करते हैं।"
+    },
+    {
+      "type": "note",
+      "title_en": "Helpline",
+      "title_hi": "हेल्पलाइन",
+      "body_en": "Food department helpline 14445 or toll-free 1800-180-6030. Office number 0141-2227352 during working hours. Complaints can also be filed on Rajasthan Sampark.",
+      "body_hi": "खाद्य विभाग हेल्पलाइन 14445 या टोल-फ्री 1800-180-6030। कार्यालय समय में 0141-2227352। शिकायत राजस्थान संपर्क पोर्टल पर भी कर सकते हैं।"
+    },
+    {
+      "type": "links",
+      "title_en": "Official links",
+      "title_hi": "आधिकारिक लिंक",
+      "body_en": "Food Department portal | https://food.rajasthan.gov.in/\nRation card types and issuing officers | https://food.rajasthan.gov.in/RationCard.aspx\nRation card application status | https://food.rajasthan.gov.in/Form_Status.aspx\nApplication forms | https://food.rajasthan.gov.in/Form_Download.aspx\nRation card portal (NFSA, add member, give-up) | https://rrcc.rajasthan.gov.in/\nAdd a new member to ration card | https://rrcc.rajasthan.gov.in/NameAddRC.aspx\nNFSA application form | https://rrcc.rajasthan.gov.in/NfsaApplication.aspx\nSSO Rajasthan login | https://sso.rajasthan.gov.in/signin",
+      "body_hi": "खाद्य विभाग पोर्टल | https://food.rajasthan.gov.in/\nराशन कार्ड के प्रकार और जारी करने वाले अधिकारी | https://food.rajasthan.gov.in/RationCard.aspx\nराशन कार्ड आवेदन स्थिति | https://food.rajasthan.gov.in/Form_Status.aspx\nआवेदन फॉर्म | https://food.rajasthan.gov.in/Form_Download.aspx\nराशन कार्ड पोर्टल (NFSA, नाम जोड़ना, गिव-अप) | https://rrcc.rajasthan.gov.in/\nराशन कार्ड में नया सदस्य जोड़ें | https://rrcc.rajasthan.gov.in/NameAddRC.aspx\nखाद्य सुरक्षा आवेदन फॉर्म | https://rrcc.rajasthan.gov.in/NfsaApplication.aspx\nSSO राजस्थान लॉगिन | https://sso.rajasthan.gov.in/signin"
+    }
+  ],
+  "faqs": [
+    {
+      "q_en": "Is having a ration card the same as getting NFSA wheat?",
+      "q_hi": "क्या राशन कार्ड होने का मतलब खाद्य सुरक्षा का गेहूं मिलना है?",
+      "a_en": "No. You get subsidised grain only if your family is in the NFSA list. If you are not, apply separately for NFSA on the rrcc portal or at e-Mitra.",
+      "a_hi": "नहीं। सस्ता अनाज तभी मिलता है जब आपका परिवार खाद्य सुरक्षा (NFSA) सूची में हो। नहीं है तो rrcc पोर्टल या ई-मित्र पर NFSA के लिए अलग से आवेदन करें।",
+      "basis": "Official food.rajasthan.gov.in and rrcc portal; YouTube video titles on NFSA name addition"
+    },
+    {
+      "q_en": "How do I add my newborn child or new wife to the ration card?",
+      "q_hi": "नवजात बच्चे या शादी के बाद पत्नी का नाम राशन कार्ड में कैसे जोड़ें?",
+      "a_en": "Use the add new member form on rrcc.rajasthan.gov.in or visit e-Mitra. Select your district, enter the ration card number and fill the member's details.",
+      "a_hi": "rrcc.rajasthan.gov.in पर नया सदस्य जोड़ने का फॉर्म भरें या ई-मित्र पर जाएं। अपना ज़िला चुनें, राशन कार्ड नंबर डालें और सदस्य की जानकारी भरें।",
+      "basis": "Official rrcc portal; YouTube video descriptions (child and wife name addition)"
+    },
+    {
+      "q_en": "Who cannot get food security in Rajasthan?",
+      "q_hi": "राजस्थान में किसे खाद्य सुरक्षा नहीं मिलती?",
+      "a_en": "Families with an income tax payer, a regular government employee, a four-wheeler, family income above Rs 1 lakh a year, or a big pucca house are excluded. See the full list above.",
+      "a_hi": "जिन परिवारों में आयकर दाता, नियमित सरकारी कर्मचारी, चार पहिया वाहन, सालाना 1 लाख रुपये से ज़्यादा आय या बड़ा पक्का मकान हो, वे बाहर हैं। पूरी सूची ऊपर देखें।",
+      "basis": "Official rrcc portal exclusion list"
+    },
+    {
+      "q_en": "How can I check my ration card application status?",
+      "q_hi": "राशन कार्ड आवेदन की स्थिति कैसे देखें?",
+      "a_en": "Open Ration Card Application Status on food.rajasthan.gov.in and enter your ration card number or form number.",
+      "a_hi": "food.rajasthan.gov.in पर राशन कार्ड आवेदन स्थिति खोलें और राशन कार्ड नंबर या फॉर्म नंबर डालें।",
+      "basis": "Official food.rajasthan.gov.in status page; People commonly search this"
+    },
+    {
+      "q_en": "Can I leave NFSA if I no longer need free grain?",
+      "q_hi": "अगर मुफ्त अनाज की ज़रूरत नहीं है तो क्या NFSA छोड़ सकते हैं?",
+      "a_en": "Yes. The department runs a Give-Up campaign; you can apply on the rrcc portal and check its status there.",
+      "a_hi": "हाँ। विभाग 'गिव-अप' अभियान चलाता है; आप rrcc पोर्टल पर आवेदन करके वहीं स्टेटस देख सकते हैं।",
+      "basis": "Official rrcc and food.rajasthan.gov.in pages"
+    },
+    {
+      "q_en": "Whom do I call if my ration card work is stuck?",
+      "q_hi": "राशन कार्ड का काम अटक जाए तो किसे फोन करें?",
+      "a_en": "Call 14445 or toll-free 1800-180-6030. You can also file a complaint on Rajasthan Sampark.",
+      "a_hi": "14445 या टोल-फ्री 1800-180-6030 पर फोन करें। राजस्थान संपर्क पर शिकायत भी दर्ज कर सकते हैं।",
+      "basis": "Official food.rajasthan.gov.in contact details"
+    }
+  ],
+  "video": {
+    "youtube_id": "eaSFOC43Ru8",
+    "title": "Ration Card Me Name Kaise Jode Online 2026 | Add New Member in Ration Card | Ration Card Name Jode",
+    "channel": "E-Mitra Help Video",
+    "published": "2026-05",
+    "views": "52,232 (seen 22 Oct 2026); 562 likes",
+    "why": "Comments not readable (YouTube loads them with JavaScript). Picked for a recent upload (May 2026) after the new add-member portal, high views and likes for a 2026 Rajasthan add-member video, a Rajasthan e-Mitra focused channel, and a short 5-minute step-by-step. ID verified with oEmbed."
+  },
+  "videos_alt": [
+    {
+      "youtube_id": "xaVphqA9FWI",
+      "title": "Apply For New Ration Card online 2025 Rajasthan || New Ration Card Online Apply Kaise Kare 2025",
+      "channel": "Emitra Training Course",
+      "published": "2023-11",
+      "views": "187,080; 2,679 likes",
+      "why": "Comments not readable. Covers a brand new Rajasthan ration card through e-Mitra; most viewed and liked option, but uploaded Nov 2023 (title updated to 2025), so screens may be older. ID verified with oEmbed."
+    }
+  ],
+  "facts": [
+    {
+      "fact": "Card types: APL Blue (two cylinders), APL Green (one cylinder), BPL Dark Pink, State BPL Dark Green, Antyodaya Yellow",
+      "url": "https://food.rajasthan.gov.in/RationCard.aspx"
+    },
+    {
+      "fact": "Ration card issue under Rajasthan Lok Seva Guarantee Act 2011; issuing officers include Vikas Adhikari (rural) and Nagarpalika EO/Commissioner (urban); days not stated on page",
+      "url": "https://food.rajasthan.gov.in/RationCard.aspx"
+    },
+    {
+      "fact": "New ration card link points to sso.rajasthan.gov.in; NFSA application at rrcc.rajasthan.gov.in; Give-Up campaign; helpline 14445, toll-free 1800-180-6030, 0141-2227352",
+      "url": "https://food.rajasthan.gov.in/"
+    },
+    {
+      "fact": "Status check by ration card number or form number; link to download ration card and NOC",
+      "url": "https://food.rajasthan.gov.in/Form_Status.aspx"
+    },
+    {
+      "fact": "Form for making/amending ration card through e-Mitra/CSC and NFSA name-addition form exist",
+      "url": "https://food.rajasthan.gov.in/Form_Download.aspx"
+    },
+    {
+      "fact": "rrcc portal: NFSA application and status, add new member form and status, Give-Up; 44 inclusion categories; exclusion criteria A-H (income tax, govt employee/pension >1 lakh, four-wheeler, land above small farmer, income >1 lakh, house sizes 2000/1000/1500 sq ft)",
+      "url": "https://rrcc.rajasthan.gov.in/"
+    },
+    {
+      "fact": "Add member form asks district and ration card number",
+      "url": "https://rrcc.rajasthan.gov.in/NameAddRC.aspx"
+    },
+    {
+      "fact": "NFSA application form asks district and ration card number",
+      "url": "https://rrcc.rajasthan.gov.in/NfsaApplication.aspx"
+    },
+    {
+      "fact": "NFSA/ration card number in Jan Aadhaar comes from ration services (linkage)",
+      "url": "https://janaadhaar.rajasthan.gov.in/content/raj/janaadhaar/en/faqs1.html"
+    },
+    {
+      "fact": "NFSA application page lists circular on benefits via Jan Aadhaar (05/04/2022) and new guidelines for adding names (11.04.2022)",
+      "url": "https://food.rajasthan.gov.in/NFSA_Application.aspx"
+    }
+  ],
+  "uncertain": [
+    "Official document list for new ration card / add member not found (forms are scanned PDFs that could not be read); documents section is general",
+    "Fee for ration card services at e-Mitra not found on official pages",
+    "Notified time limit in days not shown on official page (a 2011 news report said 7 days for a new card; not confirmed on an official page)",
+    "Exact SSO menu path for a brand new ration card not confirmed; food site only links to sso.rajasthan.gov.in",
+    "Whether NFSA name addition is open at all times or only in campaigns is not stated on official pages",
+    "Grain quantity per person/family not taken from an official Rajasthan page, so left out"
+  ]
+}

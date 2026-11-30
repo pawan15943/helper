@@ -1,0 +1,185 @@
+{
+  "slug": "shramik-card",
+  "category": "pension-schemes",
+  "name_en": "Construction worker registration (Shramik card / BOCW)",
+  "name_hi": "श्रमिक कार्ड (निर्माण श्रमिक पंजीयन)",
+  "aliases": "shramik card, shramik diary, labour card rajasthan, majdur card, mazdoor card, nirman shramik card, nirman shramik panjiyan, bocw registration, construction worker registration, labour diary, hitadhikari panjiyan, ldms, श्रमिक कार्ड, श्रमिक डायरी, मजदूर कार्ड, लेबर कार्ड, निर्माण श्रमिक पंजीयन, हिताधिकारी पंजीयन",
+  "summary_en": "Building and construction workers in Rajasthan can register as beneficiaries (hitadhikari) with the Building and Other Construction Workers Welfare Board. After registration they get a Shramik card/diary and can apply for board schemes such as scholarship for children, Shubhshakti, maternity help, housing, toolkit, and help on death or injury. Registration is done online on the LDMS portal through SSO or at an e-Mitra.",
+  "summary_hi": "राजस्थान के भवन व अन्य निर्माण श्रमिक, भवन एवं अन्य संनिर्माण श्रमिक कल्याण मण्डल में हिताधिकारी के रूप में पंजीयन करा सकते हैं। पंजीयन के बाद श्रमिक कार्ड/डायरी मिलती है और मण्डल की योजनाओं – जैसे बच्चों की छात्रवृत्ति, शुभशक्ति, प्रसूति सहायता, आवास, औजार/टूलकिट, मृत्यु या घायल होने पर सहायता – में आवेदन कर सकते हैं। पंजीयन SSO से LDMS पोर्टल पर या ई-मित्र पर ऑनलाइन होता है।",
+  "documents_en": "Jan Aadhaar card and Aadhaar number of the worker\nRecent colour passport-size photo\nAge proof: school certificate, birth certificate from the birth-death registrar, or certificate from a medical officer\nConstruction worker certificate showing at least 90 days of building work in the last 12 months, signed by the employer/contractor, or the head/secretary of a registered construction workers' union, or the Panchayat executive officer, or the area labour inspector\nDetails of employers of the last 12 months, family members and nominee\nMobile number; ESI/EPF number and BPL/NFSA number if you have them",
+  "documents_hi": "श्रमिक का जन आधार कार्ड और आधार नंबर\nहाल की रंगीन पासपोर्ट साइज़ फोटो\nआयु प्रमाण: स्कूल का प्रमाण पत्र, जन्म-मृत्यु रजिस्ट्रार का प्रमाण पत्र, या चिकित्सा अधिकारी का प्रमाण पत्र\nनिर्माण श्रमिक होने का प्रमाण पत्र, जिसमें पिछले 12 महीनों में कम से कम 90 दिन निर्माण कार्य लिखा हो – नियोजक/ठेकेदार, या पंजीकृत निर्माण श्रमिक यूनियन के अध्यक्ष/महामंत्री, या पंचायत के कार्यकारी अधिकारी, या क्षेत्र के श्रम निरीक्षक द्वारा हस्ताक्षरित\nपिछले 12 महीनों के नियोजकों, परिवार के सदस्यों और नामित (नॉमिनी) का विवरण\nमोबाइल नंबर; ईएसआई/ईपीएफ नंबर और बीपीएल/एनएफएसए नंबर (यदि हो)",
+  "fees_en": "The official application form says a registration fee of ₹25. The worker also pays a contribution of ₹1 a month; ₹60 can be paid at once for 5 years (workers aged 56–59 pay only for 4 to 1 years). An e-Mitra kiosk may take a service charge; check it at the kiosk.",
+  "fees_hi": "आधिकारिक आवेदन फॉर्म में पंजीयन शुल्क ₹25 बताया गया है। साथ ही श्रमिक को ₹1 प्रति माह अंशदान देना होता है; 5 साल के लिए ₹60 एक साथ जमा हो सकते हैं (56–59 वर्ष के श्रमिक केवल 4 से 1 वर्ष का अंशदान देंगे)। ई-मित्र कियोस्क सेवा शुल्क ले सकता है; कियोस्क पर पूछें।",
+  "time_en": "No fixed time is published for a new registration. A 2024 board order says renewal applications must be decided within 30 days.",
+  "time_hi": "नए पंजीयन का कोई निश्चित समय प्रकाशित नहीं है। मण्डल के 2024 के आदेश के अनुसार नवीनीकरण आवेदनों का निस्तारण 30 दिन में करना है।",
+  "official_url": "https://ldms.rajasthan.gov.in/",
+  "source_name": "LDMS portal, Labour Department / BOCW Welfare Board, Govt of Rajasthan",
+  "meta_desc_en": "Rajasthan Shramik card (BOCW construction worker registration): eligibility, 90-day work proof, fee, how to apply on LDMS/e-Mitra, status and renewal.",
+  "meta_desc_hi": "राजस्थान श्रमिक कार्ड (निर्माण श्रमिक पंजीयन): पात्रता, 90 दिन कार्य प्रमाण, शुल्क, LDMS/ई-मित्र से आवेदन, स्थिति व नवीनीकरण।",
+  "sections": [
+    {
+      "type": "list",
+      "title_en": "Benefits of registration",
+      "title_hi": "पंजीयन के लाभ",
+      "body_en": "You become a registered beneficiary (hitadhikari) of the BOCW Welfare Board\nYou can apply for board schemes, for example:\nNirman Shramik Shiksha va Kaushal Vikas Yojana (scholarship for children)\nShubhshakti Yojana\nPrasuti Sahayata Yojana (maternity help)\nNirman Shramik Sulabhya Awas Yojana (housing)\nAuzar/Toolkit Sahayata Yojana\nHelp on normal or accidental death or injury\nHelp for silicosis-affected beneficiaries\nNirman Shramik Jeevan va Bhavishya Suraksha Yojana",
+      "body_hi": "आप भवन एवं अन्य संनिर्माण श्रमिक कल्याण मण्डल के पंजीकृत हिताधिकारी बन जाते हैं\nआप मण्डल की योजनाओं में आवेदन कर सकते हैं, जैसे:\nनिर्माण श्रमिक शिक्षा व कौशल विकास योजना (बच्चों की छात्रवृत्ति)\nशुभशक्ति योजना\nप्रसूति सहायता योजना\nनिर्माण श्रमिक सुलभ्य आवास योजना\nनिर्माण श्रमिक औजार/टूलकिट सहायता योजना\nसामान्य या दुर्घटना में मृत्यु या घायल होने पर सहायता\nसिलिकोसिस पीड़ित हिताधिकारियों हेतु सहायता\nनिर्माण श्रमिक जीवन व भविष्य सुरक्षा योजना"
+    },
+    {
+      "type": "list",
+      "title_en": "Who can apply",
+      "title_hi": "कौन आवेदन कर सकता है",
+      "body_en": "A building or construction worker who is 18 years or older but not yet 60\nWho has done building or other construction work for at least 90 days in the last 12 months\nThe worker applies in his or her own name (children get benefits through the parent's registration)\nPeople who did not do construction work (for example a student) cannot register as construction workers",
+      "body_hi": "भवन या अन्य निर्माण कार्य करने वाला श्रमिक, जिसकी आयु 18 वर्ष या अधिक हो पर 60 वर्ष पूरी न हुई हो\nजिसने पिछले 12 महीनों में कम से कम 90 दिन भवन या अन्य निर्माण कार्य किया हो\nश्रमिक अपने नाम से आवेदन करता है (बच्चों को लाभ माता-पिता के पंजीयन से मिलता है)\nजिन्होंने निर्माण कार्य नहीं किया (जैसे विद्यार्थी), वे निर्माण श्रमिक के रूप में पंजीयन नहीं करा सकते"
+    },
+    {
+      "type": "steps",
+      "group_en": "How to apply",
+      "group_hi": "आवेदन कैसे करें",
+      "title_en": "Online (SSO / LDMS)",
+      "title_hi": "ऑनलाइन (SSO / LDMS)",
+      "body_en": "Log in at sso.rajasthan.gov.in (register first if you have no SSO ID)\nOpen the LDMS app from the SSO dashboard\nClick 'BOCW Welfare Board' in the left menu, then 'Beneficiary Registration'\nFill basic details, present and permanent address, other details (category, date of birth, Aadhaar), employers of the last 12 months, family details and nominee\nAttach your photo, age proof and the construction worker (90 days) certificate, choose the labour office and tick the declaration\nSubmit and save the application number\nIf the office asks for a clarification, log in and answer it with the needed upload\nWhen the office sends the application for payment, pay the contribution online ('Make Payment')",
+      "body_hi": "sso.rajasthan.gov.in पर लॉगिन करें (SSO आईडी न हो तो पहले रजिस्टर करें)\nSSO डैशबोर्ड से LDMS ऐप खोलें\nबाएं मेन्यू में 'BOCW Welfare Board' और फिर 'Beneficiary Registration' पर क्लिक करें\nमूल विवरण, वर्तमान व स्थाई पता, अन्य विवरण (वर्ग, जन्म तिथि, आधार), पिछले 12 महीनों के नियोजक, परिवार का विवरण और नॉमिनी भरें\nफोटो, आयु प्रमाण और निर्माण श्रमिक (90 दिन) प्रमाण पत्र लगाएं, श्रम कार्यालय चुनें और घोषणा पर टिक करें\nआवेदन जमा करें और आवेदन संख्या सहेज कर रखें\nकार्यालय स्पष्टीकरण मांगे तो लॉगिन करके ज़रूरी दस्तावेज़ के साथ जवाब दें\nकार्यालय आवेदन भुगतान के लिए भेजे तो अंशदान ऑनलाइन ('Make Payment') जमा करें"
+    },
+    {
+      "type": "steps",
+      "group_en": "How to apply",
+      "group_hi": "आवेदन कैसे करें",
+      "title_en": "At an e-Mitra centre",
+      "title_hi": "ई-मित्र केंद्र पर",
+      "body_en": "Get the construction worker (90 days) certificate signed first, on the official form\nGo to an e-Mitra kiosk with Jan Aadhaar, Aadhaar, photo, age proof and the certificate\nThe operator logs in to LDMS with the e-Mitra login and fills the beneficiary registration form\nCheck your name, address, date of birth and mobile number before submitting\nKeep the receipt with the application number\nLater, after approval for payment, pay the contribution at e-Mitra or online",
+      "body_hi": "पहले आधिकारिक फॉर्म पर निर्माण श्रमिक (90 दिन) प्रमाण पत्र पर हस्ताक्षर करवाएं\nजन आधार, आधार, फोटो, आयु प्रमाण और प्रमाण पत्र लेकर ई-मित्र कियोस्क पर जाएं\nऑपरेटर ई-मित्र लॉगिन से LDMS खोलकर हिताधिकारी पंजीयन फॉर्म भरेगा\nजमा करने से पहले नाम, पता, जन्म तिथि और मोबाइल नंबर जांच लें\nआवेदन संख्या वाली रसीद संभाल कर रखें\nबाद में भुगतान के लिए स्वीकृति आने पर अंशदान ई-मित्र या ऑनलाइन जमा करें"
+    },
+    {
+      "type": "text",
+      "title_en": "Check status, KYC and renewal",
+      "title_hi": "स्थिति, केवाईसी और नवीनीकरण",
+      "body_en": "On the LDMS home page (ldms.rajasthan.gov.in) use 'Verify Registration No./ Licence No./ Application Status' to check your application or registration number. After logging in, you can also open your application and see its full history.\n\nThe LDMS portal also has a 'Beneficiary KYC' link for registered workers.\n\nRegistration has to be renewed. Renewal is done on LDMS (see the 'Beneficiary Renewal' manual on the home page). A 2024 board order asks offices to decide renewal applications within 30 days.",
+      "body_hi": "LDMS होम पेज (ldms.rajasthan.gov.in) पर 'Verify Registration No./ Licence No./ Application Status' से अपने आवेदन या पंजीयन नंबर की स्थिति देखें। लॉगिन करके भी आवेदन खोलकर उसका पूरा विवरण देख सकते हैं।\n\nपंजीकृत श्रमिकों के लिए LDMS पोर्टल पर 'Beneficiary KYC' लिंक भी है।\n\nपंजीयन का नवीनीकरण कराना होता है। नवीनीकरण LDMS पर होता है (होम पेज पर 'Beneficiary Renewal' मैनुअल देखें)। मण्डल के 2024 के आदेश में कार्यालयों को नवीनीकरण आवेदन 30 दिन में निपटाने को कहा गया है।"
+    },
+    {
+      "type": "list",
+      "title_en": "Help and contact",
+      "title_hi": "सहायता और संपर्क",
+      "body_en": "LDMS helpline: 0141-2450793 (weekdays, 10 AM to 6 PM)\nEmail: labour.support@rajasthan.gov.in\nYour district labour office for rejected applications and appeals",
+      "body_hi": "LDMS हेल्पलाइन: 0141-2450793 (कार्यदिवस, सुबह 10 से शाम 6 बजे)\nईमेल: labour.support@rajasthan.gov.in\nआवेदन अस्वीकृत होने या अपील के लिए अपना जिला श्रम कार्यालय"
+    },
+    {
+      "type": "links",
+      "title_en": "Official links",
+      "title_hi": "आधिकारिक लिंक",
+      "body_en": "LDMS portal | https://ldms.rajasthan.gov.in/\nBeneficiary registration manual (PDF) | https://ldms.rajasthan.gov.in/UserManual/BOCW_Beneficiary_Registration.pdf\nBeneficiary KYC | https://ldms.rajasthan.gov.in/BeneficiaryKYC.aspx\nBeneficiary registration form (PDF) | https://labour.rajasthan.gov.in/Documents/BeneficiaryRegistrationApplicationForm.pdf\nBOCW schemes list | https://labour.rajasthan.gov.in/Schemes.aspx\nSSO Rajasthan | https://sso.rajasthan.gov.in/signin\ne-Mitra portal | https://emitra.rajasthan.gov.in/",
+      "body_hi": "LDMS पोर्टल | https://ldms.rajasthan.gov.in/\nहिताधिकारी पंजीयन मैनुअल (PDF) | https://ldms.rajasthan.gov.in/UserManual/BOCW_Beneficiary_Registration.pdf\nहिताधिकारी केवाईसी | https://ldms.rajasthan.gov.in/BeneficiaryKYC.aspx\nहिताधिकारी पंजीयन आवेदन फॉर्म (PDF) | https://labour.rajasthan.gov.in/Documents/BeneficiaryRegistrationApplicationForm.pdf\nमण्डल की योजनाओं की सूची | https://labour.rajasthan.gov.in/Schemes.aspx\nएसएसओ राजस्थान | https://sso.rajasthan.gov.in/signin\nई-मित्र पोर्टल | https://emitra.rajasthan.gov.in/"
+    }
+  ],
+  "faqs": [
+    {
+      "q_en": "Is the Shramik card made in the student's name or the father's name?",
+      "q_hi": "श्रमिक डायरी विद्यार्थी के नाम बनती है या पिता के नाम?",
+      "a_en": "It is made in the name of the construction worker, usually the parent. Children then apply for schemes like the scholarship through the parent's registration.",
+      "a_hi": "यह निर्माण श्रमिक के नाम बनती है, आम तौर पर माता या पिता के। बच्चे फिर माता-पिता के पंजीयन से छात्रवृत्ति जैसी योजनाओं में आवेदन करते हैं।",
+      "basis": "YouTube comments (Kh3rAX4DHjA) + BOCW Act s.12 / schemes list"
+    },
+    {
+      "q_en": "Can a security guard or private teacher make a Shramik card?",
+      "q_hi": "क्या सिक्योरिटी गार्ड या प्राइवेट टीचर श्रमिक कार्ड बनवा सकते हैं?",
+      "a_en": "Only people who did building or other construction work for at least 90 days in the last 12 months can register. Other jobs do not qualify for this registration.",
+      "a_hi": "केवल वे लोग पंजीयन करा सकते हैं जिन्होंने पिछले 12 महीनों में कम से कम 90 दिन भवन या अन्य निर्माण कार्य किया हो। अन्य कामों के लिए यह पंजीयन नहीं है।",
+      "basis": "YouTube comments (Kh3rAX4DHjA) + BOCW Act s.12"
+    },
+    {
+      "q_en": "What documents are needed and is an offline form also required?",
+      "q_hi": "कौन से दस्तावेज़ लगते हैं और क्या ऑफलाइन फॉर्म भी भरना होगा?",
+      "a_en": "You need Jan Aadhaar, Aadhaar, photo, age proof and the 90-day construction worker certificate. The certificate is filled on the official form and signed by the employer, a registered union, the Panchayat officer or the labour inspector, then uploaded online.",
+      "a_hi": "जन आधार, आधार, फोटो, आयु प्रमाण और 90 दिन का निर्माण श्रमिक प्रमाण पत्र लगता है। प्रमाण पत्र आधिकारिक फॉर्म पर नियोजक, पंजीकृत यूनियन, पंचायत अधिकारी या श्रम निरीक्षक से हस्ताक्षर करवाकर ऑनलाइन अपलोड होता है।",
+      "basis": "YouTube comments (Kh3rAX4DHjA) + official registration form and LDMS manual"
+    },
+    {
+      "q_en": "How much does it cost?",
+      "q_hi": "इसमें कितना खर्च आता है?",
+      "a_en": "The official form shows a ₹25 registration fee. Contribution is ₹1 a month, and ₹60 can be paid at once for 5 years. An e-Mitra may also take a service charge.",
+      "a_hi": "आधिकारिक फॉर्म में ₹25 पंजीयन शुल्क दिखाया गया है। अंशदान ₹1 प्रति माह है और 5 साल के लिए ₹60 एक साथ जमा हो सकते हैं। ई-मित्र सेवा शुल्क भी ले सकता है।",
+      "basis": "People also ask + official form and 2015 notification"
+    },
+    {
+      "q_en": "My Shramik diary was rejected. What can I do?",
+      "q_hi": "मेरी श्रमिक डायरी रिजेक्ट हो गई है। अब क्या करें?",
+      "a_en": "Check the reason in your LDMS login. The labour department has rules for appeals against rejected registrations within a set period, so contact your district labour office quickly.",
+      "a_hi": "LDMS लॉगिन में अस्वीकृति का कारण देखें। निरस्त पंजीयन के विरुद्ध तय अवधि में अपील की व्यवस्था है, इसलिए जल्दी अपने जिला श्रम कार्यालय से संपर्क करें।",
+      "basis": "YouTube comments (Kh3rAX4DHjA, Jh57QVBwcdE) + BOCW circulars list"
+    },
+    {
+      "q_en": "How do I renew my Shramik card?",
+      "q_hi": "श्रमिक कार्ड का नवीनीकरण कैसे करें?",
+      "a_en": "Apply for renewal on the LDMS portal through SSO or at an e-Mitra. Offices are told to decide renewal applications within 30 days.",
+      "a_hi": "SSO से LDMS पोर्टल पर या ई-मित्र पर नवीनीकरण का आवेदन करें। कार्यालयों को नवीनीकरण आवेदन 30 दिन में निपटाने के निर्देश हैं।",
+      "basis": "YouTube comments (Jh57QVBwcdE) + LDMS renewal manual and 2024 board order"
+    },
+    {
+      "q_en": "How can I check my Shramik card status?",
+      "q_hi": "श्रमिक कार्ड की स्थिति कैसे देखें?",
+      "a_en": "On the LDMS home page, use 'Verify Registration No./ Licence No./ Application Status' and enter your number. You can also log in and open your application.",
+      "a_hi": "LDMS होम पेज पर 'Verify Registration No./ Licence No./ Application Status' में अपना नंबर डालें। लॉगिन करके भी आवेदन खोलकर देख सकते हैं।",
+      "basis": "People also ask + LDMS home page"
+    }
+  ],
+  "video": {
+    "youtube_id": "Jh57QVBwcdE",
+    "title": "श्रमिक कार्ड - Labour Card | Shramik Card kaise Banaen 2025 Mein | Shramik Card Online Apply 2025",
+    "channel": "E-Mitra Help Video",
+    "published": "2025-01",
+    "views": "31,035 views, 838 likes, 113 comments (22 Oct 2026)",
+    "why": "Comments were readable via YouTube's comment API: mostly thanks and 'useful information', plus questions on renewal, rejection and ward selection; no complaints that steps are wrong. Picked because it is Rajasthan-specific, recent (Jan 2025), and covers apply, status, payment, download, objection, renewal and scheme application in one video with chapters; channel has 436K subscribers."
+  },
+  "videos_alt": [
+    {
+      "youtube_id": "Kh3rAX4DHjA",
+      "title": "Shramik Card Kaise Banaye 2025 mein | Labour Card Online Apply 2025| Majdur Card Kaise Banaye 2025",
+      "channel": "Emitra Training Course",
+      "published": "2024-09",
+      "views": "103,185 views, 1,561 likes, 98 comments",
+      "why": "Most viewed Rajasthan e-Mitra walkthrough (Sep 2024); comments ask about documents, rejection and submit errors."
+    }
+  ],
+  "facts": [
+    {
+      "fact": "LDMS home page links Beneficiary Registration, Renewal and Scheme Application manuals, Beneficiary KYC, 'Verify Registration No./ Licence No./ Application Status', and Citizen/Department/e-Mitra logins; helpline 0141-2450793 weekdays 10 AM–6 PM, email labour.support@rajasthan.gov.in",
+      "url": "https://ldms.rajasthan.gov.in/"
+    },
+    {
+      "fact": "Registration steps: SSO login → LDMS → BOCW Welfare Board → Beneficiary Registration; fill basic, address, other details, employers of last 12 months, family details, nominee; attach photo, age proof, construction worker certificate; submit gets application number; district authority can seek clarification; then beneficiary pays contribution online",
+      "url": "https://ldms.rajasthan.gov.in/UserManual/BOCW_Beneficiary_Registration.pdf"
+    },
+    {
+      "fact": "Official form (Form 5, rule 44(2)): age proof by school certificate, birth-death registrar or medical officer; construction worker certificate signed by employer/contractor, registered union president/secretary, Panchayat executive officer or labour inspector; three colour passport photos; registration fee ₹25",
+      "url": "https://labour.rajasthan.gov.in/Documents/BeneficiaryRegistrationApplicationForm.pdf"
+    },
+    {
+      "fact": "BOCW Act s.12: worker aged 18 to below 60 who did at least 90 days of building/construction work in preceding 12 months is eligible; fee not exceeding ₹50 as prescribed",
+      "url": "https://dgfasli.gov.in/public/Admin/Cms/AllPdf//65a1324d47cfa9.78419508.pdf"
+    },
+    {
+      "fact": "Notification 24.11.2015: contribution ₹1 per month; ₹60 can be paid together for 5 years; workers aged 56–59 pay for 4 to 1 years only",
+      "url": "https://labour.rajasthan.gov.in/BOCWNotifications.aspx"
+    },
+    {
+      "fact": "Board office order 15.04.2024: registration renewal applications to be disposed within 30 days",
+      "url": "https://labour.rajasthan.gov.in/BOCWCirculars.aspx"
+    },
+    {
+      "fact": "Board circulars include re-opening of appeals filed within the set period after a registration is rejected (24.08.2020)",
+      "url": "https://labour.rajasthan.gov.in/BOCWCirculars.aspx"
+    },
+    {
+      "fact": "BOCW schemes list incl. Shubhshakti, Jeevan va Bhavishya Suraksha, Shiksha va Kaushal Vikas, Sulabhya Awas, Toolkit, Prasuti Sahayata, silicosis, death/injury help",
+      "url": "https://labour.rajasthan.gov.in/Schemes.aspx"
+    }
+  ],
+  "uncertain": [
+    "The ₹25 registration fee comes from an undated scanned form on labour.rajasthan.gov.in; current fee shown in LDMS at payment may differ.",
+    "Exact validity period of registration and renewal rules not confirmed (contribution can be paid for 5 years, but validity wording not found).",
+    "Old LDMS manual still mentions Bhamashah; assumed Jan Aadhaar is now used. Exact current document upload list on LDMS not confirmed.",
+    "No official processing time for a new registration found (only the 30-day renewal order).",
+    "Exact appeal time limit after rejection not confirmed.",
+    "No official e-Mitra service charge found."
+  ]
+}

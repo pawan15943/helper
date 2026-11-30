@@ -799,10 +799,13 @@ class Component extends DCLogic {
   vTick() { this.setState({ vn: Math.random() }); }
   async vLoad() {
     if (this.vff) return this.vff;
-    const base = 'https://unpkg.com/@ffmpeg/', blobURL = async (u, type) => URL.createObjectURL(new Blob([await (await fetch(u)).arrayBuffer()], { type }));
-    if (!window.FFmpegWASM) await new Promise((res, rej) => { const s = document.createElement('script'); s.src = base + 'ffmpeg@0.12.10/dist/umd/ffmpeg.js'; s.onload = res; s.onerror = rej; document.head.appendChild(s); });
-    const ff = new window.FFmpegWASM.FFmpeg();
-    await ff.load({ coreURL: await blobURL(base + 'core@0.12.6/dist/umd/ffmpeg-core.js', 'text/javascript'), wasmURL: await blobURL(base + 'core@0.12.6/dist/umd/ffmpeg-core.wasm', 'application/wasm'), classWorkerURL: await blobURL(base + 'ffmpeg@0.12.10/dist/umd/814.ffmpeg.js', 'text/javascript') });
+    // ffmpeg's small wrapper is served from this site, because its worker must come from the same site;
+    // the big core + wasm are loaded from the CDN (cached by the browser after the first time).
+    const site = document.querySelector('script[src*="/js/app.js"]').src.replace(/js\/app\.js.*$/, '');
+    const core = 'https://unpkg.com/@ffmpeg/core@0.12.6/dist/esm/';
+    const { FFmpeg } = await import(site + 'js/vendor/ffmpeg/index.js');
+    const ff = new FFmpeg();
+    await ff.load({ coreURL: core + 'ffmpeg-core.js', wasmURL: core + 'ffmpeg-core.wasm' });
     this.vff = ff; return ff;
   }
   async vStart() {

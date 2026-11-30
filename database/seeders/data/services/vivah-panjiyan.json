@@ -1,0 +1,165 @@
+{
+  "slug": "vivah-panjiyan",
+  "category": "certificates",
+  "name_en": "Marriage registration certificate",
+  "name_hi": "विवाह पंजीयन प्रमाण पत्र",
+  "aliases": "vivah panjiyan, vivah praman patra, marriage certificate, marriage registration, shadi praman patra, shaadi certificate, vivah panjikaran, pehchan marriage, विवाह पंजीयन, विवाह प्रमाण पत्र, विवाह पंजीकरण, शादी प्रमाण पत्र",
+  "summary_en": "In Rajasthan, marriages must be registered under the Rajasthan Compulsory Registration of Marriages Act, 2009. Registration is done on the Pehchan portal and you get a digitally signed marriage certificate. It is proof of marriage for passports, visas, bank and insurance nominee changes, and name change.",
+  "summary_hi": "राजस्थान में राजस्थान विवाहों का अनिवार्य रजिस्ट्रीकरण अधिनियम, 2009 के तहत विवाह का पंजीयन जरूरी है। पंजीयन पहचान पोर्टल पर होता है और डिजिटल हस्ताक्षर वाला विवाह प्रमाण पत्र मिलता है। यह पासपोर्ट, वीजा, बैंक-बीमा में नॉमिनी बदलने और नाम बदलने के लिए विवाह का सबूत है।",
+  "documents_en": "Printout of the filled online application form\nAffidavits of the groom, the bride and two witnesses (notary attested, with notary ticket)\nAadhaar card of the groom and the bride, and proof of their date of birth\nID proof of the two witnesses\nJan Aadhaar number of both the groom's and the bride's families\nJoint photo of the couple\nScanned ID/address proof and affidavit (.jpg) for upload",
+  "documents_hi": "ऑनलाइन भरे गए आवेदन फॉर्म का प्रिंट\nवर, वधू और दो गवाहों का शपथ पत्र (नोटरी से सत्यापित, नोटरी टिकट सहित)\nवर और वधू का आधार कार्ड और जन्म तिथि का प्रमाण\nदोनों गवाहों का पहचान पत्र\nवर और वधू दोनों के परिवार का जन आधार नंबर\nपति-पत्नी का संयुक्त फोटो\nअपलोड के लिए पहचान/पते का प्रमाण और शपथ पत्र का स्कैन (.jpg)",
+  "fees_en": "The official pages I could read do not state the fee. Late registration (after 30 days) may need a penalty. Check the current fee with the Registrar or at the e-Mitra kiosk.",
+  "fees_hi": "जो सरकारी पेज देखे गए उनमें शुल्क नहीं लिखा है। 30 दिन के बाद पंजीयन पर जुर्माना लग सकता है। मौजूदा शुल्क रजिस्ट्रार या ई-मित्र कियोस्क पर पूछें।",
+  "time_en": "Apply within 30 days of the marriage. Bride and groom must appear before the Registrar on the date given by SMS; the certificate is issued after that.",
+  "time_hi": "विवाह के 30 दिन के अंदर आवेदन करें। वर-वधू को SMS से मिली तारीख पर रजिस्ट्रार के सामने उपस्थित होना होता है; उसके बाद प्रमाण पत्र जारी होता है।",
+  "official_url": "https://pehchan.rajasthan.gov.in/pehchan1/P_MarriageRegistration.aspx",
+  "source_name": "Pehchan portal (Rajasthan Civil Registration System), Govt of Rajasthan",
+  "meta_desc_en": "Rajasthan marriage registration (vivah panjiyan): documents, 30-day rule, witnesses, apply on Pehchan or e-Mitra and download the certificate.",
+  "meta_desc_hi": "राजस्थान विवाह पंजीयन: जरूरी दस्तावेज, 30 दिन का नियम, गवाह, पहचान पोर्टल या ई-मित्र से आवेदन और प्रमाण पत्र डाउनलोड।",
+  "sections": [
+    {
+      "type": "list",
+      "title_en": "Why register your marriage",
+      "title_hi": "विवाह पंजीयन क्यों करवाएं",
+      "body_en": "It is compulsory under the 2009 Rajasthan Act\nLegal proof of marriage\nUseful for passport, visa, bank and insurance work\nHelps the wife change name or address in records\nCertificate is on DigiLocker and can come on WhatsApp",
+      "body_hi": "2009 के राजस्थान अधिनियम के तहत अनिवार्य है\nविवाह का कानूनी सबूत\nपासपोर्ट, वीजा, बैंक और बीमा के काम में उपयोगी\nपत्नी के नाम या पते में बदलाव में मदद करता है\nप्रमाण पत्र डिजीलॉकर पर मिलता है और WhatsApp पर भी आ सकता है"
+    },
+    {
+      "type": "list",
+      "title_en": "Who can apply",
+      "title_hi": "कौन आवेदन कर सकता है",
+      "body_en": "The husband and wife\nIf either is under 21, their parents or guardian must submit it\nApply to the Registrar where the marriage took place, or where either spouse lives\nOld marriages (before the Act) can also be registered\nMarriages under the Special Marriage Act, Christian Marriage Act or Parsi Marriage Act are not covered by this Act",
+      "body_hi": "पति और पत्नी\nयदि कोई 21 वर्ष से कम है तो उसके माता-पिता या संरक्षक आवेदन देंगे\nआवेदन उस क्षेत्र के रजिस्ट्रार को करें जहां विवाह हुआ या जहां पति/पत्नी में से कोई रहता है\nअधिनियम से पहले हुए पुराने विवाह भी पंजीकृत हो सकते हैं\nविशेष विवाह अधिनियम, ईसाई विवाह अधिनियम या पारसी विवाह अधिनियम वाले विवाह इस अधिनियम में नहीं आते"
+    },
+    {
+      "type": "steps",
+      "group_en": "How to apply",
+      "group_hi": "आवेदन कैसे करें",
+      "title_en": "Online (SSO)",
+      "title_hi": "ऑनलाइन (SSO)",
+      "body_en": "Log in at sso.rajasthan.gov.in with your SSO ID\nOpen the e-Mitra (citizen) service and choose Pehchan marriage registration (Form 15)\nFill details of the couple and two witnesses; enter both Aadhaar and both family Jan Aadhaar numbers\nUpload the joint photo, ID proof and affidavit (use the Pehchan photo resize tool if needed)\nSubmit and note the token number\nPrint the form\nGo to the Registrar with the couple, witnesses and originals on the date sent by SMS",
+      "body_hi": "sso.rajasthan.gov.in पर अपनी SSO आईडी से लॉगिन करें\nई-मित्र (आमजन) सेवा खोलें और पहचान विवाह पंजीयन (प्रपत्र 15) चुनें\nवर-वधू और दो गवाहों का विवरण भरें; दोनों के आधार और दोनों परिवारों का जन आधार डालें\nसंयुक्त फोटो, पहचान पत्र और शपथ पत्र अपलोड करें (जरूरत हो तो पहचान का फोटो रिसाइज टूल इस्तेमाल करें)\nसबमिट करें और टोकन नंबर नोट करें\nफॉर्म का प्रिंट लें\nSMS से मिली तारीख पर वर-वधू, गवाहों और मूल दस्तावेजों के साथ रजिस्ट्रार के पास जाएं"
+    },
+    {
+      "type": "steps",
+      "group_en": "How to apply",
+      "group_hi": "आवेदन कैसे करें",
+      "title_en": "At an e-Mitra centre",
+      "title_hi": "ई-मित्र केंद्र पर",
+      "body_en": "Get notarised affidavits of the bride, groom and two witnesses ready\nTake Aadhaar, date of birth proof, Jan Aadhaar, witness IDs and a joint photo to the e-Mitra kiosk\nThe operator fills the Pehchan marriage form and uploads the scans\nCheck the draft print before final submit and keep the token number\nOn the given date, the couple appears before the Registrar for document check and joint photo\nGet the signed certificate from the kiosk or portal",
+      "body_hi": "वर, वधू और दो गवाहों के नोटरी से सत्यापित शपथ पत्र तैयार रखें\nआधार, जन्म तिथि प्रमाण, जन आधार, गवाहों के पहचान पत्र और संयुक्त फोटो लेकर ई-मित्र कियोस्क जाएं\nऑपरेटर पहचान विवाह फॉर्म भरकर स्कैन अपलोड करेगा\nअंतिम सबमिट से पहले ड्राफ्ट प्रिंट जांचें और टोकन नंबर रखें\nतय तारीख पर वर-वधू दस्तावेज जांच और संयुक्त फोटो के लिए रजिस्ट्रार के सामने उपस्थित हों\nहस्ताक्षरित प्रमाण पत्र कियोस्क या पोर्टल से लें"
+    },
+    {
+      "type": "text",
+      "title_en": "Check your application status",
+      "title_hi": "आवेदन की स्थिति देखें",
+      "body_en": "On the Pehchan marriage registration page, use 'Application status and certificate print' with your application details. e-Mitra applicants can also use the e-Mitra registration status option. You get an SMS with the date to appear before the Registrar.\n\nAfter the Registrar signs, download the certificate from the portal, DigiLocker or an e-Mitra kiosk. Help: toll-free 18001806785 (office hours).",
+      "body_hi": "पहचान के विवाह पंजीयन पेज पर 'आवेदन स्थिति एवं सर्टिफिकेट प्रिंट' में अपने आवेदन का विवरण डालें। ई-मित्र से आवेदन करने वाले ई-मित्र पंजीकरण स्थिति विकल्प भी इस्तेमाल कर सकते हैं। रजिस्ट्रार के सामने उपस्थित होने की तारीख SMS से आती है।\n\nरजिस्ट्रार के हस्ताक्षर के बाद प्रमाण पत्र पोर्टल, डिजीलॉकर या ई-मित्र कियोस्क से डाउनलोड करें। सहायता: टोल फ्री 18001806785 (कार्यालय समय)।"
+    },
+    {
+      "type": "links",
+      "title_en": "Official links",
+      "title_hi": "आधिकारिक लिंक",
+      "body_en": "Pehchan marriage registration | https://pehchan.rajasthan.gov.in/pehchan1/P_MarriageRegistration.aspx\nPehchan portal | https://pehchan.rajasthan.gov.in/\ne-Mitra application guidelines (Pehchan) | https://pehchan.rajasthan.gov.in/pehchan1/PublicInstructionFormEmitra.aspx?YTBlZjU5NGY=OGRmMzAzZjQ3Y2QzMTE5ODZhZGYwMzU=\nRajasthan Compulsory Registration of Marriages Act, 2009 | https://home.rajasthan.gov.in/content/dam/homeportal/homedepartment/pdf/All%20Rules%20Acts/40%20Rajasthan%20Compulsory%20Registration%20of%20Marriages%20Act%202009.pdf\nSSO Rajasthan | https://sso.rajasthan.gov.in/",
+      "body_hi": "पहचान विवाह पंजीयन | https://pehchan.rajasthan.gov.in/pehchan1/P_MarriageRegistration.aspx\nपहचान पोर्टल | https://pehchan.rajasthan.gov.in/\nई-मित्र आवेदन दिशा-निर्देश (पहचान) | https://pehchan.rajasthan.gov.in/pehchan1/PublicInstructionFormEmitra.aspx?YTBlZjU5NGY=OGRmMzAzZjQ3Y2QzMTE5ODZhZGYwMzU=\nराजस्थान विवाहों का अनिवार्य रजिस्ट्रीकरण अधिनियम, 2009 | https://home.rajasthan.gov.in/content/dam/homeportal/homedepartment/pdf/All%20Rules%20Acts/40%20Rajasthan%20Compulsory%20Registration%20of%20Marriages%20Act%202009.pdf\nSSO राजस्थान | https://sso.rajasthan.gov.in/"
+    }
+  ],
+  "faqs": [
+    {
+      "q_en": "Is marriage registration compulsory in Rajasthan?",
+      "q_hi": "क्या राजस्थान में विवाह पंजीयन अनिवार्य है?",
+      "a_en": "Yes. The 2009 Act asks couples to register within 30 days of the marriage. A marriage is still valid even if it is not registered.",
+      "a_hi": "हां। 2009 का अधिनियम विवाह के 30 दिन के अंदर पंजीयन करवाने को कहता है। पंजीयन न होने से विवाह अमान्य नहीं होता।",
+      "basis": "Rajasthan Compulsory Registration of Marriages Act 2009; People also ask"
+    },
+    {
+      "q_en": "Can I register my marriage years later?",
+      "q_hi": "क्या कई साल बाद विवाह पंजीयन हो सकता है?",
+      "a_en": "Yes. A late application can be made at any time with a penalty, and marriages from before the Act can also be registered.",
+      "a_hi": "हां। देरी से आवेदन कभी भी जुर्माने के साथ हो सकता है, और अधिनियम से पहले हुए विवाह भी पंजीकृत हो सकते हैं।",
+      "basis": "Rajasthan Compulsory Registration of Marriages Act 2009; YouTube titles on old marriage certificates"
+    },
+    {
+      "q_en": "How many witnesses are needed?",
+      "q_hi": "कितने गवाह चाहिए?",
+      "a_en": "Two witnesses. Each gives a notarised affidavit and an ID proof.",
+      "a_hi": "दो गवाह। हर गवाह का नोटरी से सत्यापित शपथ पत्र और पहचान पत्र चाहिए।",
+      "basis": "Pehchan e-Mitra application guidelines"
+    },
+    {
+      "q_en": "Do the bride and groom have to go to the office?",
+      "q_hi": "क्या वर-वधू को कार्यालय जाना पड़ता है?",
+      "a_en": "Yes. Both appear before the Registrar on the date sent by SMS, for document check and a joint photo.",
+      "a_hi": "हां। दोनों को SMS से मिली तारीख पर दस्तावेज जांच और संयुक्त फोटो के लिए रजिस्ट्रार के सामने उपस्थित होना होता है।",
+      "basis": "NIC Pehchan article; YouTube comments not readable"
+    },
+    {
+      "q_en": "Can a widow register her marriage?",
+      "q_hi": "क्या विधवा अपने विवाह का पंजीयन करवा सकती है?",
+      "a_en": "Yes. Pehchan supports widow marriage registration, and the certificate shows 'Late' before the name of the spouse who has died.",
+      "a_hi": "हां। पहचान पोर्टल पर विधवा का विवाह पंजीयन होता है, और प्रमाण पत्र में दिवंगत जीवनसाथी के नाम से पहले 'स्वर्गीय/Late' लिखा जाता है।",
+      "basis": "NIC Pehchan article; Pehchan circular list"
+    },
+    {
+      "q_en": "What is the fee for marriage registration?",
+      "q_hi": "विवाह पंजीयन का शुल्क कितना है?",
+      "a_en": "The official pages I could read do not state the fee. Ask the Registrar or e-Mitra kiosk for the current fee.",
+      "a_hi": "जो सरकारी पेज देखे गए उनमें शुल्क नहीं लिखा है। मौजूदा शुल्क रजिस्ट्रार या ई-मित्र कियोस्क पर पूछें।",
+      "basis": "People also ask"
+    }
+  ],
+  "video": {
+    "youtube_id": "ZYTd19TvF0c",
+    "title": "Rajasthan Marriage Certificate Online 2026 | विवाह प्रमाण पत्र कैसे बनायें | Full Process 2026",
+    "channel": "Government Job Notification",
+    "published": "2026-03 (approx., shown as '7 months ago')",
+    "views": "about 49,000",
+    "why": "Comments not readable (load by JavaScript; watch-page fetch timed out). Picked from YouTube search as a recent (2026) Rajasthan-specific Hindi full-process video with the highest views among recent uploads. Id confirmed via oEmbed. Content not watched."
+  },
+  "videos_alt": [
+    {
+      "youtube_id": "vHgaUQV9mVU",
+      "title": "2026 New Process विवाह प्रमाण पत्र ! विवाह प्रमाण पत्र कैसे बनता है क्या करना होगा डॉक्यूमेंट ...",
+      "channel": "Let's Grow RAJASTHAN 2Million",
+      "published": "2026-05 (approx., shown as '5 months ago')",
+      "views": "about 6,700",
+      "why": "Recent Rajasthan channel, covers documents. Id confirmed via oEmbed."
+    }
+  ],
+  "facts": [
+    {
+      "fact": "Marriage registration under Rajasthan Compulsory Registration of Marriages Act 2009 through Pehchan",
+      "url": "https://informatics.nic.in/uploads/pdfs/753a0759_17_20_eps_pehchan.pdf"
+    },
+    {
+      "fact": "Parties (or parents/guardian if under 21) must submit memorandum within 30 days to Registrar where marriage solemnized or where either party resides; late submission allowed with penalty",
+      "url": "https://home.rajasthan.gov.in/content/dam/homeportal/homedepartment/pdf/All%20Rules%20Acts/40%20Rajasthan%20Compulsory%20Registration%20of%20Marriages%20Act%202009.pdf"
+    },
+    {
+      "fact": "Non-registration does not invalidate marriage; pre-Act marriages can be registered; Act not applicable to Christian, Parsi and Special Marriage Act marriages",
+      "url": "https://home.rajasthan.gov.in/content/dam/homeportal/homedepartment/pdf/All%20Rules%20Acts/40%20Rajasthan%20Compulsory%20Registration%20of%20Marriages%20Act%202009.pdf"
+    },
+    {
+      "fact": "Marriage documents: application print; affidavits of groom, bride, two witnesses (notary attested with notary ticket); Aadhaar and DOB proof of bride and groom; witness IDs; Aadhaar of both and Jan Aadhaar of both families",
+      "url": "https://pehchan.rajasthan.gov.in/pehchan1/PublicInstructionFormEmitra.aspx?YTBlZjU5NGY=OGRmMzAzZjQ3Y2QzMTE5ODZhZGYwMzU="
+    },
+    {
+      "fact": "Marriage registration report is Form 15; page has new application, status and certificate print options",
+      "url": "https://pehchan.rajasthan.gov.in/pehchan1/P_MarriageRegistration.aspx"
+    },
+    {
+      "fact": "SMS alert for date of physical presence of bride and groom with Registrar; widow registration; 'Late' suffix for deceased spouse",
+      "url": "https://informatics.nic.in/uploads/pdfs/753a0759_17_20_eps_pehchan.pdf"
+    },
+    {
+      "fact": "Pehchan provides affidavit and joint marriage photo resize tool; WhatsApp delivery; DigiLocker",
+      "url": "https://pehchan.rajasthan.gov.in/pehchan2/Mainpage.aspx"
+    }
+  ],
+  "uncertain": [
+    "Registration fee and late penalty amount not found in official pages I could read (third-party sites quote Rs 100/150 but not confirmed)",
+    "Minimum age and exact list of age-proof documents not confirmed on Pehchan",
+    "Exact number of days to issue not confirmed",
+    "Video content not watched; comments not readable"
+  ]
+}
