@@ -13,6 +13,11 @@
     RewriteCond %{HTTP:x-xsrf-token} .
     RewriteRule .* - [E=HTTP_X_XSRF_TOKEN:%{HTTP:X-XSRF-Token}]
 
+    # /public/x typed in the address bar: one 301 to the clean /x (the root .htaccess maps files here internally,
+    # which does not change THE_REQUEST, so this only catches real /public/ links)
+    RewriteCond %{THE_REQUEST} ^[A-Z]+\s(/[^?\s]*?)/public/([^?\s]*)
+    RewriteRule ^ %1/%2 [R=301,L,NE]
+
     # Redirect Trailing Slashes If Not A Folder...
     RewriteCond %{REQUEST_FILENAME} !-d
     RewriteCond %{REQUEST_URI} (.+)/$

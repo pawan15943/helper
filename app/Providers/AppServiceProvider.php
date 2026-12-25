@@ -24,10 +24,17 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
+        // Safety net: a wrong .env (APP_DEBUG=true) on a public domain must never show code, paths or SQL to visitors
+        if (!$this->app->runningInConsole()) {
+            $host = strtolower((string) request()->getHost());
+            $local = in_array($host, ['localhost', '127.0.0.1', '::1', '[::1]'], true) || str_ends_with($host, '.test') || str_ends_with($host, '.local');
+            if (!$local) config(['app.debug' => false]);
+        }
+
         // icons.js holds only the icons in use, so rebuild it (once, after the response) when the admin changes one
         $queued = false;
         $rebuild = function () use (&$queued) {
-            if ($queued) return;
+            if ($queued || $this->app->runningUnitTests()) return; // tests use a small fake database: never rewrite the real file
             $queued = true;
             $this->app->terminating(fn () => BuildIcons::build());
         };

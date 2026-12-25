@@ -7,7 +7,13 @@
     $title = ($lang === 'hi' && !empty($meta['title_hi'])) ? $meta['title_hi'] : ($meta['title_en'] ?? $siteName);
     $desc = ($lang === 'hi' && !empty($meta['desc_hi'])) ? $meta['desc_hi'] : ($meta['desc_en'] ?? '');
     $canon = $base.($path === '/' ? '/' : $path);
-    $image = $meta['image'] ?? setting('og_image');
+    $enUrl = $canon;
+    // ?lang=hi is the Hindi copy of the same page: it must name itself as canonical, or Google drops the hreflang pair
+    $hiQuery = $lang === 'hi' && request()->query('lang') === 'hi';
+    if ($hiQuery) $canon .= '?lang=hi';
+    $desc = meta_desc($desc);
+    $image = ($meta['image'] ?? null) ?: setting('og_image') ?: asset('img/og-default.jpg');
+    $imageAlt = $meta['image_alt'] ?? $siteName.' – '.setting('site_tagline', 'Free online tools');
     $pageKey = $meta['page_key'] ?? ($isTool ? $tool->slug : ($path === '/' ? 'home' : trim($path, '/')));
     // pages with their own URL per language (/services/x and /hi/services/x): the URL decides the language
     $alt = $meta['alternates'] ?? null;
@@ -22,16 +28,16 @@
 <title>{{ $title }}</title>
 @if ($desc)<meta name="description" content="{{ $desc }}">@endif
 @if (!empty($meta['keywords']))<meta name="keywords" content="{{ $meta['keywords'] }}">@endif
-<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="robots" content="{{ $meta['robots'] ?? 'index,follow,max-image-preview:large,max-snippet:-1' }}">
 <link rel="canonical" href="{{ $canon }}">
 @if ($alt)
-<link rel="alternate" hreflang="en" href="{{ $base.$alt['en'] }}">
-<link rel="alternate" hreflang="hi" href="{{ $base.$alt['hi'] }}">
+<link rel="alternate" hreflang="en-IN" href="{{ $base.$alt['en'] }}">
+<link rel="alternate" hreflang="hi-IN" href="{{ $base.$alt['hi'] }}">
 <link rel="alternate" hreflang="x-default" href="{{ $base.$alt['en'] }}">
 @else
-<link rel="alternate" hreflang="en" href="{{ $canon }}">
-<link rel="alternate" hreflang="hi" href="{{ $canon }}?lang=hi">
-<link rel="alternate" hreflang="x-default" href="{{ $canon }}">
+<link rel="alternate" hreflang="en-IN" href="{{ $enUrl }}">
+<link rel="alternate" hreflang="hi-IN" href="{{ $enUrl }}?lang=hi">
+<link rel="alternate" hreflang="x-default" href="{{ $enUrl }}">
 @endif
 <meta property="og:site_name" content="{{ $siteName }}">
 <meta property="og:type" content="website">
@@ -40,14 +46,22 @@
 <meta property="og:url" content="{{ $canon }}">
 <meta property="og:locale" content="{{ $lang === 'hi' ? 'hi_IN' : 'en_IN' }}">
 <meta property="og:locale:alternate" content="{{ $lang === 'hi' ? 'en_IN' : 'hi_IN' }}">
-@if ($image)<meta property="og:image" content="{{ $image }}"><meta name="twitter:card" content="summary_large_image">@endif
+<meta property="og:image" content="{{ $image }}">
+<meta property="og:image:alt" content="{{ $imageAlt }}">
+@if (empty($meta['image']) && !setting('og_image'))<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">@endif
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ $title }}">
+@if ($desc)<meta name="twitter:description" content="{{ $desc }}">@endif
+<meta name="twitter:image" content="{{ $image }}">
 <meta name="theme-color" content="#f5f5f7">
 <link rel="icon" type="image/svg+xml" href="{{ asset('favicon.svg') }}">
 <link rel="icon" type="image/png" sizes="32x32" href="{{ asset('favicon.png') }}">
 <link rel="apple-touch-icon" href="{{ asset('favicon.png') }}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap">
+{{-- the font loads without blocking the first paint (system font shows until it arrives) --}}
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap"></noscript>
 <script>
 /* language + theme are decided before first paint, so there is no flash */
 try {

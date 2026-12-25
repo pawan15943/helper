@@ -120,3 +120,33 @@ if (!function_exists('calc_popular')) {
             ->concat($tools->reject(fn ($t) => in_array($t->slug, $order, true)))->take($limit)->values();
     }
 }
+
+if (!function_exists('meta_desc')) {
+    /**
+     * Meta description that fits Google's snippet (≤ 160 characters): whole sentences while they fit,
+     * otherwise cut at a word with "…". The admin text itself is not changed.
+     */
+    function meta_desc(?string $text, int $max = 160): string
+    {
+        $text = trim(preg_replace('/\s+/u', ' ', strip_tags((string) $text)));
+        if (mb_strlen($text) <= $max) return $text;
+        $out = '';
+        foreach (preg_split('/(?<=[.!?।])\s+/u', $text) as $sentence) {
+            $next = $out === '' ? $sentence : $out.' '.$sentence;
+            if (mb_strlen($next) > $max) break;
+            $out = $next;
+        }
+        if (mb_strlen($out) >= 90) return $out;
+        $cut = mb_substr($text, 0, $max - 1);
+        $cut = preg_replace('/[\s,;:–-]+\S*$/u', '', $cut) ?: $cut;
+        return rtrim($cut, " ,;:–-").'…';
+    }
+}
+
+if (!function_exists('site_base')) {
+    /** Public site URL without a trailing slash (admin setting, else the current host). */
+    function site_base(): string
+    {
+        return rtrim(\App\Models\Setting::get('canonical_base') ?: url('/'), '/');
+    }
+}

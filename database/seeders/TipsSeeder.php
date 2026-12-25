@@ -77,10 +77,10 @@ class TipsSeeder extends Seeder
             ["🌐 Needs internet: typed words go to Google for suggestions", "🌐 इंटरनेट चाहिए: सुझाव के लिए टाइप किए शब्द Google को जाते हैं"],
         ],
         'shok-sandesh' => [
-            ["🖨️ Print on A4, landscape, at 100% or Fit to page", "🖨️ A4 पर आड़ा (Landscape), 100% या Fit to page पर प्रिंट करें"],
-            ["✂️ Cut along the dashed lines to get 4 cards", "✂️ डैश वाली लाइनों पर काटकर 4 कार्ड बनाएँ"],
+            ["🎨 Pick one of 4 designs; all print in black and white", "🎨 4 में से एक डिज़ाइन चुनें; सब ब्लैक एंड व्हाइट छपते हैं"],
+            ["⌨️ Type in English, press space and it becomes Hindi", "⌨️ English में लिखें, space दबाते ही हिंदी बन जाएगा"],
             ["📅 Pick dates; the day (वार) is written by itself", "📅 तारीख चुनें; वार अपने आप लिखा जाता है"],
-            ["✍️ Leave the To whom list empty to write names by hand", "✍️ नाम हाथ से लिखने हों तो “किसको” सूची खाली छोड़ें"],
+            ["🖨️ Print on A4, landscape, at 100% and cut on the lines", "🖨️ A4 पर आड़ा (Landscape), 100% पर प्रिंट करें और लाइनों पर काटें"],
         ],
         'compress-video' => [
             ["🎬 MP4 works best", "🎬 MP4 सबसे अच्छा चलता है"],

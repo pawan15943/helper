@@ -33,3 +33,13 @@ Database: MySQL/MariaDB `helper_db` (utf8mb4), user `root`, empty password — s
 
 ## Dark mode
 Home, legal pages and admin use real dark colour tokens. Tool pages keep their light UI and get dark via one colour-inversion filter on `<html class="is-tool">` (images/canvas/video are re-inverted).
+
+## SEO (rules the code keeps)
+- Every page: one `<h1>`, self `canonical`, `hreflang` en-IN / hi-IN / x-default. The Hindi copy of a tool or page is `?lang=hi` and names itself as canonical; e-Mitra services use `/hi/services/...`.
+- Meta description is cut to ≤ 160 characters at a sentence end (`meta_desc()`); the admin text is not changed.
+- Share image: a tool's `og_image`, else the `og_image` setting, else `public/img/og-default.jpg` (1200×630).
+- JSON-LD: home = one `Organization` (`/#org`) + `WebSite` (`/#website`) + `ItemList` of tools. Tool pages keep the admin's blocks, tied to `/#website`, with a `BreadcrumbList` built in code.
+- `/sitemap.xml` (both languages, `lastmod`), `/robots.txt`, `/llms.txt` (fact sheet for AI search) are built from the database.
+- Root `.htaccess`: one 301 for `/index.php/x`, `/public/x`, `/x/` and old `/x.html`; security headers. On a public host `APP_DEBUG` is forced off in code.
+- Set **Settings → Public site URL** (`canonical_base`) on live, e.g. `https://your-domain.com`.
+- Tests: `php artisan test` (tests/Feature/SeoTest.php).

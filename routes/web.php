@@ -63,6 +63,7 @@ Route::get('/visit', [SiteController::class, 'visit'])->middleware('throttle:60,
 Route::post('/feedback', [SiteController::class, 'feedback'])->middleware('throttle:8,1,feedback')->name('feedback');
 Route::get('/sitemap.xml', [SiteController::class, 'sitemap']);
 Route::get('/robots.txt', [SiteController::class, 'robots']);
+Route::get('/llms.txt', [SiteController::class, 'llms']);
 
 /* e-Mitra services: one URL per language (/services/x and /hi/services/x) */
 Route::get('/services', [ServiceController::class, 'index'])->name('services.index');
